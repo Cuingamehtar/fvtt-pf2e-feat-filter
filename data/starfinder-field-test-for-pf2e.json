@@ -192,7 +192,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.3pECBue6eD8n6hFr": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.4I6ScCmwww00UfWL": [
@@ -202,12 +207,22 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.5ACIwIRT5Yo5TQ5i": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.6Fdmz3GUgiVMiPbO": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.6pZARjBxIknNR23c": [
@@ -220,14 +235,20 @@
 			{
 				"or": [
 					"feature:mine",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.8DvA2UN1s1RF5Tnh": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.9GpbLy4OVDnAdI2x": [
@@ -240,14 +261,20 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.B9i0xqPjdC6QTx0K": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.HmfE4GCt9BEYasWB": [
@@ -257,7 +284,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.IYgtzbYuIxYnR3Ia": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.IZ5WdZEF9H8GQLOn": [
@@ -275,7 +307,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -285,19 +318,30 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.MhtGaX3p8AVRT8Bi": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.NArdhm558fcyiMr7": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.NYlp6k2v0YYRo83L": [
@@ -305,7 +349,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -322,7 +367,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.QOPSHo0fmdeCnOR8": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.QlLVeUCcxEIuV5JU": [
@@ -340,7 +390,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.RU9a0ySCuPhxw0yT": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.U1ymA7nsasWPaQlV": [
@@ -355,17 +410,42 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.WSAmoipq35PMXVNp": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.starfinder-field-test-for-pf2e.feats.Item.WZ9IQUfcaPLRY4XU": [
+		[
+			"feat:superior-drone"
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.axCkzoGD9lN53Jrz": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.starfinder-field-test-for-pf2e.feats.Item.b8tSUNzLutqH9tc4": [
+		[
+			"feat:superior-drone"
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.bNGZfNR68nUxRnfl": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.bzoa0Y0iH3vFTp7b": [
@@ -373,7 +453,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -383,14 +464,20 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.dRQSoYD52B3YZ9ul": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.fCxMLfp1CIJqUqhU": [
@@ -444,17 +531,32 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.oXhgWmaT9YeEbsig": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.oYwYd035NWR9Lv8V": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.tAioe4VoXtS0YEL7": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.tUgq5YjakyZFAd4m": [
@@ -469,12 +571,22 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.vpSBUWHGS8lmmq2G": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.x5rhl6ThqqjHGglD": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.x6o0NOyKwbyBWkxz": [
@@ -489,7 +601,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.zsXV8mcHVZqx6FVj": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-companions.Item.iQm1MiAMgJCNdFAy": [
@@ -685,7 +802,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.3pECBue6eD8n6hFr": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.4I6ScCmwww00UfWL": [
@@ -695,12 +817,22 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.5ACIwIRT5Yo5TQ5i": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.6Fdmz3GUgiVMiPbO": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.6pZARjBxIknNR23c": [
@@ -713,14 +845,20 @@
 			{
 				"or": [
 					"feature:mine",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.8DvA2UN1s1RF5Tnh": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.9GpbLy4OVDnAdI2x": [
@@ -733,14 +871,20 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.B9i0xqPjdC6QTx0K": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.HmfE4GCt9BEYasWB": [
@@ -750,7 +894,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.IYgtzbYuIxYnR3Ia": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.IZ5WdZEF9H8GQLOn": [
@@ -768,7 +917,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -778,19 +928,30 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.MhtGaX3p8AVRT8Bi": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.NArdhm558fcyiMr7": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.NYlp6k2v0YYRo83L": [
@@ -798,7 +959,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -815,7 +977,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.QOPSHo0fmdeCnOR8": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.QlLVeUCcxEIuV5JU": [
@@ -833,7 +1000,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.RU9a0ySCuPhxw0yT": [
 		[
-			"feature:turret"
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.U1ymA7nsasWPaQlV": [
@@ -848,17 +1020,42 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.WSAmoipq35PMXVNp": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.WZ9IQUfcaPLRY4XU": [
+		[
+			"feat:superior-drone"
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.axCkzoGD9lN53Jrz": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.b8tSUNzLutqH9tc4": [
+		[
+			"feat:superior-drone"
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.bNGZfNR68nUxRnfl": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.bzoa0Y0iH3vFTp7b": [
@@ -866,7 +1063,8 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -876,14 +1074,20 @@
 			{
 				"or": [
 					"feature:drone",
-					"feature:turret"
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.dRQSoYD52B3YZ9ul": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.fCxMLfp1CIJqUqhU": [
@@ -937,17 +1141,32 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.oXhgWmaT9YeEbsig": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.oYwYd035NWR9Lv8V": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.tAioe4VoXtS0YEL7": [
 		[
-			"feature:drone"
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.tUgq5YjakyZFAd4m": [
@@ -962,12 +1181,22 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.vpSBUWHGS8lmmq2G": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.x5rhl6ThqqjHGglD": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.x6o0NOyKwbyBWkxz": [
@@ -982,7 +1211,12 @@
 	],
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.zsXV8mcHVZqx6FVj": [
 		[
-			"feature:mine"
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	]
 }

@@ -4,10 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.7.0] - 2026-10-08
+
+- Update data for PF2e 8.6.0/SF2e 1.6.0
+- Add handling of RE-automated lores
+
 ## [0.6.10] - 2026-09-23
 
 - Update data for PF2e 8.5.1/SF2e 1.5.1
-- Fix animal companion-related prerequisites beeing too strict
+- Fix animal companion-related prerequisites being too strict
 
 ## [0.6.9] - 2026-09-04
 

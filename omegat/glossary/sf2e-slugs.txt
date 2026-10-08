@@ -1,5 +1,6 @@
 xenometric android heritage	"heritage:xenometric-android"	Xenometric Android
 borai heritage	"heritage:borai"	Borai
+cyborg heritage	"heritage:cyborg"	Cyborg
 gap-touched heritage	"heritage:gap-touched"	Gap-Touched
 prismeni heritage	"heritage:prismeni"	Prismeni
 corpsefolk heritage	"heritage:corpsefolk"	Corpsefolk
@@ -169,6 +170,12 @@ hardy leshy heritage	"heritage:hardy-leshy"	Hardy Leshy
 hollow leshy heritage	"heritage:hollow-leshy"	Hollow Leshy
 spore-producing leshy heritage	"heritage:spore-producing-leshy"	Spore-Producing Leshy
 moonflower leshy heritage	"heritage:moonflower-leshy"	Moonflower Leshy
+educator living hologram heritage	"heritage:educator-living-hologram"	Educator Living Hologram
+emojiborn living hologram heritage	"heritage:emojiborn-living-hologram"	Emojiborn Living Hologram
+hover ad living hologram heritage	"heritage:hover-ad-living-hologram"	Hover Ad Living Hologram
+aeonheart living hologram heritage	"heritage:aeonheart-living-hologram"	Aeonheart Living Hologram
+mascot living hologram heritage	"heritage:mascot-living-hologram"	Mascot Living Hologram
+wacky living hologram heritage	"heritage:wacky-living-hologram"	Wacky Living Hologram
 teal-blooded madrosarai heritage	"heritage:teal-blooded-madrosarai"	Teal-Blooded Madrosarai
 gold-blooded madrosarai heritage	"heritage:gold-blooded-madrosarai"	Gold-Blooded Madrosarai
 stone-blooded madrosarai heritage	"heritage:stone-blooded-madrosarai"	Stone-Blooded Madrosarai
@@ -271,6 +278,12 @@ gallant skittermander heritage	"heritage:gallant-skittermander"	Gallant Skitterm
 fluffy skittermander heritage	"heritage:fluffy-skittermander"	Fluffy Skittermander
 scrabbler skittermander heritage	"heritage:scrabbler-skittermander"	Scrabbler Skittermander
 fidgeter skittermander heritage	"heritage:fidgeter-skittermander"	Fidgeter Skittermander
+swift sro heritage	"heritage:swift-sro"	Swift SRO
+repair sro heritage	"heritage:repair-sro"	Repair SRO
+combatant sro heritage	"heritage:combatant-sro"	Combatant SRO
+specialist sro heritage	"heritage:specialist-sro"	Specialist SRO
+worker sro heritage	"heritage:worker-sro"	Worker SRO
+medic sro heritage	"heritage:medic-sro"	Medic SRO
 radioscout talphi heritage	"heritage:radioscout-talphi"	Radioscout Talphi
 krregr po talphi heritage	"heritage:krregr-po-talphi"	Krregr Po Talphi
 shadowskin talphi heritage	"heritage:shadowskin-talphi"	Shadowskin Talphi
@@ -287,6 +300,12 @@ lightning bug urog heritage	"heritage:lightning-bug-urog"	Lightning Bug Urog
 field researcher urog heritage	"heritage:field-researcher-urog"	Field Researcher Urog
 crystal carapace urog heritage	"heritage:crystal-carapace-urog"	Crystal Carapace Urog
 magic dabbler urog heritage	"heritage:magic-dabbler-urog"	Magic Dabbler Urog
+bioharmonic verthani heritage	"heritage:bioharmonic-verthani"	Bioharmonic Verthani
+moodsynced verthani heritage	"heritage:moodsynced-verthani"	Moodsynced Verthani
+devotional verthani heritage	"heritage:devotional-verthani"	Devotional Verthani
+synthflesh verthani heritage	"heritage:synthflesh-verthani"	Synthflesh Verthani
+colorweaver verthani heritage	"heritage:colorweaver-verthani"	Colorweaver Verthani
+aetherkin verthani heritage	"heritage:aetherkin-verthani"	Aetherkin Verthani
 venomthought vesk heritage	"heritage:venomthought-vesk"	Venomthought Vesk
 plated vesk heritage	"heritage:plated-vesk"	Plated Vesk
 horizon seeker vesk heritage	"heritage:horizon-seeker-vesk"	Horizon Seeker Vesk
@@ -325,15 +344,18 @@ fierce ysoki heritage	"heritage:fierce-ysoki"	Fierce Ysoki
 versed	"feature:versed"	Versed
 anosmatic	"feature:anosmatic"	Anosmatic
 empathetic whiskers	"feature:empathetic-whiskers"	Empathetic Whiskers
+hardlight healing	"feature:hardlight-healing"	Hardlight Healing
 keen eyes	"feature:keen-eyes"	Keen Eyes
 psychic reverb	"feature:psychic-reverb"	Psychic Reverb
 magical sense	"feature:magical-sense"	Magical Sense
 direct approach	"feature:direct-approach"	Direct Approach
+frame	"feature:frame"	Frame
 wasteland survivor	"feature:wasteland-survivor"	Wasteland Survivor
 epistemological approach	"feature:epistemological-approach"	Epistemological Approach
 vestigial arms	"feature:vestigial-arms"	Vestigial Arms
 genetic adaptation	"feature:genetic-adaptation"	Genetic Adaptation
 breathing underwater	"feature:breathing-underwater"	Breathing Underwater
+healing circuits	"feature:healing-circuits"	Healing Circuits
 energy wings	"feature:energy-wings"	Energy Wings
 horns	"feature:horns"	Horns
 stowaway	"feature:stowaway"	Stowaway
@@ -351,6 +373,7 @@ restless	"feature:restless"	Restless
 prehensile tail	"feature:prehensile-tail"	Prehensile Tail
 cold-adapted	"feature:cold-adapted"	Cold-Adapted
 oozy	"feature:oozy"	Oozy
+skin artistry	"feature:skin-artistry"	Skin Artistry
 limited telepathy	"feature:limited-telepathy"	Limited Telepathy
 sightless	"feature:sightless"	Sightless
 contained emotions	"feature:contained-emotions"	Contained Emotions
@@ -361,6 +384,8 @@ atrophied	"feature:atrophied"	Atrophied
 emotionsense	"feat:emotionsense"	Emotionsense
 hydration	"feature:hydration"	Hydration
 mantle	"feature:mantle"	Mantle
+virtual storage	"feature:virtual-storage"	Virtual Storage
+robotic body	"feature:robotic-body"	Robotic Body
 plant nourishment	"feature:plant-nourishment-leshy"	Plant Nourishment (Leshy)
 six-armed	"feature:six-armed"	Six-Armed
 clan crystal	"feature:clan-crystal"	Clan Crystal
@@ -372,6 +397,7 @@ fire breath	"feature:fire-breath"	Fire Breath
 four-armed	"feature:four-armed"	Four-Armed
 constructed	"feature:constructed"	Constructed
 verdant	"feature:verdant"	Verdant
+hardlight body	"feature:hardlight-body"	Hardlight Body
 regenerative evolution	"feature:regenerative-evolution"	Regenerative Evolution
 precise hearing	"feature:precise-hearing"	Precise Hearing
 sharp teeth	"feature:sharp-teeth"	Sharp Teeth
@@ -380,12 +406,15 @@ wakeful	"feature:wakeful"	Wakeful
 land on your feet	"feature:land-on-your-feet"	Land on Your Feet
 climbing prowess	"feature:climbing-prowess"	Climbing Prowess
 change shape	"feature:change-shape"	Change Shape
+impressive endurance	"feature:impressive-endurance"	Impressive Endurance
 unshakable juggernaut	"feature:unshakable-juggernaut"	Unshakable Juggernaut
 gap influenced	"feature:gap-influenced"	Gap Influenced
 stellar senses	"feature:stellar-senses"	Stellar Senses
 ghost	"feature:ghost"	Ghost
+exocortex	"feature:exocortex"	Exocortex
 warped infinities	"feature:warped-infinities"	Warped Infinities
 resilient soul	"feature:resilient-soul"	Resilient Soul
+overclock	"feature:overclock"	Overclock
 analyst	"feature:analyst"	Analyst
 quantum will	"feature:quantum-will"	Quantum Will
 urban operator	"feature:urban-operator"	Urban Operator
@@ -395,6 +424,7 @@ connection	"feature:connection"	Connection
 through desperate times	"feature:through-desperate-times"	Through Desperate Times
 light armor expertise	"feature:light-armor-expertise"	Light Armor Expertise
 expert spellcaster	"feature:expert-spellcaster"	Expert Spellcaster
+fortrun	"feature:fortrun"	FORTRUN
 walking armory	"feature:walking-armory"	Walking Armory
 operative resilience	"feature:operative-resilience"	Operative Resilience
 inscrutable	"feature:inscrutable"	Inscrutable
@@ -407,6 +437,7 @@ weapon expertise	"feature:weapon-expertise"	Weapon Expertise
 stellar resilience	"feature:stellar-resilience"	Stellar Resilience
 weapon specialization	"feature:weapon-specialization"	Weapon Specialization
 greater resolve	"feature:greater-resolve"	Greater Resolve
+mechanical mastery	"feature:mechanical-mastery"	Mechanical Mastery
 initial epiphany	"feature:initial-epiphany"	Initial Epiphany
 operative expertise	"feature:operative-expertise"	Operative Expertise
 soldier expertise	"feature:soldier-expertise"	Soldier Expertise
@@ -416,19 +447,30 @@ erudite warrior	"feature:erudite-warrior"	Erudite Warrior
 leadership style	"feature:leadership-style"	Leadership Style
 tactical barrage	"feature:tactical-barrage"	Tactical Barrage
 infosphere director	"feature:infosphere-director"	Infosphere Director
+modify	"feature:modify"	Modify
 armor mastery	"feature:armor-mastery"	Armor Mastery
 skirmisher	"feature:skirmisher"	Skirmisher
 mystic spellcasting	"feature:mystic-spellcasting"	Mystic Spellcasting
+mechanic weapon expertise	"feature:mechanic-weapon-expertise"	Mechanic Weapon Expertise
+mechanic's ingenuity	"feature:mechanics-ingenuity"	Mechanic's Ingenuity
 solarian expertise	"feature:solarian-expertise"	Solarian Expertise
 from the shadows	"feature:from-the-shadows"	From the Shadows
+servoshell	"feature:servoshell"	Servoshell
+viper	"feature:viper"	Viper
+administrator privileges	"feature:administrator-privileges"	Administrator Privileges
 stellar partition	"feature:stellar-partition"	Stellar Partition
+medium armor mastery	"feature:medium-armor-mastery"	Medium Armor Mastery
+defensive measures	"feature:defensive-measures"	Defensive Measures
 hidden agenda	"feature:hidden-agenda"	Hidden Agenda
 specialized skill set	"feature:specialized-skill-set"	Specialized Skill Set
 stellar paragon	"feature:stellar-paragon"	Stellar Paragon
 greater weapon specialization	"feature:greater-weapon-specialization"	Greater Weapon Specialization
 legendary improvisation	"feature:legendary-improvisation"	Legendary Improvisation
 quantum thesis	"feature:quantum-thesis"	Quantum Thesis
+enduring mods	"feature:enduring-mods"	Enduring Mods
 sniper	"feature:sniper"	Sniper
+mechanical expertise	"feature:mechanical-expertise"	Mechanical Expertise
+spell cache	"feature:spell-cache"	Spell Cache
 quantum defenses	"feature:quantum-defenses"	Quantum Defenses
 solar weapon expertise	"feature:solar-weapon-expertise"	Solar Weapon Expertise
 light armor mastery	"feature:light-armor-mastery"	Light Armor Mastery
@@ -439,11 +481,15 @@ in the spotlight	"feature:in-the-spotlight"	In the Spotlight
 soldier fighting style	"feature:soldier-fighting-style"	Soldier Fighting Style
 galaxy renowned	"feature:galaxy-renowned"	Galaxy Renowned
 armor storm	"feature:armor-storm"	Armor Storm
+medium armor expertise	"feature:medium-armor-expertise"	Medium Armor Expertise
 paradox	"feature:paradox"	Paradox
 perception expertise	"feature:perception-expertise"	Perception Expertise
+drone	"feature:drone"	Drone
+turret	"feature:turret"	Turret
 weapon mastery	"feature:weapon-mastery"	Weapon Mastery
 bombard	"feature:bombard"	Bombard
 healing	"feature:healing"	Healing
+programming language	"feature:programming-language"	Programming Language
 reflex expertise	"feature:reflex-expertise"	Reflex Expertise
 sharpshooter	"feature:sharpshooter"	Sharpshooter
 master spellcaster	"feature:master-spellcaster"	Master Spellcaster
@@ -456,6 +502,7 @@ anchor	"feature:anchor"	Anchor
 gravitas	"feature:gravitas"	Gravitas
 silver tongue	"feature:silver-tongue"	Silver Tongue
 action hero	"feature:action-hero"	Action Hero
+mechanic weapon mastery	"feature:mechanic-weapon-mastery"	Mechanic Weapon Mastery
 soldier weapon expert	"feature:soldier-weapon-expert"	Soldier Weapon Expert
 incredible senses	"feature:incredible-senses"	Incredible Senses
 solarian weapon mastery	"feature:solarian-weapon-mastery"	Solarian Weapon Mastery
@@ -466,10 +513,13 @@ precog	"feature:precog"	Precog
 legendary gunner	"feature:legendary-gunner"	Legendary Gunner
 envoy directives	"feature:envoy-directives"	Envoy Directives
 akashic	"feature:akashic"	Akashic
+critical eye	"feature:critical-eye"	Critical Eye
 focused	"feature:focused"	Focused
 witchwarper spellcasting	"feature:witchwarper-spellcasting"	Witchwarper Spellcasting
 anomaly	"feature:anomaly"	Anomaly
 vitality network	"feature:vitality-network"	Vitality Network
+will expertise	"feature:will-expertise"	Will Expertise
+remote mods	"feature:remote-mods"	Remote Mods
 solarian mastery	"feature:solarian-mastery"	Solarian Mastery
 quantum field	"feature:quantum-field"	Quantum Field
 soldier's resolution	"feature:soldiers-resolution"	Soldier's Resolution
@@ -481,11 +531,17 @@ stellar attunement	"feature:stellar-attunement"	Stellar Attunement
 shadow	"feature:shadow"	Shadow
 mystic bond	"feature:mystic-bond"	Mystic Bond
 legendary soldier	"feature:legendary-soldier"	Legendary Soldier
+custom rig	"feature:custom-rig"	Custom Rig
+damage customizations	"feature:damage-customizations"	Damage Customizations
+mobile exocortex	"feature:mobile-exocortex"	Mobile Exocortex
+manifold mods	"feature:manifold-mods"	Manifold Mods
 signature spells	"feature:signature-spells"	Signature Spells
 critical aim	"feature:critical-aim"	Critical Aim
+dps++	"feature:dps"	DPS++
 primary target	"feature:primary-target"	Primary Target
 operative's specialization	"feature:operatives-specialization"	Operative's Specialization
 soldier weapon mastery	"feature:soldier-weapon-mastery"	Soldier Weapon Mastery
+mine	"feature:mine"	Mine
 spell repertoire	"feature:spell-repertoire"	Spell Repertoire
 savvy improviser	"feature:savvy-improviser"	Savvy Improviser
 improvised mastery	"feature:improvised-mastery"	Improvised Mastery
@@ -494,10 +550,14 @@ on the move	"feature:on-the-move"	On the Move
 from the front	"feature:from-the-front"	From the Front
 infiltrator	"feature:infiltrator"	Infiltrator
 solar manifestations	"feature:solar-manifestations"	Solar Manifestations
+technomancer spellcasting	"feature:technomancer-spellcasting"	Technomancer Spellcasting
 fortitude expertise	"feature:fortitude-expertise"	Fortitude Expertise
 armor expertise	"feature:armor-expertise"	Armor Expertise
 legendary spellcaster	"feature:legendary-spellcaster"	Legendary Spellcaster
+prodigious will	"feature:prodigious-will"	Prodigious Will
 fearsome bulwark	"feature:fearsome-bulwark"	Fearsome Bulwark
+jailbreak spell	"feature:jailbreak-spell"	Jailbreak Spell
+instant mods	"feature:instant-mods"	Instant Mods
 master gunner	"feature:master-gunner"	Master Gunner
 disciple of the cycle	"feat:disciple-of-the-cycle"	Disciple of the Cycle
 legendary troll	"feat:legendary-troll"	Legendary Troll
@@ -517,6 +577,7 @@ infodump	"feat:infodump"	Infodump
 soulfire	"feat:soulfire"	Soulfire
 copaxi superstition	"feat:copaxi-superstition"	Copaxi Superstition
 expanded expertise	"feat:expanded-expertise"	Expanded Expertise
+disorienting grenades	"feat:disorienting-grenades"	Disorienting Grenades
 strong swimmer	"feat:strong-swimmer"	Strong Swimmer
 tenacious grip	"feat:tenacious-grip"	Tenacious Grip
 izalraan hunter's shot	"feat:izalraan-hunters-shot"	Izalraan Hunter's Shot
@@ -528,14 +589,17 @@ surface strider	"feat:surface-strider"	Surface Strider
 korasha self-perfection	"feat:korasha-self-perfection"	Korasha Self-Perfection
 digital diversion	"feat:digital-diversion"	Digital Diversion
 network of know-how	"feat:network-of-know-how"	Network of Know-How
+aerobatics mastery	"feat:aerobatics-mastery"	Aerobatics Mastery
 battle focus	"feat:battle-focus"	Battle Focus
 mind over matter	"feat:mind-over-matter"	Mind Over Matter
 mental deflection	"feat:mental-deflection"	Mental Deflection
 mother tongue	"feat:mother-tongue"	Mother Tongue
 scatter thoughts	"feat:scatter-thoughts"	Scatter Thoughts
+hardlight refraction	"feat:hardlight-refraction"	Hardlight Refraction
 mission briefing	"feat:mission-briefing"	Mission Briefing
 hold hands	"feat:hold-hands"	Hold Hands
 scrub psyche	"feat:scrub-psyche"	Scrub Psyche
+debilitating exocortex	"feat:debilitating-exocortex"	Debilitating Exocortex
 quick polyp repopulation	"feat:quick-polyp-repopulation"	Quick Polyp Repopulation
 operative resiliency	"feat:operative-resiliency"	Operative Resiliency
 home turf	"feat:home-turf"	Home Turf
@@ -543,9 +607,11 @@ expanded connection	"feat:expanded-connection"	Expanded Connection
 child of the red planet	"feat:child-of-the-red-planet"	Child of the Red Planet
 philosophical damnation	"feat:philosophical-damnation"	Philosophical Damnation
 i can do better	"feat:i-can-do-better"	I Can Do Better
+soldier synchronization	"feat:soldier-synchronization"	Soldier Synchronization
 empathetic twitch	"feat:empathetic-twitch"	Empathetic Twitch
 adhesive grip	"feat:adhesive-grip"	Adhesive Grip
 1337 h@xx0r	"feat:1337-h-xx0r"	1337 H@Xx0R
+turbocharge lattice	"feat:turbocharge-lattice"	Turbocharge Lattice
 mental override	"feat:mental-override"	Mental Override
 heightened thoughtsense	"feat:heightened-thoughtsense"	Heightened Thoughtsense
 got 'em	"feat:got-em"	Got 'Em
@@ -553,12 +619,14 @@ void sight	"feat:void-sight"	Void Sight
 advanced first aid	"feat:advanced-first-aid"	Advanced First Aid
 dubious knowledge	"feat:dubious-knowledge"	Dubious Knowledge
 peacekeeper dedication	"feat:peacekeeper-dedication"	Peacekeeper Dedication
+virtualized data transmission	"feat:virtualized-data-transmission"	Virtualized Data Transmission
 bug bite	"feat:bug-bite"	Bug Bite
 seasoned	"feat:seasoned"	Seasoned
 broadside charge	"feat:broadside-charge"	Broadside Charge
 swoltrid	"feat:swoltrid"	Swoltrid
 indecisive youth	"feat:indecisive-youth"	Indecisive Youth
 red eye	"feat:red-eye"	Red Eye
+enhanced olfactory system	"feat:enhanced-olfactory-system"	Enhanced Olfactory System
 rodnarth survivor	"feat:rodnarth-survivor"	Rodnarth Survivor
 internal chemistry	"feat:internal-chemistry"	Internal Chemistry
 flamespewer	"feat:flamespewer"	Flamespewer
@@ -576,10 +644,13 @@ aggressive antlers	"feat:aggressive-antlers"	Aggressive Antlers
 bullet typhoon	"feat:bullet-typhoon"	Bullet Typhoon
 lush psychic	"feat:lush-psychic"	Lush Psychic
 nondescript features	"feat:nondescript-features"	Nondescript Features
+self-destruct	"feat:self-destruct"	Self-Destruct
 revivification protocol	"feat:revivification-protocol"	Revivification Protocol
+nanite wave	"feat:nanite-wave"	Nanite Wave
 android lore	"feat:android-lore"	Android Lore
 four-armed copaxi	"feat:four-armed-copaxi"	Four-Armed Copaxi
 shirren lore	"feat:shirren-lore"	Shirren Lore
+thresher ko-1 frame	"feat:thresher-ko-1-frame"	Thresher KO-1 Frame
 could you repeat that?	"feat:could-you-repeat-that"	Could You Repeat That?
 spiked exoskeleton	"feat:spiked-exoskeleton"	Spiked Exoskeleton
 solar flare	"feat:solar-flare"	Solar Flare
@@ -590,27 +661,35 @@ exceptional reach	"feat:exceptional-reach"	Exceptional Reach
 spacewyrm slayer	"feat:spacewyrm-slayer"	Spacewyrm Slayer
 take the wheel	"feat:take-the-wheel"	Take the Wheel
 quick legs	"feat:quick-legs"	Quick Legs
+turbocharge shielding	"feat:turbocharge-shielding"	Turbocharge Shielding
 true vulkari	"feat:true-vulkari"	True Vulkari
 manifold harmonies	"feat:manifold-harmonies"	Manifold Harmonies
 shed shell	"feat:shed-shell"	Shed Shell
+hunker down	"feat:hunker-down-mechanic"	Hunker Down (Mechanic)
 thief's tale	"feat:thiefs-tale"	Thief's Tale
 show of flame	"feat:show-of-flame"	Show of Flame
 prime inheritor	"feat:prime-inheritor"	Prime Inheritor
 serpentine scurry	"feat:serpentine-scurry"	Serpentine Scurry
 elemental favor	"feat:elemental-favor"	Elemental Favor
+overclock pulse expert	"feat:overclock-pulse-expert"	Overclock Pulse Expert
 at home in my body	"feat:at-home-in-my-body"	At Home In My Body
 unstable flare	"feat:unstable-flare"	Unstable Flare
+easily augmented	"feat:easily-augmented"	Easily Augmented
+mirror shield	"feat:mirror-shield"	Mirror Shield
 instinctive collaborator	"feat:instinctive-collaborator"	Instinctive Collaborator
 gravity swipe	"feat:gravity-swipe"	Gravity Swipe
 folded paradoxes	"feat:folded-paradoxes"	Folded Paradoxes
+grenade specialist	"feat:grenade-specialist"	Grenade Specialist
 incredible initiative	"feat:incredible-initiative"	Incredible Initiative
 spread the love	"feat:spread-the-love"	Spread the Love
 dutiful adherence	"feat:dutiful-adherence"	Dutiful Adherence
 rising to the challenge	"feat:rising-to-the-challenge"	Rising to the Challenge
 quick recognition	"feat:quick-recognition"	Quick Recognition
 you've got mail	"feat:youve-got-mail"	You've Got Mail
+hotkey	"feat:hotkey"	Hotkey
 super soul!	"feat:super-soul"	Super Soul!
 master witchwarper spellcasting	"feat:master-witchwarper-spellcasting"	Master Witchwarper Spellcasting
+double debilitating exocortex	"feat:double-debilitating-exocortex"	Double Debilitating Exocortex
 go to ground!	"feat:go-to-ground"	Go to Ground!
 squirt blood	"feat:squirt-blood"	Squirt Blood
 dragon's tenacity	"feat:dragons-tenacity"	Dragon's Tenacity
@@ -622,14 +701,19 @@ weakening shot	"feat:weakening-shot"	Weakening Shot
 pull into orbit	"feat:pull-into-orbit"	Pull Into Orbit
 underfoot stampede!	"feat:underfoot-stampede"	Underfoot Stampede!
 influence	"feat:influence"	Influence
+see light through you	"feat:see-light-through-you"	See Light Through You
 energy consumption	"feat:energy-consumption"	Energy Consumption
 conglobation	"feat:conglobation"	Conglobation
 infernal bulwark	"feat:infernal-bulwark"	Infernal Bulwark
 impressive storage	"feat:impressive-storage"	Impressive Storage
 spine defense	"feat:spine-defense"	Spine Defense
 magitech core	"feat:magitech-core"	Magitech Core
+remote mods	"feat:remote-mods"	Remote Mods
+x-hat firewalker frame	"feat:x-hat-firewalker-frame"	X-Hat Firewalker Frame
 robust recovery	"feat:robust-recovery"	Robust Recovery
+sensor mask	"feat:sensor-mask"	Sensor Mask
 really get em!	"feat:really-get-em"	Really Get Em!
+extra stretchy	"feat:extra-stretchy"	Extra Stretchy
 make a tiny target	"feat:make-a-tiny-target"	Make a Tiny Target
 elusive target	"feat:elusive-target"	Elusive Target
 ancestral skills	"feat:ancestral-skills"	Ancestral Skills
@@ -651,6 +735,7 @@ underwater weapons expert	"feat:underwater-weapons-expert"	Underwater Weapons Ex
 the ancestral wellspring overflows	"feat:the-ancestral-wellspring-overflows"	The Ancestral Wellspring Overflows
 blend in	"feat:blend-in"	Blend In
 voracious bite	"feat:voracious-bite"	Voracious Bite
+improved debilitating exocortex	"feat:improved-debilitating-exocortex"	Improved Debilitating Exocortex
 perfect synergy	"feat:perfect-synergy"	Perfect Synergy
 widen field of view	"feat:widen-field-of-view"	Widen Field of View
 squishy cover	"feat:squishy-cover"	Squishy Cover
@@ -664,6 +749,7 @@ iomedae's sword	"feat:iomedaes-sword"	Iomedae's Sword
 keep them in your sights	"feat:keep-them-in-your-sights"	Keep Them in Your Sights
 muck trawler	"feat:muck-trawler"	Muck Trawler
 corpsefolk lore	"feat:corpsefolk-lore"	Corpsefolk Lore
+temp-regulators	"feat:temp-regulators"	Temp-Regulators
 hero's perseverance	"feat:heros-perseverance"	Hero's Perseverance
 network attunement	"feat:network-attunement"	Network Attunement
 gifted mentor	"feat:gifted-mentor"	Gifted Mentor
@@ -711,6 +797,7 @@ double draw	"feat:double-draw"	Double Draw
 slime spray	"feat:slime-spray"	Slime Spray
 improv workshop	"feat:improv-workshop"	Improv Workshop
 foul fragrance	"feat:foul-fragrance"	Foul Fragrance
+basic technomancer spellcasting	"feat:basic-technomancer-spellcasting"	Basic Technomancer Spellcasting
 infused spell	"feat:infused-spell"	Infused Spell
 concentrated shot	"feat:concentrated-shot"	Concentrated Shot
 bone shards	"feat:bone-shards"	Bone Shards
@@ -727,6 +814,7 @@ confabulator	"feat:confabulator"	Confabulator
 unseen tides	"feat:unseen-tides"	Unseen Tides
 let me try	"feat:let-me-try"	Let Me Try
 offensive subroutine	"feat:offensive-subroutine"	Offensive Subroutine
+open-source research	"feat:open-source-research"	Open-Source Research
 well of vitality	"feat:well-of-vitality"	Well of Vitality
 sanguine wellspring	"feat:sanguine-wellspring"	Sanguine Wellspring
 psychic droning	"feat:psychic-droning"	Psychic Droning
@@ -749,24 +837,30 @@ percussive maintenance	"feat:percussive-maintenance"	Percussive Maintenance
 sidestep	"feat:sidestep"	Sidestep
 climbing claws	"feat:climbing-claws"	Climbing Claws
 quick unlock	"feat:quick-unlock"	Quick Unlock
+energy sink	"feat:energy-sink"	Energy Sink
 nictitating membrane	"feat:nictitating-membrane"	Nictitating Membrane
 warmount shell	"feat:warmount-shell"	Warmount Shell
+expert mechanic	"feat:expert-mechanic"	Expert Mechanic
 glide	"feat:glide"	Glide
 fascinating performance	"feat:fascinating-performance"	Fascinating Performance
 triune's chosen	"feat:triunes-chosen"	Triune's Chosen
 picklecore music	"feat:picklecore-music"	Picklecore Music
 formian biotoxin	"feat:formian-biotoxin"	Formian Biotoxin
+god-vessel	"feat:god-vessel"	God-Vessel
 shifter's feint	"feat:shifters-feint"	Shifter's Feint
 dive bomb	"feat:dive-bomb"	Dive Bomb
 dead nerves	"feat:dead-nerves"	Dead Nerves
+electromagnetic pulse	"feat:electromagnetic-pulse"	Electromagnetic Pulse
 expand mental network	"feat:expand-mental-network"	Expand Mental Network
 ready for trouble	"feat:ready-for-trouble"	Ready For Trouble
+advanced technomancy	"feat:advanced-technomancy"	Advanced Technomancy
 sprinter	"feat:sprinter"	Sprinter
 czelle survivalist	"feat:czelle-survivalist"	Czelle Survivalist
 durable imas	"feat:durable-imas"	Durable IMAS
 glow painter	"feat:glow-painter"	Glow Painter
 mystic dedication	"feat:mystic-dedication"	Mystic Dedication
 flame belch	"feat:flame-belch"	Flame Belch
+modification synchronization	"feat:modification-synchronization"	Modification Synchronization
 stellar rush	"feat:stellar-rush"	Stellar Rush
 basic leadership	"feat:basic-leadership"	Basic Leadership
 practiced professional	"feat:practiced-professional"	Practiced Professional
@@ -775,6 +869,7 @@ corrosive venting	"feat:corrosive-venting"	Corrosive Venting
 coming through!	"feat:coming-through"	Coming Through!
 soldier's resiliency	"feat:soldiers-resiliency"	Soldier's Resiliency
 hammer the nail	"feat:hammer-the-nail"	Hammer the Nail
+steady modifications	"feat:steady-modifications"	Steady Modifications
 restorative shapeshifting	"feat:restorative-shapeshifting"	Restorative Shapeshifting
 switch target	"feat:switch-target"	Switch Target
 predict outcome	"feat:predict-outcome"	Predict Outcome
@@ -787,12 +882,15 @@ reflexive hypotheses	"feat:reflexive-hypotheses"	Reflexive Hypotheses
 grouchy nature	"feat:grouchy-nature"	Grouchy Nature
 well-connected	"feat:well-connected"	Well-Connected
 intimidating taunt	"feat:intimidating-taunt"	Intimidating Taunt
+dynamic frequency scaling	"feat:dynamic-frequency-scaling"	Dynamic Frequency Scaling
 connected to the cosmos	"feat:connected-to-the-cosmos"	Connected to the Cosmos
 adorable face	"feat:adorable-face"	Adorable Face
 the harder they fall	"feat:the-harder-they-fall"	The Harder They Fall
+blur the details	"feat:blur-the-details"	Blur the Details
 reactive flicker	"feat:reactive-flicker"	Reactive Flicker
 triple jump	"feat:triple-jump"	Triple Jump
 run, cowards!	"feat:run-cowards"	Run, Cowards!
+manipulate glitch	"feat:manipulate-glitch"	Manipulate Glitch
 prop closet	"feat:prop-closet"	Prop Closet
 unbound self-perfection	"feat:unbound-self-perfection"	Unbound Self-Perfection
 life preserver	"feat:life-preserver"	Life Preserver
@@ -804,11 +902,15 @@ consume flesh	"feat:consume-flesh"	Consume Flesh
 loosed psychic	"feat:loosed-psychic"	Loosed Psychic
 drop tail	"feat:drop-tail"	Drop Tail
 forager	"feat:forager"	Forager
+programmer	"feat:programmer"	Programmer
+refracting cloud	"feat:refracting-cloud"	Refracting Cloud
 vulkari spell decipher	"feat:vulkari-spell-decipher"	Vulkari Spell Decipher
 void blood	"feat:void-blood"	Void Blood
 adapted underwater brawler	"feat:adapted-underwater-brawler"	Adapted Underwater Brawler
 tectonic tactician	"feat:tectonic-tactician"	Tectonic Tactician
+superior customization	"feat:superior-customization"	Superior Customization
 kill steal	"feat:kill-steal"	Kill Steal
+delayed disable	"feat:delayed-disable"	Delayed Disable
 offensive defense	"feat:offensive-defense"	Offensive Defense
 burn up	"feat:burn-up"	Burn Up
 shared reverb	"feat:shared-reverb"	Shared Reverb
@@ -831,45 +933,61 @@ blood-tinged attack	"feat:blood-tinged-attack"	Blood-Tinged Attack
 bizarre magic	"feat:bizarre-magic"	Bizarre Magic
 delegate	"feat:delegate"	Delegate
 inexorable	"feat:inexorable"	Inexorable
+defy the past	"feat:defy-the-past"	Defy the Past
 strobe master	"feat:strobe-master"	Strobe Master
 basic mysticism	"feat:basic-mysticism"	Basic Mysticism
 pinpoint thoughtsense	"feat:pinpoint-thoughtsense"	Pinpoint Thoughtsense
 community raft	"feat:community-raft"	Community Raft
 legendary negotiation	"feat:legendary-negotiation"	Legendary Negotiation
+corrosive array	"feat:corrosive-array"	Corrosive Array
+troubleshooting core	"feat:troubleshooting-core"	Troubleshooting Core
+expert technomancer spellcasting	"feat:expert-technomancer-spellcasting"	Expert Technomancer Spellcasting
 razor scrap	"feat:razor-scrap"	Razor Scrap
 sanctified shell	"feat:sanctified-shell"	Sanctified Shell
 expanded senses	"feat:expanded-senses"	Expanded Senses
 life bond	"feat:life-bond"	Life Bond
+hide in plain light	"feat:hide-in-plain-light"	Hide in Plain Light
 advanced atmospheric flight	"feat:advanced-atmospheric-flight"	Advanced Atmospheric Flight
 eyes open	"feat:eyes-open"	Eyes Open
 deconstruction	"feat:deconstruction"	Deconstruction
 bond spell	"feat:bond-spell"	Bond Spell
 quick repair	"feat:quick-repair"	Quick Repair
+instant shift	"feat:instant-shift"	Instant Shift
 encyclopedic recall	"feat:encyclopedic-recall"	Encyclopedic Recall
+extra rebound	"feat:extra-rebound"	Extra Rebound
 greater unleashed anger	"feat:greater-unleashed-anger"	Greater Unleashed Anger
 gnarefuroid lore	"feat:gnarefuroid-lore"	Gnarefuroid Lore
 sarcesian lore	"feat:sarcesian-lore"	Sarcesian Lore
+inorganic adjustments	"feat:inorganic-adjustments"	Inorganic Adjustments
+turbocharge armaments	"feat:turbocharge-armaments"	Turbocharge Armaments
 sensitive antennae	"feat:sensitive-antennae"	Sensitive Antennae
 dead worlds	"feat:dead-worlds"	Dead Worlds
 glimpse the pattern	"feat:glimpse-the-pattern"	Glimpse the Pattern
 broken hand technique	"feat:broken-hand-technique"	Broken Hand Technique
 called to help	"feat:called-to-help"	Called to Help
 monstrous frenzy	"feat:monstrous-frenzy"	Monstrous Frenzy
+charging port	"feat:charging-port"	Charging Port
 toughness	"feat:toughness"	Toughness
 cyclone	"feat:cyclone"	Cyclone
 stretchy strike	"feat:stretchy-strike"	Stretchy Strike
+advanced drone	"feat:advanced-drone"	Advanced Drone
 sacrificial shell	"feat:sacrificial-shell-gnarefuroid"	Sacrificial Shell (Gnarefuroid)
 tech familiarity	"feat:tech-familiarity"	Tech Familiarity
 caustic trail	"feat:caustic-trail"	Caustic Trail
+enhanced vision	"feat:enhanced-vision"	Enhanced Vision
 breach	"feat:breach"	Breach
 four-armed climber	"feat:four-armed-climber"	Four-Armed Climber
 ikeshti lore	"feat:ikeshti-lore"	Ikeshti Lore
 tunnel vision	"feat:tunnel-vision"	Tunnel Vision
+cross-platform application	"feat:cross-platform-application"	Cross-Platform Application
 widen area	"feat:widen-area"	Widen Area
+urbanite	"feat:urbanite"	Urbanite
 charming liar	"feat:charming-liar"	Charming Liar
 absorb vibe	"feat:absorb-vibe"	Absorb Vibe
 basic gunner	"feat:basic-gunner"	Basic Gunner
+additional limbs	"feat:additional-limbs"	Additional Limbs
 new epiphany	"feat:new-epiphany"	New Epiphany
+guarded repositioning	"feat:guarded-repositioning"	Guarded Repositioning
 mighty membranes	"feat:mighty-membranes"	Mighty Membranes
 muzzle flash	"feat:muzzle-flash"	Muzzle Flash
 cut 'em deep	"feat:cut-em-deep"	Cut 'Em Deep
@@ -893,8 +1011,10 @@ do you believe this joker?	"feat:do-you-believe-this-joker"	Do You Believe This 
 digital ambassador	"feat:digital-ambassador"	Digital Ambassador
 additional lore	"feat:additional-lore"	Additional Lore
 leading role	"feat:leading-role"	Leading Role
+pharmaceutical spell	"feat:pharmaceutical-spell"	Pharmaceutical Spell
 put it back together	"feat:put-it-back-together"	Put it Back Together
 veteran trap finder	"feat:veteran-trap-finder"	Veteran Trap Finder
+auto spellshape	"feat:auto-spellshape"	Auto Spellshape
 orbital defense	"feat:orbital-defense"	Orbital Defense
 psychic mastery	"feat:psychic-mastery"	Psychic Mastery
 unstoppable directives	"feat:unstoppable-directives"	Unstoppable Directives
@@ -936,8 +1056,10 @@ damoritosh's claw	"feat:damoritoshs-claw"	Damoritosh's Claw
 steady balance	"feat:steady-balance"	Steady Balance
 eldritch bond	"feat:eldritch-bond"	Eldritch Bond
 acquire asset	"feat:acquire-asset"	Acquire Asset
+weapon mount	"feat:weapon-mount"	Weapon Mount
 shifter's squeeze	"feat:shifters-squeeze"	Shifter's Squeeze
 psychic investigation	"feat:psychic-investigation"	Psychic Investigation
+360 optics	"feat:360-optics"	360 Optics
 nanite repair	"feat:nanite-repair"	Nanite Repair
 general training	"feat:general-training"	General Training
 cellular static discharge	"feat:cellular-static-discharge"	Cellular Static Discharge
@@ -952,6 +1074,7 @@ incredible tenacity	"feat:incredible-tenacity"	Incredible Tenacity
 spectra transmission	"feat:spectra-transmission"	Spectra Transmission
 eat it!	"feat:eat-it"	Eat It!
 aspiring necrovite	"feat:aspiring-necrovite"	Aspiring Necrovite
+marathon streamer	"feat:marathon-streamer"	Marathon Streamer
 protective subroutine	"feat:protective-subroutine"	Protective Subroutine
 passive income	"feat:passive-income"	Passive Income
 adaptive talent	"feat:adaptive-talent"	Adaptive Talent
@@ -963,11 +1086,14 @@ canny survivor	"feat:canny-survivor"	Canny Survivor
 strike from the world's core	"feat:strike-from-the-worlds-core"	Strike From the World's Core
 basic soldier training	"feat:basic-soldier-training"	Basic Soldier Training
 phasorq about town	"feat:phasorq-about-town"	Phasorq About Town
+mechanical resilience	"feat:mechanical-resilience"	Mechanical Resilience
 surprising escape	"feat:surprising-escape"	Surprising Escape
 one with the stone	"feat:one-with-the-stone"	One with the Stone
 protective bulk	"feat:protective-bulk"	Protective Bulk
 enhanced echolocation	"feat:enhanced-echolocation"	Enhanced Echolocation
 enduring echolocation	"feat:enduring-echolocation"	Enduring Echolocation
+double jailbreak	"feat:double-jailbreak"	Double Jailbreak
+double detonation	"feat:double-detonation"	Double Detonation
 lie to me	"feat:lie-to-me"	Lie to Me
 horn-cone mastery	"feat:horn-cone-mastery"	Horn-Cone Mastery
 fluent in critter	"feat:fluent-in-critter"	Fluent in Critter
@@ -986,7 +1112,9 @@ harmonic convergence	"feat:harmonic-convergence"	Harmonic Convergence
 perfectly balanced	"feat:perfectly-balanced"	Perfectly Balanced
 nanite tantrum	"feat:nanite-tantrum"	Nanite Tantrum
 all hands on deck	"feat:all-hands-on-deck"	All Hands on Deck
+quick starter	"feat:quick-starter"	Quick Starter
 homeguard	"feat:homeguard"	Homeguard
+enhanced nanite armaments	"feat:enhanced-nanite-armaments"	Enhanced Nanite Armaments
 hunker down	"feat:hunker-down"	Hunker Down
 unrelenting joy	"feat:unrelenting-joy"	Unrelenting Joy
 advanced distortion	"feat:advanced-distortion"	Advanced Distortion
@@ -998,8 +1126,10 @@ kiss it better	"feat:kiss-it-better"	Kiss it Better
 smooth operator	"feat:smooth-operator"	Smooth Operator
 start again	"feat:start-again"	Start Again
 work's never done	"feat:works-never-done"	Work's Never Done
+root access	"feat:root-access"	Root Access
 carry their memories	"feat:carry-their-memories"	Carry Their Memories
 brutal barrage	"feat:brutal-barrage"	Brutal Barrage
+expansive array	"feat:expansive-array"	Expansive Array
 psychic constellation	"feat:psychic-constellation"	Psychic Constellation
 aurum authority	"feat:aurum-authority"	Aurum Authority
 hidden talent	"feat:hidden-talent"	Hidden Talent
@@ -1009,6 +1139,7 @@ clustered shots	"feat:clustered-shots"	Clustered Shots
 astrophysicist	"feat:astrophysicist"	Astrophysicist
 swerveshift	"feat:swerveshift"	Swerveshift
 shifter's reach	"feat:shifters-reach"	Shifter's Reach
+energy neutralizer	"feat:energy-neutralizer"	Energy Neutralizer
 nanite arena	"feat:nanite-arena"	Nanite Arena
 adaptable intellect	"feat:adaptable-intellect"	Adaptable Intellect
 jet	"feat:jet"	Jet
@@ -1017,7 +1148,10 @@ undead scholar	"feat:undead-scholar"	Undead Scholar
 cosmic caster	"feat:cosmic-caster"	Cosmic Caster
 phasorq whiz	"feat:phasorq-whiz"	Phasorq Whiz
 hold the line	"feat:hold-the-line"	Hold the Line
+active defense firewall	"feat:active-defense-firewall"	Active Defense Firewall
 subtle coloration	"feat:subtle-coloration"	Subtle Coloration
+extra enduring mods	"feat:extra-enduring-mods"	Extra Enduring Mods
+peacekeeper	"feat:peacekeeper"	Peacekeeper
 born to fly	"feat:born-to-fly"	Born to Fly
 brood-minder	"feat:brood-minder"	Brood-Minder
 hard-fought freedom	"feat:hard-fought-freedom"	Hard-Fought Freedom
@@ -1026,6 +1160,7 @@ ferocious berating	"feat:ferocious-berating"	Ferocious Berating
 danger awareness	"feat:danger-awareness"	Danger Awareness
 nonthreatening visage	"feat:nonthreatening-visage"	Nonthreatening Visage
 absorb magic	"feat:absorb-magic"	Absorb Magic
+double deployment	"feat:double-deployment"	Double Deployment
 arctic bite	"feat:arctic-bite"	Arctic Bite
 repurpose mystic power	"feat:repurpose-mystic-power"	Repurpose Mystic Power
 insatiable speedster	"feat:insatiable-speedster"	Insatiable Speedster
@@ -1035,10 +1170,12 @@ devastating aim	"feat:devastating-aim"	Devastating Aim
 hurry	"feat:hurry"	Hurry
 lucky improviser	"feat:lucky-improviser"	Lucky Improviser
 waste not	"feat:waste-not"	Waste Not
+verthani lore	"feat:verthani-lore"	Verthani Lore
 accelerated mind	"feat:accelerated-mind"	Accelerated Mind
 hologram skeptic	"feat:hologram-skeptic"	Hologram Skeptic
 vicious takedown	"feat:vicious-takedown"	Vicious Takedown
 natural grace	"feat:natural-grace"	Natural Grace
+junkomancer dedication	"feat:junkomancer-dedication"	Junkomancer Dedication
 experienced laborer	"feat:experienced-laborer"	Experienced Laborer
 opportune retort	"feat:opportune-retort"	Opportune Retort
 mighty guardian	"feat:mighty-guardian"	Mighty Guardian
@@ -1058,6 +1195,7 @@ expert witchwarper spellcasting	"feat:expert-witchwarper-spellcasting"	Expert Wi
 puzzling outburst	"feat:puzzling-outburst"	Puzzling Outburst
 lashunta lore	"feat:lashunta-lore"	Lashunta Lore
 devoted pet owner	"feat:devoted-pet-owner"	Devoted Pet Owner
+advanced cross-platform application	"feat:advanced-cross-platform-application"	Advanced Cross-Platform Application
 psychic fungal mastery	"feat:psychic-fungal-mastery"	Psychic Fungal Mastery
 back to back bond	"feat:back-to-back-bond"	Back to Back Bond
 floating balance	"feat:floating-balance"	Floating Balance
@@ -1069,6 +1207,7 @@ nonlethal spell	"feat:nonlethal-spell-peacekeeper"	Nonlethal Spell (Peacekeeper)
 salvo	"feat:salvo"	Salvo
 surprising pop-up	"feat:surprising-pop-up"	Surprising Pop-Up
 lengthy diversion	"feat:lengthy-diversion"	Lengthy Diversion
+secondary power source	"feat:secondary-power-source"	Secondary Power Source
 wasteland warrior	"feat:wasteland-warrior"	Wasteland Warrior
 forgotten heritage	"feat:forgotten-heritage"	Forgotten Heritage
 propulsive shield	"feat:propulsive-shield"	Propulsive Shield
@@ -1077,6 +1216,7 @@ prophet	"feat:prophet"	Prophet
 powerful leap	"feat:powerful-leap"	Powerful Leap
 bolstered by battle	"feat:bolstered-by-battle"	Bolstered By Battle
 timely team up	"feat:timely-team-up"	Timely Team Up
+sudden assistance	"feat:sudden-assistance"	Sudden Assistance
 brawler lfan	"feat:brawler-lfan"	Brawler LFAN
 mounted unity	"feat:mounted-unity"	Mounted Unity
 lifelike	"feat:lifelike"	Lifelike
@@ -1100,12 +1240,14 @@ instinctive aim	"feat:instinctive-aim"	Instinctive Aim
 powerful exhalation	"feat:powerful-exhalation"	Powerful Exhalation
 swamp walker	"feat:swamp-walker"	Swamp Walker
 trampling stride	"feat:trampling-stride"	Trampling Stride
+nanocyte dedication	"feat:nanocyte-dedication"	Nanocyte Dedication
 synthesized black hole	"feat:synthesized-black-hole"	Synthesized Black Hole
 repeating role	"feat:repeating-role"	Repeating Role
 stretching reach	"feat:stretching-reach-nuar"	Stretching Reach (Nuar)
 radiant zone	"feat:radiant-zone"	Radiant Zone
 ancestral cantrip	"feat:ancestral-cantrip"	Ancestral Cantrip
 spotlight	"feat:spotlight"	Spotlight
+vehicle pilot dedication	"feat:vehicle-pilot-dedication"	Vehicle Pilot Dedication
 encore	"feat:encore"	Encore
 foil senses	"feat:foil-senses"	Foil Senses
 according to my calculations	"feat:according-to-my-calculations"	According to My Calculations
@@ -1120,6 +1262,7 @@ suppressing fire	"feat:suppressing-fire"	Suppressing Fire
 rubbery body	"feat:rubbery-body"	Rubbery Body
 sympathetic bond	"feat:sympathetic-bond"	Sympathetic Bond
 gorge	"feat:gorge"	Gorge
+chat, help!	"feat:chat-help"	Chat, Help!
 legendary thief	"feat:legendary-thief"	Legendary Thief
 a different sort of fey	"feat:a-different-sort-of-fey"	A Different Sort of Fey
 yaraesa's antennae	"feat:yaraesas-antennae"	Yaraesa's Antennae
@@ -1140,6 +1283,7 @@ synthesize vapor	"feat:synthesize-vapor"	Synthesize Vapor
 franchise manager dedication	"feat:franchise-manager-dedication"	Franchise Manager Dedication
 promising pharmaceutical	"feat:promising-pharmaceutical"	Promising Pharmaceutical
 load-bearing hero	"feat:load-bearing-hero"	Load-Bearing Hero
+primal sabotage	"feat:primal-sabotage"	Primal Sabotage
 bullet dance	"feat:bullet-dance"	Bullet Dance
 pulonis softstep	"feat:pulonis-softstep"	Pulonis Softstep
 pahtra caterwaul	"feat:pahtra-caterwaul"	Pahtra Caterwaul
@@ -1162,6 +1306,7 @@ lfan modder	"feat:lfan-modder"	LFAN Modder
 keep rolling	"feat:keep-rolling"	Keep Rolling
 scrap shield	"feat:scrap-shield"	Scrap Shield
 zero-g tail	"feat:zero-g-tail"	Zero-G Tail
+naknight form	"feat:naknight-form"	Naknight Form
 damaya self-perfection	"feat:damaya-self-perfection"	Damaya Self-Perfection
 rush of adrenaline	"feat:rush-of-adrenaline"	Rush of Adrenaline
 wide field of view	"feat:wide-field-of-view"	Wide Field of View
@@ -1169,21 +1314,25 @@ sapping psychic	"feat:sapping-psychic"	Sapping Psychic
 let it ride	"feat:let-it-ride"	Let it Ride
 current rider	"feat:current-rider"	Current Rider
 a life for a life	"feat:a-life-for-a-life"	A Life For a Life
+cloud array	"feat:cloud-array"	Cloud Array
 brightbomb	"feat:brightbomb"	Brightbomb
 instant genetic recall	"feat:instant-genetic-recall"	Instant Genetic Recall
 efficient assistant	"feat:efficient-assistant"	Efficient Assistant
 darkvision adaptation	"feat:darkvision-adaptation"	Darkvision Adaptation
+debug spell	"feat:debug-spell"	Debug Spell
 shameless request	"feat:shameless-request"	Shameless Request
 galvanic onslaught	"feat:galvanic-onslaught"	Galvanic Onslaught
 baleful gaze	"feat:baleful-gaze"	Baleful Gaze
 sharpshooter	"feat:sharpshooter"	Sharpshooter
 extended family	"feat:extended-family"	Extended Family
 seven-eyed scrutiny	"feat:seven-eyed-scrutiny"	Seven-Eyed Scrutiny
+parallel computing	"feat:parallel-computing"	Parallel Computing
 rub it in	"feat:rub-it-in"	Rub It In
 mindward shield	"feat:mindward-shield"	Mindward Shield
 clever improviser	"feat:clever-improviser"	Clever Improviser
 absolute unit	"feat:absolute-unit"	Absolute Unit
 sigiled scales	"feat:sigiled-scales"	Sigiled Scales
+healing mines	"feat:healing-mines"	Healing Mines
 legendary medic	"feat:legendary-medic"	Legendary Medic
 group impression	"feat:group-impression"	Group Impression
 savvy architect	"feat:savvy-architect"	Savvy Architect
@@ -1194,12 +1343,15 @@ reactive shapeshifting	"feat:reactive-shapeshifting"	Reactive Shapeshifting
 titan wrestler	"feat:titan-wrestler"	Titan Wrestler
 dust devil spin	"feat:dust-devil-spin"	Dust Devil Spin
 thermal conversion	"feat:thermal-conversion"	Thermal Conversion
+hardware expansion	"feat:hardware-expansion"	Hardware Expansion
 partial corpsefolk	"feat:partial-corpsefolk"	Partial Corpsefolk
 ancestral growth	"feat:ancestral-growth"	Ancestral Growth
+akiton battery hack	"feat:akiton-battery-hack"	Akiton Battery Hack
 ghost courier dedication	"feat:ghost-courier-dedication"	Ghost Courier Dedication
 ready to roll	"feat:ready-to-roll"	Ready to Roll
 supersonic speed	"feat:supersonic-speed"	Supersonic Speed
 pardon me	"feat:pardon-me"	Pardon Me
+liminal hyperlink	"feat:liminal-hyperlink"	Liminal Hyperlink
 gift of gadrathar	"feat:gift-of-gadrathar"	Gift of Gadrathar
 unleash pneuma	"feat:unleash-pneuma"	Unleash Pneuma
 follow the bouncing maraquoi	"feat:follow-the-bouncing-maraquoi"	Follow the Bouncing Maraquoi
@@ -1209,20 +1361,27 @@ empowered scales	"feat:empowered-scales"	Empowered Scales
 call forth gravity	"feat:call-forth-gravity"	Call Forth Gravity
 cooperative	"feat:cooperative"	Cooperative
 overcrowd	"feat:overcrowd"	Overcrowd
+greater magic hack	"feat:greater-magic-hack"	Greater Magic Hack
 cat fall	"feat:cat-fall"	Cat Fall
 relentless tentacles	"feat:relentless-tentacles"	Relentless Tentacles
 major miner	"feat:major-miner"	Major Miner
+deploy bunker	"feat:deploy-bunker"	Deploy Bunker
 mutable manifestation	"feat:mutable-manifestation"	Mutable Manifestation
 raise crystalline strands	"feat:raise-crystalline-strands"	Raise Crystalline Strands
 shroud of shattered spirits	"feat:shroud-of-shattered-spirits"	Shroud of Shattered Spirits
+uncanny dash	"feat:uncanny-dash"	Uncanny Dash
+root access	"feat:root-access-sro"	Root Access (SRO)
 septocular	"feat:septocular"	Septocular
+ingenious inventor	"feat:ingenious-inventor"	Ingenious Inventor
 psychic talent	"feat:psychic-talent"	Psychic Talent
 advanced epiphany	"feat:advanced-epiphany"	Advanced Epiphany
 esoteric education	"feat:esoteric-education"	Esoteric Education
+familiar	"feat:familiar"	Familiar
 absolute empathy	"feat:absolute-empathy"	Absolute Empathy
 activate all brains!	"feat:activate-all-brains"	Activate All Brains!
 predictive positioning	"feat:predictive-positioning"	Predictive Positioning
 sticky secretions	"feat:sticky-secretions"	Sticky Secretions
+commercial customization	"feat:commercial-customization"	Commercial Customization
 sanctuary kin	"feat:sanctuary-kin"	Sanctuary Kin
 doom-strengthened	"feat:doom-strengthened"	Doom-Strengthened
 lucky shot	"feat:lucky-shot"	Lucky Shot
@@ -1230,6 +1389,7 @@ primafloral adaptation	"feat:primafloral-adaptation"	Primafloral Adaptation
 spew acidic bile	"feat:spew-acidic-bile"	Spew Acidic Bile
 you'll have to go through me!	"feat:youll-have-to-go-through-me"	You'll Have to Go Through Me!
 comfortable carrier	"feat:comfortable-carrier"	Comfortable Carrier
+jury-rigged turbocharge	"feat:jury-rigged-turbocharge"	Jury-Rigged Turbocharge
 exact retribution	"feat:exact-retribution"	Exact Retribution
 toxic breath	"feat:toxic-breath"	Toxic Breath
 persistent tactics	"feat:persistent-tactics"	Persistent Tactics
@@ -1238,6 +1398,7 @@ adaptive resistance	"feat:adaptive-resistance"	Adaptive Resistance
 hulking corpsefolk	"feat:hulking-corpsefolk"	Hulking Corpsefolk
 land feet first	"feat:land-feet-first"	Land Feet First
 fire fighter	"feat:fire-fighter"	Fire Fighter
+tactical drone	"feat:tactical-drone"	Tactical Drone
 abadarcorp rep dedication	"feat:abadar-corp-rep-dedication"	AbadarCorp Rep Dedication
 quantum research	"feat:quantum-research"	Quantum Research
 commanding height	"feat:commanding-height"	Commanding Height
@@ -1252,9 +1413,13 @@ sheltering limbs	"feat:sheltering-limbs"	Sheltering Limbs
 recognize spell	"feat:recognize-spell"	Recognize Spell
 icy spelunker	"feat:icy-spelunker"	Icy Spelunker
 sprint	"feat:sprint"	Sprint
+grenadier dedication	"feat:grenadier-dedication"	Grenadier Dedication
+leverage specs	"feat:leverage-specs"	Leverage Specs
+evolved acclimation	"feat:evolved-acclimation"	Evolved Acclimation
 distracting cling	"feat:distracting-cling"	Distracting Cling
 akashic transcendence	"feat:akashic-transcendence"	Akashic Transcendence
 aberrant thoughts	"feat:aberrant-thoughts"	Aberrant Thoughts
+pit stop	"feat:pit-stop"	Pit Stop
 elebrian cantrip	"feat:elebrian-cantrip"	Elebrian Cantrip
 zone overlap	"feat:zone-overlap"	Zone Overlap
 adapted augmentations	"feat:adapted-augmentations"	Adapted Augmentations
@@ -1262,11 +1427,15 @@ stubborn corpse	"feat:stubborn-corpse"	Stubborn Corpse
 river rider	"feat:river-rider"	River Rider
 uncanny awareness	"feat:uncanny-awareness"	Uncanny Awareness
 exclusively quadrupedal	"feat:exclusively-quadrupedal"	Exclusively Quadrupedal
+area denial turret	"feat:area-denial-turret"	Area Denial Turret
 cheek holster	"feat:cheek-holster"	Cheek Holster
+unreadable	"feat:unreadable"	Unreadable
 galaxy brain	"feat:galaxy-brain"	Galaxy Brain
 incredible ferocity	"feat:incredible-ferocity"	Incredible Ferocity
+shielded turret	"feat:shielded-turret"	Shielded Turret
 hyperfixated researcher	"feat:hyperfixated-researcher"	Hyperfixated Researcher
 face in the crowd	"feat:face-in-the-crowd"	Face in the Crowd
+universal spell bus	"feat:universal-spell-bus"	Universal Spell Bus
 pause button	"feat:pause-button"	Pause Button
 fast recovery	"feat:fast-recovery"	Fast Recovery
 binaric assault	"feat:binaric-assault"	Binaric Assault
@@ -1281,6 +1450,9 @@ complete transposition	"feat:complete-transposition"	Complete Transposition
 exceptional artisan	"feat:exceptional-artisan"	Exceptional Artisan
 sudden withdrawal	"feat:sudden-withdrawal"	Sudden Withdrawal
 hampering flare	"feat:hampering-flare"	Hampering Flare
+dual shielded defense	"feat:dual-shielded-defense"	Dual Shielded Defense
+selective blast	"feat:selective-blast"	Selective Blast
+mortal heart	"feat:mortal-heart"	Mortal Heart
 adapt to injury	"feat:adapt-to-injury"	Adapt to Injury
 tunnel scout	"feat:tunnel-scout"	Tunnel Scout
 peacekeeper adornments	"feat:peacekeeper-adornments"	Peacekeeper Adornments
@@ -1294,8 +1466,11 @@ blossoming technology	"feat:blossoming-technology"	Blossoming Technology
 vital sap	"feat:vital-sap"	Vital Sap
 bullet hell	"feat:bullet-hell"	Bullet Hell
 vibe eruption	"feat:vibe-eruption"	Vibe Eruption
+script kiddie	"feat:script-kiddie"	Script Kiddie
 magic collate ball	"feat:magic-collate-ball"	Magic Collate Ball
+medical nanites	"feat:medical-nanites"	Medical Nanites
 talon transporter	"feat:talon-transporter"	Talon Transporter
+technological superiority	"feat:technological-superiority"	Technological Superiority
 blue mood	"feat:blue-mood"	Blue Mood
 stinging tendril	"feat:stinging-tendril"	Stinging Tendril
 broodless	"feat:broodless"	Broodless
@@ -1322,6 +1497,7 @@ precise coagulation	"feat:precise-coagulation"	Precise Coagulation
 not in the face	"feat:not-in-the-face"	Not in the Face
 nanite form	"feat:nanite-form"	Nanite Form
 helping hand	"feat:helping-hand"	Helping Hand
+convertible chassis	"feat:convertible-chassis"	Convertible Chassis
 ancient izalguun engineering	"feat:ancient-izalguun-engineering"	Ancient Izalguun Engineering
 psychic master	"feat:psychic-master"	Psychic Master
 whisper to the restoring waters	"feat:whisper-to-the-restoring-waters"	Whisper to the Restoring Waters
@@ -1331,6 +1507,7 @@ quick climb	"feat:quick-climb"	Quick Climb
 mediator	"feat:mediator"	Mediator
 pharmacologically impervious	"feat:pharmacologically-impervious"	Pharmacologically Impervious
 groundbreaking stride	"feat:groundbreaking-stride"	Groundbreaking Stride
+exocortex experimenter	"feat:exocortex-experimenter"	Exocortex Experimenter
 kinesthetic awareness	"feat:kinesthetic-awareness"	Kinesthetic Awareness
 skill training	"feat:skill-training"	Skill Training
 multi-armed grab	"feat:multi-armed-grab"	Multi-Armed Grab
@@ -1338,6 +1515,7 @@ widen spell	"feat:widen-spell"	Widen Spell
 witchwarper dedication	"feat:witchwarper-dedication"	Witchwarper Dedication
 multilingual	"feat:multilingual"	Multilingual
 camouvisage	"feat:camouvisage"	Camouvisage
+enhanced energy neutralizer	"feat:enhanced-energy-neutralizer"	Enhanced Energy Neutralizer
 memories of ashok	"feat:memories-of-ashok"	Memories of Ashok
 well-loved trinket	"feat:well-loved-trinket"	Well-Loved Trinket
 scrounge for food	"feat:scrounge-for-food"	Scrounge for Food
@@ -1353,13 +1531,16 @@ diplomatic retreat	"feat:diplomatic-retreat"	Diplomatic Retreat
 proleptic parry	"feat:proleptic-parry"	Proleptic Parry
 hostile gravity	"feat:hostile-gravity"	Hostile Gravity
 attuned blow	"feat:attuned-blow"	Attuned Blow
+shield warden	"feat:shield-warden"	Shield Warden
 historian	"feat:historian"	Historian
 impeccable crafting	"feat:impeccable-crafting"	Impeccable Crafting
 body electric	"feat:body-electric"	Body Electric
+additional arms	"feat:additional-arms"	Additional Arms
 glitter everywhere	"feat:glitter-everywhere"	Glitter Everywhere
 natural ambition	"feat:natural-ambition"	Natural Ambition
 bionanite skin	"feat:bionanite-skin"	Bionanite Skin
 cheek pouches	"feat:cheek-pouches"	Cheek Pouches
+jailbreak the system	"feat:jailbreak-the-system"	Jailbreak the System
 consistently quadrupedal	"feat:consistently-quadrupedal"	Consistently Quadrupedal
 draconic lethality	"feat:draconic-lethality"	Draconic Lethality
 called to war	"feat:called-to-war"	Called to War
@@ -1370,8 +1551,10 @@ dragonkin breath	"feat:dragonkin-breath"	Dragonkin Breath
 greater warp	"feat:greater-warp"	Greater Warp
 feign death	"feat:feign-death"	Feign Death
 seismic sensitivity	"feat:seismic-sensitivity"	Seismic Sensitivity
+augmentation surgeon	"feat:augmentation-surgeon"	Augmentation Surgeon
 dragonkin lore	"feat:dragonkin-lore"	Dragonkin Lore
 travel-tongue	"feat:travel-tongue"	Travel-Tongue
+cyberbully	"feat:cyberbully"	Cyberbully
 stunt double	"feat:stunt-double"	Stunt Double
 specialty crafting	"feat:specialty-crafting"	Specialty Crafting
 um, actually	"feat:um-actually"	Um, Actually
@@ -1379,6 +1562,7 @@ a hardor in motion	"feat:a-hardor-in-motion"	A Hardor in Motion
 balancing tail	"feat:balancing-tail"	Balancing Tail
 stitch flesh	"feat:stitch-flesh"	Stitch Flesh
 dramatic reading	"feat:dramatic-reading"	Dramatic Reading
+quickened nanites	"feat:quickened-nanites"	Quickened Nanites
 fundamental understanding	"feat:fundamental-understanding"	Fundamental Understanding
 convert illumination	"feat:convert-illumination"	Convert Illumination
 ammo hoarder	"feat:ammo-hoarder"	Ammo Hoarder
@@ -1386,26 +1570,36 @@ dire armplates	"feat:dire-armplates"	Dire Armplates
 versatile outfit	"feat:versatile-outfit"	Versatile Outfit
 cite the deep lore	"feat:cite-the-deep-lore"	Cite the Deep Lore
 shobhad lore	"feat:shobhad-lore"	Shobhad Lore
+paint the future	"feat:paint-the-future"	Paint the Future
 steady descent	"feat:steady-descent"	Steady Descent
 underwater athlete	"feat:underwater-athlete"	Underwater Athlete
+tactical customization	"feat:tactical-customization"	Tactical Customization
 bonded transposition	"feat:bonded-transposition"	Bonded Transposition
 terror-forming	"feat:terror-forming"	Terror-Forming
 thoroughly slimed	"feat:thoroughly-slimed"	Thoroughly Slimed
 march! two three four	"feat:march-two-three-four"	March! Two Three Four
 twin draw	"feat:twin-draw"	Twin Draw
 dual bond	"feat:dual-bond"	Dual Bond
+airborne array	"feat:airborne-array"	Airborne Array
 quick study	"feat:quick-study"	Quick Study
 aw, nuts!	"feat:aw-nuts"	Aw, Nuts!
 silent tide	"feat:silent-tide"	Silent Tide
 shifter's orientation	"feat:shifters-orientation"	Shifter's Orientation
+galactic traveler	"feat:galactic-traveler"	Galactic Traveler
+god mode	"feat:god-mode"	God Mode
 swarm evolution	"feat:swarm-evolution"	Swarm Evolution
 anticipate danger	"feat:anticipate-danger"	Anticipate Danger
 learning experience	"feat:learning-experience"	Learning Experience
 i'll be back	"feat:ill-be-back"	I'll Be Back
+confounding aerobatics	"feat:confounding-aerobatics"	Confounding Aerobatics
+shielded projection	"feat:shielded-projection"	Shielded Projection
 wary disarmament	"feat:wary-disarmament"	Wary Disarmament
 intimidating roar	"feat:intimidating-roar"	Intimidating Roar
+restoration protocol	"feat:restoration-protocol"	Restoration Protocol
 basic stellar attunement	"feat:basic-stellar-attunement"	Basic Stellar Attunement
 draconic breath	"feat:draconic-breath"	Draconic Breath
+hardpoint	"feat:hardpoint"	Hardpoint
+superior drone	"feat:superior-drone"	Superior Drone
 fungal evolution	"feat:fungal-evolution"	Fungal Evolution
 menacing men	"feat:menacing-men"	Menacing Men
 soldier's training	"feat:soldiers-training"	Soldier's Training
@@ -1416,17 +1610,23 @@ fool the camera	"feat:fool-the-camera"	Fool the Camera
 ancestral unarmed attack	"feat:ancestral-unarmed-attack"	Ancestral Unarmed Attack
 soul-sworn oath	"feat:soul-sworn-oath"	Soul-Sworn Oath
 natural skill	"feat:natural-skill"	Natural Skill
+biotech os upgrade	"feat:biotech-os-upgrade"	Biotech Os Upgrade
 soldier's toughness	"feat:soldiers-toughness"	Soldier's Toughness
 slippery secrets	"feat:slippery-secrets"	Slippery Secrets
 clinging bite	"feat:clinging-bite"	Clinging Bite
 flexible grip	"feat:flexible-grip"	Flexible Grip
+kinetic resonator	"feat:kinetic-resonator"	Kinetic Resonator
 corporate speak	"feat:corporate-speak"	Corporate Speak
 centered mind	"feat:centered-mind"	Centered Mind
 ride	"feat:ride"	Ride
+area defender	"feat:area-defender"	Area Defender
 gooey engulf	"feat:gooey-engulf-entu"	Gooey Engulf (Entu)
 power slide	"feat:power-slide"	Power Slide
+vehicular menace	"feat:vehicular-menace"	Vehicular Menace
+enhanced familiar	"feat:enhanced-familiar"	Enhanced Familiar
 consistent communalism	"feat:consistent-communalism"	Consistent Communalism
 unleashed anger	"feat:unleashed-anger"	Unleashed Anger
+crisis care	"feat:crisis-care"	Crisis Care
 planetary bond	"feat:planetary-bond"	Planetary Bond
 vapor form	"feat:vapor-form"	Vapor Form
 stocky frame	"feat:stocky-frame"	Stocky Frame
@@ -1441,21 +1641,26 @@ weightless defense	"feat:weightless-defense"	Weightless Defense
 dragonkin weapon familiarity	"feat:dragonkin-weapon-familiarity"	Dragonkin Weapon Familiarity
 head fake	"feat:head-fake"	Head Fake
 predictive strike	"feat:predictive-strike"	Predictive Strike
+defensive driving	"feat:defensive-driving"	Defensive Driving
 know your audience	"feat:know-your-audience"	Know Your Audience
 furious flap	"feat:furious-flap"	Furious Flap
 knowledge bomb	"feat:knowledge-bomb"	Knowledge Bomb
 shifting smuggler	"feat:shifting-smuggler"	Shifting Smuggler
 cellular regeneration	"feat:cellular-regeneration"	Cellular Regeneration
+explosive shot	"feat:explosive-shot"	Explosive Shot
 allsix	"feat:allsix"	Allsix
 psychic irregularity	"feat:psychic-irregularity"	Psychic Irregularity
 world shards	"feat:world-shards"	World Shards
 communalism	"feat:communalism"	Communalism
 venomous cocktail	"feat:venomous-cocktail"	Venomous Cocktail
+off-road transport	"feat:off-road-transport"	Off-Road Transport
 immediate relaxation	"feat:immediate-relaxation"	Immediate Relaxation
 flight specialist	"feat:flight-specialist"	Flight Specialist
+incredible familiar	"feat:incredible-familiar"	Incredible Familiar
 passive environment processing	"feat:passive-environment-processing"	Passive Environment Processing
 even more smashing!	"feat:even-more-smashing"	Even More Smashing!
 goring rush	"feat:goring-rush"	Goring Rush
+electromagnetic manipulation	"feat:electromagnetic-manipulation"	Electromagnetic Manipulation
 gentle boost	"feat:gentle-boost"	Gentle Boost
 crab scuttle	"feat:crab-scuttle"	Crab Scuttle
 unexpected solution	"feat:unexpected-solution"	Unexpected Solution
@@ -1467,6 +1672,7 @@ march!	"feat:march"	March!
 biowaste schmiowaste	"feat:biowaste-schmiowaste"	Biowaste Schmiowaste
 adopted overlords	"feat:adopted-overlords"	Adopted Overlords
 medicinal trinket	"feat:medicinal-trinket"	Medicinal Trinket
+double toss	"feat:double-toss"	Double Toss
 centering scent	"feat:centering-scent"	Centering Scent
 cloud jump	"feat:cloud-jump"	Cloud Jump
 electron sprinkles	"feat:electron-sprinkles"	Electron Sprinkles
@@ -1487,6 +1693,7 @@ convert information	"feat:convert-information"	Convert Information
 pin down	"feat:pin-down"	Pin Down
 camera blur	"feat:camera-blur"	Camera Blur
 dazzling glare	"feat:dazzling-glare"	Dazzling Glare
+keeper of traditions	"feat:keeper-of-traditions"	Keeper of Traditions
 nanite armament overcharge	"feat:nanite-armament-overcharge"	Nanite Armament Overcharge
 sharpest teeth	"feat:sharpest-teeth"	Sharpest Teeth
 frenzy	"feat:frenzy"	Frenzy
@@ -1510,6 +1717,7 @@ deployed static	"feat:deployed-static"	Deployed Static
 clan crystal form	"feat:clan-crystal-form"	Clan Crystal Form
 master spy	"feat:master-spy"	Master Spy
 paint splash	"feat:paint-splash"	Paint Splash
+overclock onlaunch	"feat:overclock-onlaunch"	Overclock Onlaunch
 cautious curiosity	"feat:cautious-curiosity"	Cautious Curiosity
 impeding shot	"feat:impeding-shot"	Impeding Shot
 nanite hardlight construction	"feat:nanite-hardlight-construction"	Nanite Hardlight Construction
@@ -1523,6 +1731,7 @@ psychic paragon	"feat:psychic-paragon"	Psychic Paragon
 used to it	"feat:used-to-it"	Used to It
 peril delver	"feat:peril-delver"	Peril Delver
 sucker grip	"feat:sucker-grip"	Sucker Grip
+download all	"feat:download-all"	Download All
 fleet	"feat:fleet"	Fleet
 unlucky for some	"feat:unlucky-for-some"	Unlucky for Some
 nomad's persistence	"feat:nomads-persistence"	Nomad's Persistence
@@ -1531,6 +1740,7 @@ doctor in training	"feat:doctor-in-training"	Doctor in Training
 void stalker	"feat:void-stalker"	Void Stalker
 twin guard	"feat:twin-guard"	Twin Guard
 operative dedication	"feat:operative-dedication"	Operative Dedication
+hardlight weapon	"feat:hardlight-weapon"	Hardlight Weapon
 evasive jet	"feat:evasive-jet"	Evasive Jet
 expense account	"feat:expense-account"	Expense Account
 researched spell resistance	"feat:researched-spell-resistance"	Researched Spell Resistance
@@ -1547,11 +1757,15 @@ efficient crafter	"feat:efficient-crafter"	Efficient Crafter
 solarian's resiliency	"feat:solarians-resiliency"	Solarian's Resiliency
 contortive compression	"feat:contortive-compression"	Contortive Compression
 steady advance	"feat:steady-advance"	Steady Advance
+turbocharge batteries	"feat:turbocharge-batteries"	Turbocharge Batteries
 effortless concentration	"feat:effortless-concentration"	Effortless Concentration
 dazzling diversion	"feat:dazzling-diversion"	Dazzling Diversion
 paranoid lookout	"feat:paranoid-lookout"	Paranoid Lookout
+identity mimicry	"feat:identity-mimicry"	Identity Mimicry
 electrical engineer	"feat:electrical-engineer"	Electrical Engineer
 hair trigger	"feat:hair-trigger"	Hair Trigger
+magitech nanites	"feat:magitech-nanites"	Magitech Nanites
+basic technomancy	"feat:basic-technomancy"	Basic Technomancy
 ancestral knowledge	"feat:ancestral-knowledge"	Ancestral Knowledge
 rip current	"feat:rip-current"	Rip Current
 assurance	"feat:assurance"	Assurance
@@ -1561,6 +1775,7 @@ hampering shot	"feat:hampering-shot"	Hampering Shot
 verdant psychic	"feat:verdant-psychic"	Verdant Psychic
 chemical connoisseur	"feat:chemical-connoisseur"	Chemical Connoisseur
 parkour	"feat:parkour"	Parkour
+black hat trick	"feat:black-hat-trick"	Black Hat Trick
 alter weight	"feat:alter-weight"	Alter Weight
 get them!	"feat:get-them"	Get Them!
 fierce defender	"feat:fierce-defender"	Fierce Defender
@@ -1577,15 +1792,20 @@ unsettling display	"feat:unsettling-display"	Unsettling Display
 survivor's instincts	"feat:survivors-instincts"	Survivor's Instincts
 nonlethal spell	"feat:nonlethal-spell"	Nonlethal Spell
 retrotech	"feat:retrotech"	Retrotech
+proximity alert mines	"feat:proximity-alert-mines"	Proximity Alert Mines
 opening volley	"feat:opening-volley"	Opening Volley
 shed skin	"feat:shed-skin"	Shed Skin
+shake 'em off	"feat:shake-em-off"	Shake 'Em Off
 deadlift	"feat:deadlift"	Deadlift
 iomedae's barrage	"feat:iomedaes-barrage"	Iomedae's Barrage
+speedrun	"feat:speedrun"	Speedrun
+transmutative casing	"feat:transmutative-casing"	Transmutative Casing
 scion of the fonqon trees	"feat:scion-of-the-fonqon-trees"	Scion of the Fonqon Trees
 release radiation	"feat:release-radiation"	Release Radiation
 long whiskered	"feat:long-whiskered"	Long Whiskered
 tag team	"feat:tag-team"	Tag Team
 infernal armaments	"feat:infernal-armaments"	Infernal Armaments
+high voltage	"feat:high-voltage"	High Voltage
 natural hunter	"feat:natural-hunter"	Natural Hunter
 empathetic shout	"feat:empathetic-shout"	Empathetic Shout
 implacable grappler	"feat:implacable-grappler"	Implacable Grappler
@@ -1603,32 +1823,43 @@ inventor	"feat:inventor"	Inventor
 empathic pulse	"feat:empathic-pulse"	Empathic Pulse
 persistent confidence	"feat:persistent-confidence"	Persistent Confidence
 elebrian magic	"feat:elebrian-magic"	Elebrian Magic
+drift racer	"feat:drift-racer"	Drift Racer
 aspalasch faithful	"feat:aspalasch-faithful"	Aspalasch Faithful
 favored disguise	"feat:favored-disguise"	Favored Disguise
 weave silk balloon	"feat:weave-silk-balloon"	Weave Silk Balloon
 machine saboteur	"feat:machine-saboteur"	Machine Saboteur
+hit record	"feat:hit-record"	Hit Record
 cable slicer	"feat:cable-slicer"	Cable Slicer
 unmistakable lore	"feat:unmistakable-lore"	Unmistakable Lore
 sacrificial shell	"feat:sacrificial-shell"	Sacrificial Shell
+nanite bind	"feat:nanite-bind"	Nanite Bind
 cosmic traveler	"feat:cosmic-traveler"	Cosmic Traveler
 theory of everything	"feat:theory-of-everything"	Theory of Everything
 diverse schemes	"feat:diverse-schemes"	Diverse Schemes
+instant deployment	"feat:instant-deployment"	Instant Deployment
 absorb flame	"feat:absorb-flame"	Absorb Flame
 glitching memory	"feat:glitching-memory"	Glitching Memory
 emotional defiance	"feat:emotional-defiance"	Emotional Defiance
 shobhad weapon familiarity	"feat:shobhad-weapon-familiarity"	Shobhad Weapon Familiarity
+sro lore	"feat:sro-lore"	Sro Lore
 undead empathy	"feat:undead-empathy"	Undead Empathy
+signal relay	"feat:signal-relay"	Signal Relay
 mutantest goblin	"feat:mutantest-goblin"	Mutantest Goblin
 shifter's eye	"feat:shifters-eye"	Shifter's Eye
 adaptive coagulation	"feat:adaptive-coagulation"	Adaptive Coagulation
+blinding light	"feat:blinding-light"	Blinding Light
+coordinated fire	"feat:coordinated-fire-mechanic"	Coordinated Fire (Mechanic)
 share quantum aura	"feat:share-quantum-aura"	Share Quantum Aura
 energy eternal	"feat:energy-eternal"	Energy Eternal
 hang in there	"feat:hang-in-there"	Hang in There
 hold the link	"feat:hold-the-link"	Hold the Link
 stylish jeweler	"feat:stylish-jeweler"	Stylish Jeweler
 basic insectile flight	"feat:basic-insectile-flight"	Basic Insectile Flight
+peripheral precision	"feat:peripheral-precision"	Peripheral Precision
 convergent evolution	"feat:convergent-evolution"	Convergent Evolution
+advanced magic hack	"feat:advanced-magic-hack"	Advanced Magic Hack
 crab stand	"feat:crab-stand"	Crab Stand
+firmware enhancement	"feat:firmware-enhancement"	Firmware Enhancement
 collateral witness	"feat:collateral-witness"	Collateral Witness
 the hunter, not the hunted	"feat:the-hunter-not-the-hunted"	The Hunter, Not the Hunted
 loping vines	"feat:loping-vines"	Loping Vines
@@ -1638,6 +1869,8 @@ flickering existence	"feat:flickering-existence"	Flickering Existence
 swarm tactician	"feat:swarm-tactician"	Swarm Tactician
 electromagnetic hover	"feat:electromagnetic-hover"	Electromagnetic Hover
 gravity grasp	"feat:gravity-grasp"	Gravity Grasp
+optical upgrade	"feat:optical-upgrade"	Optical Upgrade
+dense weave musculature	"feat:dense-weave-musculature"	Dense Weave Musculature
 rat race	"feat:rat-race"	Rat Race
 adaptive echolocation	"feat:adaptive-echolocation"	Adaptive Echolocation
 urban survivalist	"feat:urban-survivalist"	Urban Survivalist
@@ -1648,10 +1881,15 @@ method actor	"feat:method-actor"	Method Actor
 undying	"feat:undying"	Undying
 burst of speed	"feat:burst-of-speed"	Burst of Speed
 cooperative soul	"feat:cooperative-soul"	Cooperative Soul
+instant install	"feat:instant-install"	Instant Install
 quadrupedal speed	"feat:quadrupedal-speed"	Quadrupedal Speed
 enlarge quantum field	"feat:enlarge-quantum-field"	Enlarge Quantum Field
+zoom in, zoom out	"feat:zoom-in-zoom-out"	Zoom In, Zoom Out
 opportunistic hug	"feat:opportunistic-hug"	Opportunistic Hug
+reinforced chassis	"feat:reinforced-chassis"	Reinforced Chassis
 quick jump	"feat:quick-jump"	Quick Jump
+overwhelming energy	"feat:overwhelming-energy"	Overwhelming Energy
+activate targeting system	"feat:activate-targeting-system"	Activate Targeting System
 relentless roller	"feat:relentless-roller"	Relentless Roller
 preternatural skill	"feat:preternatural-skill"	Preternatural Skill
 guarded thoughts	"feat:guarded-thoughts"	Guarded Thoughts
@@ -1660,8 +1898,10 @@ cloud storage	"feat:cloud-storage"	Cloud Storage
 insatiable student	"feat:insatiable-student"	Insatiable Student
 remarkable crafter	"feat:remarkable-crafter"	Remarkable Crafter
 long tail	"feat:long-tail"	Long Tail
+technomancer dedication	"feat:technomancer-dedication"	Technomancer Dedication
 iomedae's shield	"feat:iomedaes-shield"	Iomedae's Shield
 life-giving light	"feat:life-giving-light"	Life-Giving Light
+parallel reposition	"feat:parallel-reposition"	Parallel Reposition
 restorative tissues	"feat:restorative-tissues"	Restorative Tissues
 blazing corona	"feat:blazing-corona"	Blazing Corona
 undead senses	"feat:undead-senses"	Undead Senses
@@ -1670,6 +1910,7 @@ restorative chatter	"feat:restorative-chatter"	Restorative Chatter
 legendary codebreaker	"feat:legendary-codebreaker"	Legendary Codebreaker
 vengeful gore	"feat:vengeful-gore"	Vengeful Gore
 empathetic connection	"feat:empathetic-connection"	Empathetic Connection
+glitch pulse	"feat:glitch-pulse"	Glitch Pulse
 heightened paranoia	"feat:heightened-paranoia"	Heightened Paranoia
 basic witchwarper spellcasting	"feat:basic-witchwarper-spellcasting"	Basic Witchwarper Spellcasting
 radiation resistant	"feat:radiation-resistant"	Radiation Resistant
@@ -1680,9 +1921,12 @@ prehensile limbs	"feat:prehensile-limbs"	Prehensile Limbs
 remix world's rhythm	"feat:remix-worlds-rhythm"	Remix World's Rhythm
 verdant sense	"feat:verdant-sense"	Verdant Sense
 data jockey	"feat:data-jockey"	Data Jockey
+drive-by attack	"feat:drive-by-attack"	Drive-By Attack
+hover pro	"feat:hover-pro"	Hover Pro
 heroic last stand	"feat:heroic-last-stand"	Heroic Last Stand
 avid traveler	"feat:avid-traveler"	Avid Traveler
 sign language	"feat:sign-language"	Sign Language
+roadkill	"feat:roadkill"	Roadkill
 basic mystic spellcasting	"feat:basic-mystic-spellcasting"	Basic Mystic Spellcasting
 bioluminescence	"feat:bioluminescence-shirren"	Bioluminescence (Shirren)
 greater epiphany	"feat:greater-epiphany"	Greater Epiphany
@@ -1692,11 +1936,13 @@ breath control	"feat:breath-control"	Breath Control
 masks under masks	"feat:masks-under-masks"	Masks Under Masks
 underwater stalker	"feat:underwater-stalker"	Underwater Stalker
 cheer up	"feat:cheer-up"	Cheer Up
+plentiful grenades	"feat:plentiful-grenades"	Plentiful Grenades
 independent lfan	"feat:independent-lfan"	Independent LFAN
 byzantine linguistics	"feat:byzantine-linguistics"	Byzantine Linguistics
 steady trinket	"feat:steady-trinket"	Steady Trinket
 use the scenery	"feat:use-the-scenery"	Use the Scenery
 360 no scope	"feat:360-no-scope"	360 No Scope
+augmented dedication	"feat:augmented-dedication"	Augmented Dedication
 death-touched caster	"feat:death-touched-caster"	Death-Touched Caster
 combat hack	"feat:combat-hack"	Combat Hack
 on a roll	"feat:on-a-roll"	On A Roll
@@ -1709,6 +1955,7 @@ coordinated fire	"feat:coordinated-fire"	Coordinated Fire
 apocalypse burst	"feat:apocalypse-burst"	Apocalypse Burst
 massive fists	"feat:massive-fists"	Massive Fists
 meyel's tailspin	"feat:meyels-tailspin"	Meyel's Tailspin
+efficient clinician	"feat:efficient-clinician"	Efficient Clinician
 unknowing polyglot	"feat:unknowing-polyglot"	Unknowing Polyglot
 the science of motion	"feat:the-science-of-motion"	The Science of Motion
 emotional maestro	"feat:emotional-maestro"	Emotional Maestro
@@ -1720,7 +1967,9 @@ quick coercion	"feat:quick-coercion"	Quick Coercion
 startling shift	"feat:startling-shift"	Startling Shift
 tremorsense	"feat:tremorsense"	Tremorsense
 listen to the stone	"feat:listen-to-the-stone"	Listen to the Stone
+redeploy munitions	"feat:redeploy-munitions"	Redeploy Munitions
 defensive gunner	"feat:defensive-gunner"	Defensive Gunner
+living missile	"feat:living-missile"	Living Missile
 spray ink	"feat:spray-ink"	Spray Ink
 quick swim	"feat:quick-swim"	Quick Swim
 grabbing pincer	"feat:grabbing-pincer"	Grabbing Pincer
@@ -1732,8 +1981,11 @@ primal vitality	"feat:primal-vitality"	Primal Vitality
 covering fire	"feat:covering-fire"	Covering Fire
 change of plans	"feat:change-of-plans"	Change of Plans
 leader's confidence	"feat:leaders-confidence"	Leader's Confidence
+thermoelectric phase change	"feat:thermoelectric-phase-change"	Thermoelectric Phase Change
+advanced engineering	"feat:advanced-engineering"	Advanced Engineering
 cultural consumption	"feat:cultural-consumption"	Cultural Consumption
 envenom magazine	"feat:envenom-magazine"	Envenom Magazine
+fire crystal beam	"feat:fire-crystal-beam"	Fire Crystal Beam
 terrain stalker	"feat:terrain-stalker"	Terrain Stalker
 strength in numbers	"feat:strength-in-numbers"	Strength in Numbers
 prescient planner	"feat:prescient-planner"	Prescient Planner
@@ -1742,9 +1994,12 @@ fruitful psychic	"feat:fruitful-psychic"	Fruitful Psychic
 arcane sense	"feat:arcane-sense"	Arcane Sense
 gigafuroid form	"feat:gigafuroid-form"	Gigafuroid Form
 telepredict	"feat:telepredict"	Telepredict
+akashic backup	"feat:akashic-backup"	Akashic Backup
+high-tech medic	"feat:high-tech-medic"	High-Tech Medic
 determination undimmed	"feat:determination-undimmed"	Determination Undimmed
 pheromone connection	"feat:pheromone-connection"	Pheromone Connection
 memory matrix	"feat:memory-matrix"	Memory Matrix
+mobile deployment	"feat:mobile-deployment"	Mobile Deployment
 wide-spectrum artillery repulsion device	"feat:wide-spectrum-artillery-repulsion-device"	Wide-Spectrum Artillery Repulsion Device
 above and below	"feat:above-and-below"	Above and Below
 unleash sota's flame	"feat:unleash-sotas-flame"	Unleash Sota's Flame
@@ -1763,14 +2018,17 @@ sales pitch	"feat:sales-pitch"	Sales Pitch
 effortless influencer	"feat:effortless-influencer"	Effortless Influencer
 nanite armament efficiency	"feat:nanite-armament-efficiency"	Nanite Armament Efficiency
 warblood of damoritosh	"feat:warblood-of-damoritosh"	Warblood of Damoritosh
+nanomedical safeguards	"feat:nanomedical-safeguards"	Nanomedical Safeguards
 camouflage expert	"feat:camouflage-expert"	Camouflage Expert
 menacing spines	"feat:menacing-spines"	Menacing Spines
 glitch shot	"feat:glitch-shot"	Glitch Shot
+advanced pharmacologist	"feat:advanced-pharmacologist"	Advanced Pharmacologist
 working artist	"feat:working-artist"	Working Artist
 glad-hand	"feat:glad-hand"	Glad-Hand
 transforming huddle	"feat:transforming-huddle"	Transforming Huddle
 nightvision adaptation	"feat:nightvision-adaptation"	Nightvision Adaptation
 arboreal acrobat	"feat:arboreal-acrobat"	Arboreal Acrobat
+persistent mimicry	"feat:persistent-mimicry"	Persistent Mimicry
 overwhelming shot	"feat:overwhelming-shot"	Overwhelming Shot
 magical guardian	"feat:magical-guardian"	Magical Guardian
 unexpected downsize	"feat:unexpected-downsize"	Unexpected Downsize
@@ -1786,6 +2044,7 @@ nostalgia for worlds lost	"feat:nostalgia-for-worlds-lost"	Nostalgia for Worlds 
 mantarider	"feat:mantarider"	Mantarider
 exchange student	"feat:exchange-student"	Exchange Student
 meditative analysis	"feat:meditative-analysis"	Meditative Analysis
+gift grenade	"feat:gift-grenade"	Gift Grenade
 natural born speedster	"feat:natural-born-speedster"	Natural Born Speedster
 shell shower	"feat:shell-shower"	Shell Shower
 return to the river	"feat:return-to-the-river"	Return to the River
@@ -1797,14 +2056,19 @@ student of the unseen	"feat:student-of-the-unseen"	Student of the Unseen
 just kidding	"feat:just-kidding"	Just Kidding
 dauntless	"feat:dauntless"	Dauntless
 divine guidance	"feat:divine-guidance"	Divine Guidance
+critical explosion	"feat:critical-explosion"	Critical Explosion
 nanite shield	"feat:nanite-shield"	Nanite Shield
 boundless energy	"feat:boundless-energy"	Boundless Energy
 go for the eyes!	"feat:go-for-the-eyes"	Go for the Eyes!
 terrified retreat	"feat:terrified-retreat"	Terrified Retreat
 prophet's premonition	"feat:prophets-premonition"	Prophet's Premonition
+coarctated frame	"feat:coarctated-frame"	Coarctated Frame
+booster rip	"feat:booster-rip"	Booster Rip
 toxic transference	"feat:toxic-transference"	Toxic Transference
 tech caster	"feat:tech-caster"	Tech Caster
+activate repair mode	"feat:activate-repair-mode"	Activate Repair Mode
 cosmic infusion	"feat:cosmic-infusion"	Cosmic Infusion
+auto loop	"feat:auto-loop"	Auto Loop
 comfortable in your own chitin	"feat:comfortable-in-your-own-chitin"	Comfortable in Your Own Chitin
 shot on the run	"feat:shot-on-the-run"	Shot on the Run
 one-izalguun band	"feat:one-izalguun-band"	One-Izalguun Band
@@ -1814,6 +2078,7 @@ objects in motion	"feat:objects-in-motion"	Objects in Motion
 voracious reader	"feat:voracious-reader"	Voracious Reader
 always on alert	"feat:always-on-alert"	Always on Alert
 command tactics	"feat:command-tactics"	Command Tactics
+deploy motion dampener	"feat:deploy-motion-dampener"	Deploy Motion Dampener
 long-term concealment	"feat:long-term-concealment"	Long-Term Concealment
 mineral shield	"feat:mineral-shield"	Mineral Shield
 quick disguise	"feat:quick-disguise"	Quick Disguise
@@ -1825,6 +2090,7 @@ proudhome puff	"feat:proudhome-puff"	Proudhome Puff
 synchronized action	"feat:synchronized-action"	Synchronized Action
 optimistic failure	"feat:optimistic-failure"	Optimistic Failure
 emotionless	"feat:emotionless"	Emotionless
+trick of the light	"feat:trick-of-the-light"	Trick of the Light
 iomedae's helm	"feat:iomedaes-helm"	Iomedae's Helm
 drift blink	"feat:drift-blink"	Drift Blink
 battle cry	"feat:battle-cry"	Battle Cry
@@ -1832,12 +2098,14 @@ long-legged	"feat:long-legged"	Long-Legged
 management material	"feat:management-material"	Management Material
 hardy transplant	"feat:hardy-transplant"	Hardy Transplant
 menacing growl	"feat:menacing-growl"	Menacing Growl
+incognito spell	"feat:incognito-spell"	Incognito Spell
 attuned wards	"feat:attuned-wards"	Attuned Wards
 skilled bodyguard	"feat:skilled-bodyguard"	Skilled Bodyguard
 stunt work	"feat:stunt-work"	Stunt Work
 distant flare	"feat:distant-flare"	Distant Flare
 ensnaring vines	"feat:ensnaring-vines"	Ensnaring Vines
 arcane consumption	"feat:arcane-consumption"	Arcane Consumption
+anti-glitch response	"feat:anti-glitch-response"	Anti-Glitch Response
 smooth diversions	"feat:smooth-diversions"	Smooth Diversions
 range sniper	"feat:range-sniper"	Range Sniper
 four arm brains	"feat:four-arm-brains"	Four Arm Brains
@@ -1859,6 +2127,7 @@ psychic bully	"feat:psychic-bully"	Psychic Bully
 flatten body	"feat:flatten-body"	Flatten Body
 tenacious flame	"feat:tenacious-flame"	Tenacious Flame
 buoy	"feat:buoy"	Buoy
+augmented harmony	"feat:augmented-harmony"	Augmented Harmony
 shoving shot	"feat:shoving-shot"	Shoving Shot
 ignore radiation	"feat:ignore-radiation"	Ignore Radiation
 augmented shell	"feat:augmented-shell"	Augmented Shell
@@ -1872,6 +2141,7 @@ hellknight dedication	"feat:hellknight-dedication"	Hellknight Dedication
 cosmic alignment	"feat:cosmic-alignment"	Cosmic Alignment
 copaxi scent	"feat:copaxi-scent"	Copaxi Scent
 caterwaul concertina	"feat:caterwaul-concertina"	Caterwaul Concertina
+white hat hack	"feat:white-hat-hack"	White Hat Hack
 visceral warmask	"feat:visceral-warmask"	Visceral Warmask
 brainwave scanner	"feat:brainwave-scanner"	Brainwave Scanner
 advanced warp	"feat:advanced-warp"	Advanced Warp
@@ -1879,14 +2149,21 @@ inner wellspring	"feat:inner-wellspring"	Inner Wellspring
 persistent quantum field	"feat:persistent-quantum-field"	Persistent Quantum Field
 extra hands	"feat:extra-hands"	Extra Hands
 punitive strike	"feat:punitive-strike"	Punitive Strike
+that's not what i heard	"feat:thats-not-what-i-heard"	That's Not What I Heard
+foolproof debilitations	"feat:foolproof-debilitations"	Foolproof Debilitations
 moodscales	"feat:moodscales"	Moodscales
 kill shot	"feat:kill-shot"	Kill Shot
 vlaka lore	"feat:vlaka-lore"	Vlaka Lore
+tech talk	"feat:tech-talk"	Tech Talk
 broad shoulders	"feat:broad-shoulders"	Broad Shoulders
 basic warp spell	"feat:basic-warp-spell"	Basic Warp Spell
 kip up	"feat:kip-up"	Kip Up
 shobhad ferocity	"feat:shobhad-ferocity"	Shobhad Ferocity
+dirty trick	"feat:dirty-trick"	Dirty Trick
 sonic sync	"feat:sonic-sync"	Sonic Sync
+overclock spell cache	"feat:overclock-spell-cache"	Overclock Spell Cache
+tactical team-up	"feat:tactical-team-up"	Tactical Team-Up
+realistic appearance	"feat:realistic-appearance"	Realistic Appearance
 spelunker	"feat:spelunker"	Spelunker
 wild soulfeel	"feat:wild-soulfeel"	Wild Soulfeel
 crab walk	"feat:crab-walk"	Crab Walk
@@ -1897,38 +2174,50 @@ peek	"feat:peek"	Peek
 pirate's parry	"feat:pirates-parry"	Pirate's Parry
 frilled vesk glide	"feat:frilled-vesk-glide"	Frilled Vesk Glide
 group coercion	"feat:group-coercion"	Group Coercion
+spell protection protocol	"feat:spell-protection-protocol"	Spell Protection Protocol
+inject serum	"feat:inject-serum"	Inject Serum
+critical care	"feat:critical-care"	Critical Care
 spryflight	"feat:spryflight"	Spryflight
 masterful imitation	"feat:masterful-imitation"	Masterful Imitation
 beastie blood	"feat:beastie-blood"	Beastie Blood
 sky-save	"feat:sky-save"	Sky-Save
 radiant bond	"feat:radiant-bond"	Radiant Bond
+shaped blast	"feat:shaped-blast"	Shaped Blast
+eva module	"feat:eva-module"	EVA Module
 death blossom	"feat:death-blossom"	Death Blossom
 grappling theft	"feat:grappling-theft"	Grappling Theft
 fast synergy	"feat:fast-synergy"	Fast Synergy
+advanced customization	"feat:advanced-customization"	Advanced Customization
 accelerated step	"feat:accelerated-step"	Accelerated Step
 push it	"feat:push-it"	Push It
 heed the hive mind	"feat:heed-the-hive-mind"	Heed the Hive Mind
 copaxi adaptability	"feat:copaxi-adaptability"	Copaxi Adaptability
 defy gravity	"feat:defy-gravity"	Defy Gravity
+machine heart	"feat:machine-heart"	Machine Heart
 line 'em up	"feat:line-em-up"	Line 'em Up
 cellular adaptation	"feat:cellular-adaptation"	Cellular Adaptation
 arcane recall	"feat:arcane-recall"	Arcane Recall
 master mystic spellcasting	"feat:master-mystic-spellcasting"	Master Mystic Spellcasting
+medical weapon familiarity	"feat:medical-weapon-familiarity"	Medical Weapon Familiarity
 agglomerate leshy	"feat:agglomerate-leshy"	Agglomerate Leshy
 electrolocation mastery	"feat:electrolocation-mastery"	Electrolocation Mastery
 prismatic display	"feat:prismatic-display"	Prismatic Display
 gooey engulf	"feat:gooey-engulf"	Gooey Engulf
 draconic influence	"feat:draconic-influence"	Draconic Influence
+exploitive assault	"feat:exploitive-assault"	Exploitive Assault
 big stretch	"feat:big-stretch"	Big Stretch
 nimbus ward	"feat:nimbus-ward"	Nimbus Ward
 oddity identification	"feat:oddity-identification"	Oddity Identification
 dual aim	"feat:dual-aim"	Dual Aim
 crew member	"feat:crew-member"	Crew Member
+finely tuned	"feat:finely-tuned"	Finely Tuned
+log spell execution	"feat:log-spell-execution"	Log Spell Execution
 solar shield	"feat:solar-shield"	Solar Shield
 system overload	"feat:system-overload"	System Overload
 called to another world	"feat:called-to-another-world"	Called to Another World
 ride the river between	"feat:ride-the-river-between"	Ride the River Between
 seedpod lure	"feat:seedpod-lure"	Seedpod Lure
+hydraulic pistons	"feat:hydraulic-pistons"	Hydraulic Pistons
 armor ace	"feat:armor-ace"	Armor Ace
 admixture breath	"feat:admixture-breath"	Admixture Breath
 erudite offense	"feat:erudite-offense"	Erudite Offense
@@ -1939,14 +2228,17 @@ distracting gesture	"feat:distracting-gesture"	Distracting Gesture
 goolife	"feat:goolife"	Goolife
 channel the world's core	"feat:channel-the-worlds-core"	Channel the World's Core
 nanite scream	"feat:nanite-scream"	Nanite Scream
+pharmacologist dedication	"feat:pharmacologist-dedication"	Pharmacologist Dedication
 shake it off	"feat:shake-it-off"	Shake it Off
 ready for anything	"feat:ready-for-anything"	Ready for Anything
 assistant regional manager	"feat:assistant-regional-manager"	Assistant Regional Manager
 sturdy vine	"feat:sturdy-vine"	Sturdy Vine
 inner peace	"feat:inner-peace"	Inner Peace
+fast forward	"feat:fast-forward"	Fast Forward
 grandmother's lore	"feat:grandmothers-lore"	Grandmother's Lore
 unified theory	"feat:unified-theory"	Unified Theory
 scramble tech	"feat:scramble-tech"	Scramble Tech
+recalculate coordinates	"feat:recalculate-coordinates"	Recalculate Coordinates
 history buff	"feat:history-buff"	History Buff
 energy deflection	"feat:energy-deflection"	Energy Deflection
 magnetic sweeper	"feat:magnetic-sweeper"	Magnetic Sweeper
@@ -1958,6 +2250,7 @@ divine bond	"feat:divine-bond"	Divine Bond
 hypertelepathy	"feat:hypertelepathy"	Hypertelepathy
 born singing	"feat:born-singing"	Born Singing
 spore shot	"feat:spore-shot"	Spore Shot
+amplify glitch	"feat:amplify-glitch"	Amplify Glitch
 distant blur	"feat:distant-blur"	Distant Blur
 xenogourmand	"feat:xenogourmand"	Xenogourmand
 blood born	"feat:blood-born"	Blood Born
@@ -1973,8 +2266,10 @@ crash aficionado	"feat:crash-aficionado"	Crash Aficionado
 coat in bile	"feat:coat-in-bile"	Coat in Bile
 sync up	"feat:sync-up"	Sync Up
 predatory	"feat:predatory"	Predatory
+empower healing circuits	"feat:empower-healing-circuits"	Empower Healing Circuits
 compact predator	"feat:compact-predator"	Compact Predator
 multi-stemmed	"feat:multi-stemmed"	Multi-Stemmed
+apocalyptic explosions	"feat:apocalyptic-explosions"	Apocalyptic Explosions
 sense life	"feat:sense-life"	Sense Life
 phreaker	"feat:phreaker"	Phreaker
 adopted ancestry	"feat:adopted-ancestry"	Adopted Ancestry
@@ -1985,30 +2280,40 @@ spirit's protection	"feat:spirits-protection"	Spirit's Protection
 efficient motion	"feat:efficient-motion"	Efficient Motion
 twitching muscles	"feat:twitching-muscles"	Twitching Muscles
 synthetic speech	"feat:synthetic-speech"	Synthetic Speech
+debilitating nanites	"feat:debilitating-nanites"	Debilitating Nanites
 early adopter	"feat:early-adopter"	Early Adopter
 kasathan weapon familiarity	"feat:kasathan-weapon-familiarity"	Kasathan Weapon Familiarity
 dorjo darkvision	"feat:dorjo-darkvision"	Dorjo Darkvision
 pickpocket	"feat:pickpocket"	Pickpocket
+gg-os frame	"feat:gg-os-frame"	GG-OS Frame
 let's jam	"feat:lets-jam"	Let's Jam
 ancestral weapon familiarity	"feat:ancestral-weapon-familiarity-astrazoan"	Ancestral Weapon Familiarity (Astrazoan)
 heavy shell	"feat:heavy-shell"	Heavy Shell
 basic quantum field	"feat:basic-quantum-field"	Basic Quantum Field
+aerial hologram	"feat:aerial-hologram"	Aerial Hologram
 practiced leader	"feat:practiced-leader"	Practiced Leader
 shield block	"feat:shield-block"	Shield Block
 overly helpful	"feat:overly-helpful"	Overly Helpful
 rip, tear	"feat:rip-tear"	Rip, Tear
+subtle cyborg	"feat:subtle-cyborg"	Subtle Cyborg
+energy expulsion	"feat:energy-expulsion"	Energy Expulsion
 quad juggle	"feat:quad-juggle"	Quad Juggle
 death's advance	"feat:deaths-advance"	Death's Advance
+jet thrusters	"feat:jet-thrusters"	Jet Thrusters
 desert resilience	"feat:desert-resilience"	Desert Resilience
+cache caster	"feat:cache-caster"	Cache Caster
 maratan athlete	"feat:maratan-athlete"	Maratan Athlete
 dishonored contrarian	"feat:dishonored-contrarian"	Dishonored Contrarian
 horns of the hunter	"feat:horns-of-the-hunter"	Horns of the Hunter
 resonant weapon	"feat:resonant-weapon"	Resonant Weapon
 shifting plates	"feat:shifting-plates"	Shifting Plates
 pulse light	"feat:pulse-light"	Pulse Light
+shield ace dedication	"feat:shield-ace-dedication"	Shield Ace Dedication
+fabricator	"feat:fabricator"	Fabricator
 floating flight	"feat:floating-flight"	Floating Flight
 statistical anomaly	"feat:statistical-anomaly"	Statistical Anomaly
 anchoring impacts	"feat:anchoring-impacts"	Anchoring Impacts
+stretching reach	"feat:stretching-reach"	Stretching Reach
 careful strike	"feat:careful-strike"	Careful Strike
 my friends are my power!	"feat:my-friends-are-my-power"	My Friends Are My Power!
 secret-keeper	"feat:secret-keeper"	Secret-Keeper
@@ -2017,6 +2322,7 @@ legacy of betrayal	"feat:legacy-of-betrayal"	Legacy of Betrayal
 maximize profits	"feat:maximize-profits"	Maximize Profits
 borrow spell	"feat:borrow-spell"	Borrow Spell
 inheritor of star's glory	"feat:inheritor-of-stars-glory"	Inheritor of Star's Glory
+reactive firewall	"feat:reactive-firewall"	Reactive Firewall
 seedpod surveillance	"feat:seedpod-surveillance"	Seedpod Surveillance
 practical theologian	"feat:practical-theologian"	Practical Theologian
 undead slayer	"feat:undead-slayer"	Undead Slayer
@@ -2026,14 +2332,20 @@ vitality network	"feat:vitality-network"	Vitality Network
 ancestral pest	"feat:ancestral-pest"	Ancestral Pest
 planetary reincarnation	"feat:planetary-reincarnation"	Planetary Reincarnation
 prehensile tail	"feat:prehensile-tail"	Prehensile Tail
+instinctive camouflage	"feat:instinctive-camouflage"	Instinctive Camouflage
+reconfigurable frame	"feat:reconfigurable-frame"	Reconfigurable Frame
 singularity	"feat:singularity"	Singularity
 endlessly adaptive	"feat:endlessly-adaptive"	Endlessly Adaptive
 starfinder field agent dedication	"feat:starfinder-field-agent-dedication"	Starfinder Field Agent Dedication
 mazer's endurance	"feat:mazers-endurance"	Mazer's Endurance
 monster crafting	"feat:monster-crafting"	Monster Crafting
 quick install	"feat:quick-install"	Quick Install
+leverage ingenuity	"feat:leverage-ingenuity"	Leverage Ingenuity
+grenade spell	"feat:grenade-spell"	Grenade Spell
 shedding flurry	"feat:shedding-flurry"	Shedding Flurry
+boosting the basics	"feat:boosting-the-basics"	Boosting the Basics
 magical savior	"feat:magical-savior"	Magical Savior
+augmentation power surge	"feat:augmentation-power-surge"	Augmentation Power Surge
 in another life	"feat:in-another-life"	In Another Life
 drift-touched	"feat:drift-touched"	Drift-Touched
 tactical bond	"feat:tactical-bond"	Tactical Bond
@@ -2041,8 +2353,12 @@ enter rivener state	"feat:enter-rivener-state"	Enter Rivener State
 remote access	"feat:remote-access"	Remote Access
 burrowing specialist	"feat:burrowing-specialist"	Burrowing Specialist
 sense abnormalities	"feat:sense-abnormalities"	Sense Abnormalities
+dazzling surge	"feat:dazzling-surge"	Dazzling Surge
+split tunneling	"feat:split-tunneling"	Split Tunneling
 double tap	"feat:double-tap"	Double Tap
+long thrower	"feat:long-thrower"	Long Thrower
 schooled in secrets	"feat:schooled-in-secrets"	Schooled in Secrets
+emoticon slinger	"feat:emoticon-slinger"	Emoticon Slinger
 virtuosic performer	"feat:virtuosic-performer"	Virtuosic Performer
 prescient consumable	"feat:prescient-consumable"	Prescient Consumable
 incredible improvisation	"feat:incredible-improvisation"	Incredible Improvisation
@@ -2059,7 +2375,9 @@ cognitive agility	"feat:cognitive-agility"	Cognitive Agility
 predator's eye	"feat:predators-eye"	Predator's Eye
 divine-etched shell	"feat:divine-etched-shell"	Divine-Etched Shell
 cooperative nature	"feat:cooperative-nature"	Cooperative Nature
+maneuvering mines	"feat:maneuvering-mines"	Maneuvering Mines
 fungal strider	"feat:fungal-strider"	Fungal Strider
+roughcast armor	"feat:roughcast-armor"	Roughcast Armor
 ancestral paragon	"feat:ancestral-paragon"	Ancestral Paragon
 shell insurance	"feat:shell-insurance"	Shell Insurance
 veteran traveler	"feat:veteran-traveler"	Veteran Traveler
@@ -2067,9 +2385,11 @@ learned from the tunnels	"feat:learned-from-the-tunnels"	Learned From the Tunnel
 situational awareness	"feat:situational-awareness"	Situational Awareness
 code talker	"feat:code-talker"	Code Talker
 living submersible mount	"feat:living-submersible-mount"	Living Submersible Mount
+shielding kickflip	"feat:shielding-kickflip"	Shielding Kickflip
 brainsplain	"feat:brainsplain"	Brainsplain
 combine	"feat:combine"	Combine
 all-grabber stance	"feat:all-grabber-stance"	All-Grabber Stance
+master technomancer spellcasting	"feat:master-technomancer-spellcasting"	Master Technomancer Spellcasting
 ysoki lore	"feat:ysoki-lore"	Ysoki Lore
 alluring pheromones	"feat:alluring-pheromones"	Alluring Pheromones
 battle analysis	"feat:battle-analysis"	Battle Analysis
@@ -2099,6 +2419,7 @@ legendary linguist	"feat:legendary-linguist"	Legendary Linguist
 legendary sneak	"feat:legendary-sneak"	Legendary Sneak
 slip from sight	"feat:slip-from-sight"	Slip From Sight
 brave new reality	"feat:brave-new-reality"	Brave New Reality
+deflective plating	"feat:deflective-plating"	Deflective Plating
 terrifying negotiator	"feat:terrifying-negotiator"	Terrifying Negotiator
 tetrodotoxic beak	"feat:tetrodotoxic-beak"	Tetrodotoxic Beak
 heart of planets lost	"feat:heart-of-planets-lost"	Heart of Planets Lost
@@ -2106,6 +2427,7 @@ true leader	"feat:true-leader"	True Leader
 explosive deflection	"feat:explosive-deflection"	Explosive Deflection
 synchronized initiative	"feat:synchronized-initiative"	Synchronized Initiative
 run hot	"feat:run-hot"	Run Hot
+spell library	"feat:spell-library"	Spell Library
 spectrasoul	"feat:spectrasoul"	Spectrasoul
 eager assistant	"feat:eager-assistant"	Eager Assistant
 powerful limbs	"feat:powerful-limbs"	Powerful Limbs
@@ -2121,7 +2443,9 @@ get in there!	"feat:get-in-there"	Get in There!
 dermal spikes	"feat:dermal-spikes"	Dermal Spikes
 not as bad as it looked	"feat:not-as-bad-as-it-looked"	Not as Bad as it Looked
 memory hole	"feat:memory-hole"	Memory Hole
+junk barricade	"feat:junk-barricade"	Junk Barricade
 burst of strength	"feat:burst-of-strength"	Burst of Strength
+light hop	"feat:light-hop"	Light Hop
 saw it coming	"feat:saw-it-coming"	Saw it Coming
 train animal	"feat:train-animal"	Train Animal
 homebrewed core	"feat:homebrewed-core"	Homebrewed Core
@@ -2152,6 +2476,7 @@ studious engineer	"feat:studious-engineer"	Studious Engineer
 reunite	"feat:reunite"	Reunite
 wriggling contortionist	"feat:wriggling-contortionist"	Wriggling Contortionist
 your lucky number	"feat:your-lucky-number"	Your Lucky Number
+augmented perfection	"feat:augmented-perfection"	Augmented Perfection
 zero-g training	"feat:zero-g-training"	Zero-G Training
 bucking escape	"feat:bucking-escape"	Bucking Escape
 don't you die on me	"feat:dont-you-die-on-me"	Don't You Die on Me
@@ -2174,22 +2499,27 @@ fortune favors the bold	"feat:fortune-favors-the-bold"	Fortune Favors the Bold
 undead understanding	"feat:undead-understanding"	Undead Understanding
 mental interference	"feat:mental-interference"	Mental Interference
 prototype electroencephalon	"feat:prototype-electroencephalon"	Prototype Electroencephalon
+repair expert	"feat:repair-expert"	Repair Expert
 called to artistry	"feat:called-to-artistry"	Called to Artistry
+pirate spell	"feat:pirate-spell"	Pirate Spell
 solar nimbus	"feat:solar-nimbus"	Solar Nimbus
 upright rest	"feat:upright-rest"	Upright Rest
 quiet allies	"feat:quiet-allies"	Quiet Allies
 hyper	"feat:hyper"	Hyper
+reduce reuse recycle	"feat:reduce-reuse-recycle"	Reduce Reuse Recycle
 pick on someone my size	"feat:pick-on-someone-my-size"	Pick On Someone My Size
 aerial dash	"feat:aerial-dash"	Aerial Dash
 hybrid technique	"feat:hybrid-technique"	Hybrid Technique
 cannonball	"feat:cannonball"	Cannonball
 eager combatant	"feat:eager-combatant"	Eager Combatant
 hidden hands	"feat:hidden-hands"	Hidden Hands
+shroud in static	"feat:shroud-in-static"	Shroud in Static
 eternal devotion	"feat:eternal-devotion"	Eternal Devotion
 sarcesian weapon familiarity	"feat:sarcesian-weapon-familiarity"	Sarcesian Weapon Familiarity
 perfectly-attuned	"feat:perfectly-attuned"	Perfectly-Attuned
 in the face of danger	"feat:in-the-face-of-danger"	In the Face of Danger
 memories of valor	"feat:memories-of-valor"	Memories of Valor
+automated exocortex	"feat:automated-exocortex"	Automated Exocortex
 luminous wings	"feat:luminous-wings"	Luminous Wings
 hull hop	"feat:hull-hop"	Hull Hop
 transgnomanist	"feat:transgnomanist"	Transgnomanist
@@ -2202,6 +2532,8 @@ techentu	"feat:techentu"	Techentu
 memories of before	"feat:memories-of-before"	Memories of Before
 creature speech	"feat:creature-speech"	Creature Speech
 drift hop	"feat:drift-hop"	Drift Hop
+breaching grenades	"feat:breaching-grenades"	Breaching Grenades
+talented pilot	"feat:talented-pilot"	Talented Pilot
 basic distortion	"feat:basic-distortion"	Basic Distortion
 ancestral weapon familiarity	"feat:ancestral-weapon-familiarity"	Ancestral Weapon Familiarity
 shore scuttle	"feat:shore-scuttle"	Shore Scuttle
@@ -2213,6 +2545,7 @@ nuar lore	"feat:nuar-lore"	Nuar Lore
 suspend animation	"feat:suspend-animation"	Suspend Animation
 imperious nature	"feat:imperious-nature"	Imperious Nature
 newborn incarnate	"feat:newborn-incarnate"	Newborn Incarnate
+copy-paste spell	"feat:copy-paste-spell"	Copy-Paste Spell
 terrifying bravado	"feat:terrifying-bravado"	Terrifying Bravado
 propelled polyp print	"feat:propelled-polyp-print"	Propelled Polyp Print
 khizar lore	"feat:khizar-lore"	Khizar Lore
@@ -2225,7 +2558,9 @@ borai lore	"feat:borai-lore"	Borai Lore
 magic fortification	"feat:magic-fortification"	Magic Fortification
 unusual treatment	"feat:unusual-treatment"	Unusual Treatment
 paragon mageslayer	"feat:paragon-mageslayer"	Paragon Mageslayer
+parallel deployment	"feat:parallel-deployment"	Parallel Deployment
 this you, queen?	"feat:this-you-queen"	This You, Queen?
+junk ammo	"feat:junk-ammo"	Junk Ammo
 partitioned focus	"feat:partitioned-focus"	Partitioned Focus
 twisted dark zone	"feat:twisted-dark-zone"	Twisted Dark Zone
 solar rampart	"feat:solar-rampart"	Solar Rampart
@@ -2237,8 +2572,14 @@ dwarvatonic weight	"feat:dwarvatonic-weight"	Dwarvatonic Weight
 soul furnace	"feat:soul-furnace"	Soul Furnace
 scope sight	"feat:scope-sight"	Scope Sight
 nutritionist	"feat:nutritionist"	Nutritionist
+roughcast weapons	"feat:roughcast-weapons"	Roughcast Weapons
 size of the ancients	"feat:size-of-the-ancients"	Size of the Ancients
 plated deflection	"feat:plated-deflection"	Plated Deflection
+devotional's shield	"feat:devotionals-shield"	Devotional's Shield
+disinformation dealer	"feat:disinformation-dealer"	Disinformation Dealer
+basic magic hack	"feat:basic-magic-hack"	Basic Magic Hack
+tashtari cluster	"feat:tashtari-cluster"	Tashtari Cluster
+booming bootloader	"feat:booming-bootloader"	Booming Bootloader
 urchin	"feat:urchin"	Urchin
 read mental dossier	"feat:read-mental-dossier"	Read Mental Dossier
 what's mine is yours	"feat:whats-mine-is-yours"	What's Mine is Yours
@@ -2269,13 +2610,20 @@ unleash hell!	"feat:unleash-hell"	Unleash Hell!
 universal translation	"feat:universal-translation"	Universal Translation
 experienced professional	"feat:experienced-professional"	Experienced Professional
 psychic interrogation	"feat:psychic-interrogation"	Psychic Interrogation
+expanded cache	"feat:expanded-cache"	Expanded Cache
 quick break	"feat:quick-break"	Quick Break
 nimble runner	"feat:nimble-runner"	Nimble Runner
 lucky like a squox	"feat:lucky-like-a-squox"	Lucky Like A Squox
+ferrofluid defense	"feat:ferrofluid-defense"	Ferrofluid Defense
+rocket boosters	"feat:rocket-boosters"	Rocket Boosters
+climbing clamps	"feat:climbing-clamps"	Climbing Clamps
 debris zone	"feat:debris-zone"	Debris Zone
+virtual sandbox	"feat:virtual-sandbox"	Virtual Sandbox
+augmented mobility	"feat:augmented-mobility"	Augmented Mobility
 cave legs	"feat:cave-legs"	Cave Legs
 big bang	"feat:big-bang"	Big Bang
 linnorm bite	"feat:linnorm-bite"	Linnorm Bite
+energetic defender	"feat:energetic-defender"	Energetic Defender
 intimidating athlete	"feat:intimidating-athlete"	Intimidating Athlete
 revitalized by the drift	"feat:revitalized-by-the-drift"	Revitalized by the Drift
 necrotized	"feat:necrotized"	Necrotized
@@ -2283,12 +2631,14 @@ impenetrable mind	"feat:impenetrable-mind"	Impenetrable Mind
 multi-legged copaxi	"feat:multi-legged-copaxi"	Multi-Legged Copaxi
 another day	"feat:another-day"	Another Day
 termorsense	"feat:termorsense"	Termorsense
+advanced transmutative casing	"feat:advanced-transmutative-casing"	Advanced Transmutative Casing
 center thoughts	"feat:center-thoughts"	Center Thoughts
 stand aside	"feat:stand-aside"	Stand Aside
 social chameleon	"feat:social-chameleon"	Social Chameleon
 focus pheromones	"feat:focus-pheromones"	Focus Pheromones
 punishing salvo	"feat:punishing-salvo"	Punishing Salvo
 explosive engineering	"feat:explosive-engineering"	Explosive Engineering
+improved junk ammo	"feat:improved-junk-ammo"	Improved Junk Ammo
 scurry to safety	"feat:scurry-to-safety"	Scurry to Safety
 rascal-light	"feat:rascal-light"	Rascal-Light
 scrupulous stalker	"feat:scrupulous-stalker"	Scrupulous Stalker
@@ -2308,30 +2658,44 @@ survey wildlife	"feat:survey-wildlife"	Survey Wildlife
 executive aide	"feat:executive-aide"	Executive Aide
 skirmish strike	"feat:skirmish-strike"	Skirmish Strike
 dive for cover	"feat:dive-for-cover"	Dive for Cover
+long reach	"feat:long-reach"	Long Reach
+alteration array	"feat:alteration-array"	Alteration Array
+roly-polygon	"feat:roly-polygon"	Roly-Polygon
 consult the files	"feat:consult-the-files"	Consult the Files
 brutal blows	"feat:brutal-blows"	Brutal Blows
 scrapper's barricade	"feat:scrappers-barricade"	Scrapper's Barricade
 not falling for that	"feat:not-falling-for-that"	Not Falling for That
 calcifying enzymes	"feat:calcifying-enzymes"	Calcifying Enzymes
 stone-faced inscrutability	"feat:stone-faced-inscrutability"	Stone-Faced Inscrutability
+principled packer	"feat:principled-packer"	Principled Packer
 undying defiance	"feat:undying-defiance"	Undying Defiance
 skitter wrastle	"feat:skitter-wrastle"	Skitter Wrastle
 primal polyps	"feat:primal-polyps"	Primal Polyps
 dwarven zero-g familiarity	"feat:dwarven-zero-g-familiarity"	Dwarven Zero-G Familiarity
 widest field of view	"feat:widest-field-of-view-phasorq"	Widest Field of View (Phasorq)
 shambling corpsefolk	"feat:shambling-corpsefolk"	Shambling Corpsefolk
+skill download	"feat:skill-download"	Skill Download
 phishing expertise	"feat:phishing-expertise"	Phishing Expertise
+multitasker	"feat:multitasker"	Multitasker
 necrogourmand	"feat:necrogourmand"	Necrogourmand
 vault guard	"feat:vault-guard"	Vault Guard
 vicious breath	"feat:vicious-breath"	Vicious Breath
 one with the void	"feat:one-with-the-void"	One with the Void
+spinning blades	"feat:spinning-blades"	Spinning Blades
+superior transmutative casing	"feat:superior-transmutative-casing"	Superior Transmutative Casing
 stinking slime	"feat:stinking-slime"	Stinking Slime
+impressive healing mines	"feat:impressive-healing-mines"	Impressive Healing Mines
 immense gravity	"feat:immense-gravity"	Immense Gravity
 tenth life	"feat:tenth-life"	Tenth Life
+alakablam	"feat:alakablam"	Alakablam
 spellsail	"feat:spellsail"	Spellsail
 toppling shot	"feat:toppling-shot"	Toppling Shot
 solid stance	"feat:solid-stance"	Solid Stance
+transmit virus	"feat:transmit-virus"	Transmit Virus
 expanded solar reserves	"feat:expanded-solar-reserves"	Expanded Solar Reserves
+auto target	"feat:auto-target"	Auto Target
+disorienting display	"feat:disorienting-display"	Disorienting Display
+mobile exocortex	"feat:mobile-exocortex"	Mobile Exocortex
 homing mote	"feat:homing-mote"	Homing Mote
 syncretic epiphany	"feat:syncretic-epiphany"	Syncretic Epiphany
 trick magic item	"feat:trick-magic-item"	Trick Magic Item
@@ -2352,6 +2716,7 @@ experienced tracker	"feat:experienced-tracker"	Experienced Tracker
 recite gap history	"feat:recite-gap-history"	Recite Gap History
 memory shield	"feat:memory-shield"	Memory Shield
 large body, small tunnel	"feat:large-body-small-tunnel"	Large Body, Small Tunnel
+digital branding	"feat:digital-branding"	Digital Branding
 that'll show 'em	"feat:thatll-show-em"	That'll Show 'Em
 thorny	"feat:thorny"	Thorny
 invigorating trinket	"feat:invigorating-trinket"	Invigorating Trinket
@@ -2360,6 +2725,7 @@ overproduction	"feat:overproduction"	Overproduction
 craft anything	"feat:craft-anything"	Craft Anything
 vulkari item hack	"feat:vulkari-item-hack"	Vulkari Item Hack
 adaptive dermis	"feat:adaptive-dermis"	Adaptive Dermis
+plugged in	"feat:plugged-in"	Plugged In
 quickened casting	"feat:quickened-casting"	Quickened Casting
 trash tunneler	"feat:trash-tunneler"	Trash Tunneler
 unforgiving fury	"feat:unforgiving-fury"	Unforgiving Fury
@@ -2367,8 +2733,10 @@ quantum negation	"feat:quantum-negation"	Quantum Negation
 running shot	"feat:running-shot"	Running Shot
 swooping rescue	"feat:swooping-rescue"	Swooping Rescue
 rat retinal hud	"feat:rat-retinal-hud"	Rat Retinal HUD
+modify	"feat:modify"	Modify
 astrowanderer	"feat:astrowanderer"	Astrowanderer
 resilient polyps	"feat:resilient-polyps"	Resilient Polyps
+crash ready	"feat:crash-ready"	Crash Ready
 hardor spine	"feat:hardor-spine"	Hardor Spine
 fan the hammer	"feat:fan-the-hammer"	Fan the Hammer
 daredevil survivalist	"feat:daredevil-survivalist"	Daredevil Survivalist
@@ -2381,13 +2749,16 @@ press-gang the soul	"feat:press-gang-the-soul"	Press-Gang the Soul
 bonded rider	"feat:bonded-rider"	Bonded Rider
 expert mystic spellcasting	"feat:expert-mystic-spellcasting"	Expert Mystic Spellcasting
 bondbearer	"feat:bondbearer"	Bondbearer
+mechanic's ingenuity	"feat:mechanics-ingenuity"	Mechanic's Ingenuity
 flicker strike	"feat:flicker-strike"	Flicker Strike
 stout roots	"feat:stout-roots"	Stout Roots
 climbing specialist	"feat:climbing-specialist"	Climbing Specialist
 recode creation	"feat:recode-creation"	Recode Creation
 magically melodious	"feat:magically-melodious"	Magically Melodious
 quickened processor	"feat:quickened-processor"	Quickened Processor
+repair array	"feat:repair-array"	Repair Array
 vibration whiskers	"feat:vibration-whiskers"	Vibration Whiskers
+reprogram appearance	"feat:reprogram-appearance"	Reprogram Appearance
 graviton flight	"feat:graviton-flight"	Graviton Flight
 charged blood	"feat:charged-blood"	Charged Blood
 stash for later	"feat:stash-for-later"	Stash for Later
@@ -2398,6 +2769,7 @@ synergistic assistance	"feat:synergistic-assistance"	Synergistic Assistance
 diplomat's facade	"feat:diplomats-facade"	Diplomat's Facade
 toxic runoff	"feat:toxic-runoff"	Toxic Runoff
 dozens of cousins	"feat:dozens-of-cousins"	Dozens of Cousins
+networker	"feat:networker"	Networker
 overgrown psychic	"feat:overgrown-psychic"	Overgrown Psychic
 host's final gift	"feat:hosts-final-gift"	Host's Final Gift
 psychic fungus	"feat:psychic-fungus"	Psychic Fungus
@@ -2417,10 +2789,10 @@ magic coagulant	"feat:magic-coagulant"	Magic Coagulant
 launch plasma	"feat:launch-plasma"	Launch Plasma
 shiny	"feat:shiny"	Shiny
 solar wind	"feat:solar-wind"	Solar Wind
-stretching reach	"feat:stretching-reach"	Stretching Reach
 tectonic psychic	"feat:tectonic-psychic"	Tectonic Psychic
 opening roar	"feat:opening-roar"	Opening Roar
 no memory left behind	"feat:no-memory-left-behind"	No Memory Left Behind
+basic engineering	"feat:basic-engineering"	Basic Engineering
 student of the canon	"feat:student-of-the-canon"	Student of the Canon
 weapon proficiency	"feat:weapon-proficiency"	Weapon Proficiency
 constellation vortex	"feat:constellation-vortex"	Constellation Vortex
@@ -2442,9 +2814,11 @@ skyguard	"feat:skyguard"	Skyguard
 unhindered advance	"feat:unhindered-advance"	Unhindered Advance
 heads up	"feat:heads-up"	Heads Up
 symbiotic summon	"feat:symbiotic-summon"	Symbiotic Summon
+hoverbot	"feat:hoverbot"	Hoverbot
 read 'em like a book	"feat:read-em-like-a-book"	Read 'Em Like A Book
 fight for the fallen	"feat:fight-for-the-fallen"	Fight for the Fallen
 off the top of my head	"feat:off-the-top-of-my-head"	Off the Top of my Head
+innovative scientist	"feat:innovative-scientist"	Innovative Scientist
 void vision	"feat:void-vision"	Void Vision
 absorbent plating	"feat:absorbent-plating"	Absorbent Plating
 break it	"feat:break-it"	Break It
@@ -2470,13 +2844,16 @@ mascot power!	"feat:mascot-power"	Mascot Power!
 expedition assistant	"feat:expedition-assistant"	Expedition Assistant
 practiced navigator	"feat:practiced-navigator"	Practiced Navigator
 shield companion	"feat:shield-companion"	Shield Companion
+spontaneous crafting	"feat:spontaneous-crafting"	Spontaneous Crafting
 extreme accuracy	"feat:extreme-accuracy"	Extreme Accuracy
 read lips	"feat:read-lips"	Read Lips
 chitinous shield	"feat:chitinous-shield"	Chitinous Shield
+junk cobbler	"feat:junk-cobbler"	Junk Cobbler
 convert elemental essence	"feat:convert-elemental-essence"	Convert Elemental Essence
 electrify lfan	"feat:electrify-lfan"	Electrify LFAN
 need for speed	"feat:need-for-speed"	Need for Speed
 ascended stability	"feat:ascended-stability"	Ascended Stability
+data retrieval	"feat:data-retrieval"	Data Retrieval
 never the sucker	"feat:never-the-sucker"	Never the Sucker
 practiced escape	"feat:practiced-escape"	Practiced Escape
 extreme copaxi superstition	"feat:extreme-copaxi-superstition"	Extreme Copaxi Superstition
@@ -2505,6 +2882,7 @@ all in	"feat:all-in"	All In
 tripartite mind	"feat:tripartite-mind"	Tripartite Mind
 psychic investigator	"feat:psychic-investigator"	Psychic Investigator
 supreme scion	"feat:supreme-scion"	Supreme Scion
+2d in a 3d world	"feat:2d-in-a-3d-world"	2D in a 3D World
 acidic spit	"feat:acidic-spit"	Acidic Spit
 break curse	"feat:break-curse"	Break Curse
 tremor-tuned	"feat:tremor-tuned"	Tremor-Tuned
@@ -2515,6 +2893,7 @@ unliving memories	"feat:unliving-memories"	Unliving Memories
 reliable grace	"feat:reliable-grace"	Reliable Grace
 manifold evolution	"feat:manifold-evolution"	Manifold Evolution
 adjust gravity	"feat:adjust-gravity"	Adjust Gravity
+mechanic dedication	"feat:mechanic-dedication"	Mechanic Dedication
 kasatha lore	"feat:kasatha-lore"	Kasatha Lore
 vesk weapon familiarity	"feat:vesk-weapon-familiarity"	Vesk Weapon Familiarity
 touch the sky	"feat:touch-the-sky"	Touch The Sky
@@ -2528,6 +2907,9 @@ intimidating shot	"feat:intimidating-shot"	Intimidating Shot
 super climber	"feat:super-climber"	Super Climber
 contemplative lore	"feat:contemplative-lore"	Contemplative Lore
 teachings of the forgefather	"feat:teachings-of-the-forgefather"	Teachings of the Forgefather
+power absorption	"feat:power-absorption"	Power Absorption
+flying rocket punch	"feat:flying-rocket-punch"	Flying Rocket Punch
+adaptive visual receptors	"feat:adaptive-visual-receptors"	Adaptive Visual Receptors
 something to protect	"feat:something-to-protect"	Something to Protect
 call the hive	"feat:call-the-hive"	Call the Hive
 don't touch that!	"feat:dont-touch-that"	Don't Touch That!

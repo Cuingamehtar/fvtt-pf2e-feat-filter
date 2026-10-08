@@ -45,6 +45,11 @@
 			"expertise and more expertise phasorq heritage": "\"heritage:expertise-and-more-expertise-phasorq\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.0N2S5bOrXstAbMvA": {
+		"Disorienting Grenades": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.0NYtCN1pHUVry3tw": {
 		"Strong Swimmer": {
 			"you have a swim speed": "\"speed:swim\""
@@ -68,6 +73,11 @@
 	"Compendium.sf2e.feats.Item.0ZNErs9RICfOw1Nf": {
 		"Digital Diversion": {
 			"trained in computers": "\"skill:computers:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.0btB4z1Y4ow5QFxZ": {
+		"Aerobatics Mastery": {
+			"master in acrobatics": "\"skill:acrobatics:rank\">=3"
 		}
 	},
 	"Compendium.sf2e.feats.Item.0e1MBOp6r6JBOFdr": {
@@ -102,10 +112,21 @@
 			"basic mystic spellcasting": "\"feat:basic-mystic-spellcasting\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.0xhVTQwPdlwFljzj": {
+		"Soldier Synchronization": {
+			"grenadier dedication": "\"feat:grenadier-dedication\"",
+			"primary target or suppressing fire class features": "\"feature:primary-target\"|\"feature:suppressing-fire\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.12BUPDiWlvLD4TBo": {
 		"1337 H@Xx0R": {
 			"infogriefer goblin heritage": "\"heritage:infogriefer-goblin\"",
 			"expert in computers": "\"skill:computers:rank\">=2"
+		}
+	},
+	"Compendium.sf2e.feats.Item.1368tRZ6F007FIF7": {
+		"Turbocharge Lattice": {
+			"viper programming language": "\"feature:viper\"|\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.13cofwVwk4XvwNSO": {
@@ -126,6 +147,11 @@
 	"Compendium.sf2e.feats.Item.1Bt7uCW2WI4sM84P": {
 		"Dubious Knowledge": {
 			"trained in a skill with the recall knowledge action": "(\"skill:arcana:rank\">=1)\n|(\"skill:crafting:rank\">=1)\n|(\"skill:medicine:rank\">=1)\n|(\"skill:nature:rank\">=1)\n|(\"skill:occultism:rank\">=1)\n|(\"skill:religion:rank\">=1)\n|(\"skill:society:rank\">=1)\n|(\"feat-filter:lore:best:rank\">=1)"
+		}
+	},
+	"Compendium.sf2e.feats.Item.1ERCCoQE826Sqf8S": {
+		"Virtualized Data Transmission": {
+			"dps++ programming language": "\"feature:dps\"|\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.1EVHMoEDM4jg1Mkb": {
@@ -173,6 +199,16 @@
 			"verdant psychic": "\"feat:verdant-psychic\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.1kFShopd36zsmjsf": {
+		"Self-Destruct": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.1qken4xcjDOb1lRX": {
+		"Nanite Wave": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.1uOzmRSCSLM0So5v": {
 		"Spiked Exoskeleton": {
 			"rugged explorer barathu heritage": "\"heritage:rugged-explorer-barathu\""
@@ -198,6 +234,11 @@
 			"expert in piloting": "\"skill:piloting:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.27TjlN0l3WZ470vj": {
+		"Turbocharge Shielding": {
+			"fortrun programming language": "\"feature:fortrun\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.27xLGTvz21PHLHBp": {
 		"Manifold Harmonies": {
 			"hypnotic melody or shocking howl": "\"feat:hypnotic-melody\"|\"feat:shocking-howl\""
@@ -213,6 +254,11 @@
 			"liminal ryphorian heritage": "\"heritage:liminal-ryphorian\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.2TnPY3xqKkcLY5x8": {
+		"Overclock Pulse Expert": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.2VmhGAqwW3k66AvD": {
 		"At Home In My Body": {
 			"you have no augmentations that count against your augmentation limit": "you have no augmentations that count against your augmentation limit"
@@ -221,6 +267,11 @@
 	"Compendium.sf2e.feats.Item.2Ye5H37ZP0AYpxHT": {
 		"Unstable Flare": {
 			"solar barrage": "\"feat:solar-barrage\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.2ZMV4KzfCZQPRxBa": {
+		"Mirror Shield": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.2en3arTothKuIOB9": {
@@ -239,10 +290,20 @@
 			"recognize spell": "\"feat:recognize-spell\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.2veDSsZhDdP5qmFQ": {
+		"Hotkey": {
+			"anti-glitch response, light hop, or mascot living hologram heritage": "\"feat:anti-glitch-response\"|\"feat:light-hop\"|\"heritage:mascot-living-hologram\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.2xEv22i8cPgGrmBb": {
 		"Master Witchwarper Spellcasting": {
 			"expert witchwarper spellcasting": "\"feat:expert-witchwarper-spellcasting\"",
 			"legendary in arcana or occultism, depending on paradox": "((\"skill:arcana:rank\">=4)&(\"feature:analyst\"|\"feature:anomaly\"))|((\"skill:occultism:rank\">=4)&(\"feature:gap-influenced\"|\"feature:precog\"))"
+		}
+	},
+	"Compendium.sf2e.feats.Item.2yMUoh3PqLCpNkH4": {
+		"Double Debilitating Exocortex": {
+			"improved debilitating exocortex": "\"feat:improved-debilitating-exocortex\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.3DUtNXxoBNzWi3KM": {
@@ -285,6 +346,11 @@
 			"hardor spine": "\"feat:hardor-spine\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.3YWWEpymraa5vxQM": {
+		"Remote Mods": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.3ZerjLH8ls3JT6cD": {
 		"Robust Recovery": {
 			"expert in medicine": "\"skill:medicine:rank\">=2"
@@ -293,6 +359,11 @@
 	"Compendium.sf2e.feats.Item.3ahX6ykhR0eUbvGX": {
 		"Really Get Em!": {
 			"envoy dedication": "\"feat:envoy-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.3dDS1JRIas8Mk9D5": {
+		"Extra Stretchy": {
+			"wacky living hologram heritage": "\"heritage:wacky-living-hologram\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.3jq7KEJRwr5UGlYR": {
@@ -346,6 +417,11 @@
 		"Voracious Bite": {
 			"ancestral unarmed attack (jaws)": "\"ancestral-unarmed-attack:jaws\"",
 			"bug bite": "\"feat:bug-bite\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.4GAARKj7GIzCXqHR": {
+		"Improved Debilitating Exocortex": {
+			"debilitating exocortex": "\"feat:debilitating-exocortex\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.4PcTMdHFYpK7RYOe": {
@@ -458,6 +534,11 @@
 			"three or more hands": "(\"feat-filter:hands:total\">=3)"
 		}
 	},
+	"Compendium.sf2e.feats.Item.66QwnNVNQ7Z1oWgx": {
+		"Basic Technomancer Spellcasting": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.6ErQf23Gm9km8YSz": {
 		"Plant Rumor": {
 			"trained in society": "\"skill:society:rank\">=1"
@@ -491,6 +572,11 @@
 	"Compendium.sf2e.feats.Item.6eXffyvqxpIzig2O": {
 		"Offensive Subroutine": {
 			"nanite surge": "\"feat:nanite-surge\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.6ijYGQdQHCdFaDmL": {
+		"Open-Source Research": {
+			"trained in computers": "\"skill:computers:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.6jNni17eQ3k3vwbh": {
@@ -533,9 +619,19 @@
 			"master in thievery": "\"skill:thievery:rank\">=3"
 		}
 	},
+	"Compendium.sf2e.feats.Item.7HZaJdu3Ezx1zXRp": {
+		"Energy Sink": {
+			"fortrun programming language": "\"feature:fortrun\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.7J0VJ9S3MBx7pLva": {
 		"Warmount Shell": {
 			"augmented shell": "\"feat:augmented-shell\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.7JKZu3a3JiC0wBXF": {
+		"Expert Mechanic": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.7KTmO5ZTMfrGDfms": {
@@ -557,6 +653,11 @@
 		"Ready For Trouble": {
 			"expert in thievery": "\"skill:thievery:rank\">=2",
 			"xenoarchaeologist dedication": "\"feat:xenoarchaeologist-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.7fbcnz0LXKnGTYkG": {
+		"Advanced Technomancy": {
+			"basic technomancy": "\"feat:basic-technomancy\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.7kCWmCSwlKQqQkLh": {
@@ -600,9 +701,19 @@
 			"trained in intimidation": "\"skill:intimidation:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.8FInXFSYs5Eho2sr": {
+		"Dynamic Frequency Scaling": {
+			"viper programming language": "\"feature:viper\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.8MTJ72rLLLqFCKhe": {
 		"The Harder They Fall": {
 			"the bigger they are": "\"feat:the-bigger-they-are\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.8MYOadnbkBilVvgj": {
+		"Blur the Details": {
+			"shift skin": "\"speed:climb\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.8NaeI5k09p1Al1np": {
@@ -641,6 +752,16 @@
 			"trained in survival": "\"skill:survival:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.8tgfcqoK69RYv9gh": {
+		"Programmer": {
+			"trained in computers": "\"skill:computers:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.8uhOhlyw58uRHEmE": {
+		"Refracting Cloud": {
+			"cloud array": "\"feat:cloud-array\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.8wu2kshtZlfqbASt": {
 		"Vulkari Spell Decipher": {
 			"trained in arcana, nature, occultism, or religion": "(\"skill:arcana:rank\">=1)|(\"skill:nature:rank\">=1)|(\"skill:occultism:rank\">=1)|(\"skill:religion:rank\">=1)"
@@ -654,6 +775,16 @@
 	"Compendium.sf2e.feats.Item.945n4wnTxdc1v6x8": {
 		"Tectonic Tactician": {
 			"tunnel vision": "\"feat:tunnel-vision\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.97BcEtnPdUk2HzXS": {
+		"Superior Customization": {
+			"superior drone": "\"feat:superior-drone\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.9BIfqhTLrgsMQ2Bx": {
+		"Delayed Disable": {
+			"expert in thievery": "\"skill:thievery:rank\">=2"
 		}
 	},
 	"Compendium.sf2e.feats.Item.9CIKxLVRVKWnnn5o": {
@@ -721,6 +852,22 @@
 			"legendary in diplomacy": "\"skill:diplomacy:rank\">=4"
 		}
 	},
+	"Compendium.sf2e.feats.Item.A0tAJB8UpuSIUGxb": {
+		"Corrosive Array": {
+			"cloud array": "\"feat:cloud-array\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.A1s0AASv6uK4PJLg": {
+		"Troubleshooting Core": {
+			"plugged in": "\"feat:plugged-in\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.A4DqKN94cY008kWn": {
+		"Expert Technomancer Spellcasting": {
+			"basic technomancer spellcasting": "\"feat:basic-technomancer-spellcasting\"",
+			"master in arcana": "\"skill:arcana:rank\">=3"
+		}
+	},
 	"Compendium.sf2e.feats.Item.A4EDLmXBfCczp08E": {
 		"Razor Scrap": {
 			"sturdy scrap": "\"feat:sturdy-scrap\""
@@ -752,9 +899,30 @@
 			"trained in crafting": "\"skill:crafting:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.AVFcDlxRxm6bdlcj": {
+		"Instant Shift": {
+			"shift skin": "\"speed:climb\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.AY1Go7mSSbsOfiBo": {
+		"Extra Rebound": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.AYVY1hHtokfVvm00": {
 		"Greater Unleashed Anger": {
 			"unleashed anger": "\"feat:unleashed-anger\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.Aalz0UFokoztJTvo": {
+		"Inorganic Adjustments": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\"",
+			"trained in crafting or religion": "(\"skill:crafting:rank\">=1)|(\"skill:religion:rank\">=1)"
+		}
+	},
+	"Compendium.sf2e.feats.Item.AbIisgRtZ1MTOw8X": {
+		"Turbocharge Armaments": {
+			"dps++ programming language": "\"feature:dps\"|\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.AhczNO5tmDBRX4o8": {
@@ -777,6 +945,11 @@
 			"expert in athletics": "\"skill:athletics:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.AtFbqTGqXKGLhFki": {
+		"Advanced Drone": {
+			"tactical drone": "\"feat:tactical-drone\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.B6HbYsLBWb1RR6Fx": {
 		"Charming Liar": {
 			"trained in deception": "(\"skill:deception:rank\">=1)"
@@ -790,6 +963,11 @@
 	"Compendium.sf2e.feats.Item.BG4JNxkFYzGD2rJs": {
 		"New Epiphany": {
 			"expert in a connection skill other than that of your chosen connection": "(\"feature:akashic\"&((\"skill:nature:rank\">=2)|(\"skill:medicine:rank\">=2)|(\"skill:performance:rank\">=2)|(\"skill:stealth:rank\">=2)))\n|(\"feature:elemental\"&((\"skill:occultism:rank\">=2)|(\"skill:medicine:rank\">=2)|(\"skill:performance:rank\">=2)|(\"skill:stealth:rank\">=2)))\n|(\"feature:healing\"&((\"skill:occultism:rank\">=2)|(\"skill:nature:rank\">=2)|(\"skill:performance:rank\">=2)|(\"skill:stealth:rank\">=2)))\n|(\"feature:rhytm\"&((\"skill:occultism:rank\">=2)|(\"skill:nature:rank\">=2)|(\"skill:medicine:rank\">=2)|(\"skill:stealth:rank\">=2)))\n|(\"feature:shadow\"&((\"skill:occultism:rank\">=2)|(\"skill:nature:rank\">=2)|(\"skill:medicine:rank\">=2)|(\"skill:performance:rank\">=2)))"
+		}
+	},
+	"Compendium.sf2e.feats.Item.BHd1h174wmq9VWXu": {
+		"Guarded Repositioning": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.BL34yKdTM1gPrBAK": {
@@ -835,6 +1013,11 @@
 	"Compendium.sf2e.feats.Item.BpeLt0TB3NiYJfSl": {
 		"Leading Role": {
 			"role repertoire": "\"feat:role repertoire\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.BsrFdVNb897HGFXw": {
+		"Pharmaceutical Spell": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.BuTSr1Lo8vRxZ2cb": {
@@ -975,6 +1158,11 @@
 			"teal-blooded madrosarai heritage": "\"heritage:teal-blooded-madrosarai\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.DOXImF89UwwnuKcJ": {
+		"Marathon Streamer": {
+			"trained in performance": "\"skill:performance:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.DP5VVZHERQlYuYTa": {
 		"Protective Subroutine": {
 			"nanite surge": "\"feat:nanite-surge\""
@@ -1019,6 +1207,11 @@
 	"Compendium.sf2e.feats.Item.DsS3TFeyVQiqhr3c": {
 		"Enduring Echolocation": {
 			"enhanced echolocation": "\"feat:enhanced-echolocation\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.Dvj8faWGtj27eefJ": {
+		"Double Detonation": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.Dvz54d6aPhjsmUux": {
@@ -1076,6 +1269,16 @@
 			"three or more hands": "(\"feat-filter:hands:total\">=3)"
 		}
 	},
+	"Compendium.sf2e.feats.Item.EQ0LOA1TTAv82qsJ": {
+		"Quick Starter": {
+			"trained in piloting": "\"skill:piloting:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.ESVzgBJaAjfb5shE": {
+		"Enhanced Nanite Armaments": {
+			"alteration array": "\"feat:alteration-array\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.Ea4bswXApUsR4dGW": {
 		"Advanced Distortion": {
 			"basic distortion": "\"feat:basic-distortion\""
@@ -1106,9 +1309,19 @@
 			"brood-minder": "\"feat:brood-minder\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.EhtYkrXnKwJSqrmj": {
+		"Root Access": {
+			"administrator privileges": "\"feature:administrator-privileges\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.EkWxHNgjU56Fp62S": {
 		"Carry Their Memories": {
 			"cite the deep lore": "\"feat:cite-the-deep-lore\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.EnkRRNSi9I0rSiSk": {
+		"Expansive Array": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.Er8wuOwAZN6cEOCU": {
@@ -1131,9 +1344,19 @@
 			"peacekeeper dedication": "\"feat:peacekeeper-dedication\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.FcTbnNn43v9gW8eX": {
+		"Active Defense Firewall": {
+			"fortrun programming language": "\"feature:fortrun\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.FlMtCbhm4ARYYhpt": {
 		"Sense Emotions": {
 			"empathic vlaka": "\"heritage:empathic-vlaka\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.FwHl8SuyRHkMXLOg": {
+		"Double Deployment": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.FwNss6LroM7KZSUB": {
@@ -1165,6 +1388,12 @@
 	"Compendium.sf2e.feats.Item.GBO7qD31Ie0lHkTX": {
 		"Vicious Takedown": {
 			"trained in athletics": "\"skill:athletics:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.GNJqfY7mNo6YsQFG": {
+		"Junkomancer Dedication": {
+			"able to cast arcane or occult spells": "\"feat-filter:spellcasting:rank\">=1",
+			"trained in crafting": "\"skill:crafting:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.GOWT8HF7qsCghlfg": {
@@ -1201,6 +1430,13 @@
 		"Expert Witchwarper Spellcasting": {
 			"basic witchwarper spellcasting": "\"feat:basic-witchwarper-spellcasting\"",
 			"master in arcana or occultism, depending on paradox": "((\"skill:arcana:rank\">=3)&(\"feature:analyst\"|\"feature:anomaly\"))|((\"skill:occultism:rank\">=3)&(\"feature:gap-influenced\"|\"feature:precog\"))"
+		}
+	},
+	"Compendium.sf2e.feats.Item.GtXsLCVjuGJOAoGk": {
+		"Advanced Cross-Platform Application": {
+			"advanced magic hack": "\"feat:advanced-magic-hack\"",
+			"greater magic hack": "\"feat:greater-magic-hack\"",
+			"cross-platform application": "\"feat:cross-platform-application\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.GuDgLbliZdWpHPYd": {
@@ -1314,6 +1550,11 @@
 			"dragonkin breath": "\"feat:dragonkin-breath\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.I9NVbjWCRvnUBAUm": {
+		"Nanocyte Dedication": {
+			"constitution +2": "\"attribute:con:mod\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.IA8eJsPKwNbWOrs0": {
 		"Synthesized Black Hole": {
 			"voidcore android heritage": "\"heritage:voidcore-android\""
@@ -1327,6 +1568,11 @@
 	"Compendium.sf2e.feats.Item.ICzoR3Mm5diqAq7S": {
 		"Stretching Reach (Nuar)": {
 			"bulky nuar heritage": "\"heritage:bulky-nuar\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.IF8rTAKisq7mcjlg": {
+		"Vehicle Pilot Dedication": {
+			"trained in piloting": "\"skill:piloting:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.IJQJBnD5CjKvFYEx": {
@@ -1372,6 +1618,11 @@
 	"Compendium.sf2e.feats.Item.IYhooDxEG5NqFSom": {
 		"Gorge": {
 			"consume flesh": "\"feat:consume-flesh\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.IZSzl61zeoKPKVBF": {
+		"Chat, Help!": {
+			"master in performance": "\"skill:performance:rank\">=3"
 		}
 	},
 	"Compendium.sf2e.feats.Item.IZbjUaZI5zHTd1Vp": {
@@ -1426,6 +1677,11 @@
 			"bloodfilter orocoran heritage, trained in crafting or medicine": "\"heritage:bloodfilter-orocoran\"&((\"skill:crafting:rank\">=1)|(\"skill:medicine:rank\">=1))"
 		}
 	},
+	"Compendium.sf2e.feats.Item.J5QAMNNjs7aw7WpW": {
+		"Primal Sabotage": {
+			"expert in nature": "\"skill:nature:rank\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.JAP8KKCFe3oAhlzE": {
 		"Pulonis Softstep": {
 			"trained in acrobatics": "\"skill:acrobatics:rank\">=1"
@@ -1471,6 +1727,11 @@
 			"nimble tail": "\"feat:nimble-tail\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.JlbYIWIRm3KSz07U": {
+		"Naknight Form": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.JmLo14LlJ61halQE": {
 		"Damaya Self-Perfection": {
 			"damaya lashunta heritage": "\"heritage:damaya-lashunta\""
@@ -1484,6 +1745,11 @@
 	"Compendium.sf2e.feats.Item.JtsiGUg84RHEZW3u": {
 		"Let it Ride": {
 			"your lucky number": "\"feat:your-lucky-number\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.K1bVHYOZthCY2C8V": {
+		"Cloud Array": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.K3FU7WhB96s9ztEA": {
@@ -1507,6 +1773,11 @@
 			"master in perception": "\"perception:rank\">=3"
 		}
 	},
+	"Compendium.sf2e.feats.Item.KTnwlMa5GkNfB0Z7": {
+		"Parallel Computing": {
+			"basic technomancer spellcasting": "\"feat:basic-technomancer-spellcasting\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.KYdtXJXPBbLMRUB6": {
 		"Mindward Shield": {
 			"solar shield": "\"feat:solar-shield\""
@@ -1516,6 +1787,11 @@
 		"Absolute Unit": {
 			"proudhome pahtra heritage": "\"heritage:proudhome-pahtra\"",
 			"trained in intimidation": "\"skill:intimidation:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.KhMHNtpzGvsphdUu": {
+		"Healing Mines": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.Kk4AMZtpQnLEgN0b": {
@@ -1541,6 +1817,17 @@
 	"Compendium.sf2e.feats.Item.KxaYlC50zzHysJj8": {
 		"Titan Wrestler": {
 			"trained in athletics": "\"skill:athletics:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.L14KRt6ELsPOOmpU": {
+		"Hardware Expansion": {
+			"overclock gear": "\"feat:overclock-gear\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.L3PnS3CDaWxpZlDG": {
+		"Akiton Battery Hack": {
+			"trained in crafting": "\"skill:crafting:rank\">=1",
+			"electrical engineer": "\"feat:electrical-engineer\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.L5eWGPz5Cl7P7fpW": {
@@ -1594,6 +1881,11 @@
 			"expert in athletics": "\"skill:athletics:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.LTbnIRn6dcuh3oPW": {
+		"Deploy Bunker": {
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.LyIiPEmiTCejLvQa": {
 		"Absolute Empathy": {
 			"trained in diplomacy": "\"skill:diplomacy:rank\">=1"
@@ -1607,6 +1899,11 @@
 	"Compendium.sf2e.feats.Item.M4aHa23sh4Phpu9s": {
 		"Sticky Secretions": {
 			"clinging gnarefuroid heritage": "\"heritage:clinging-gnarefuroid\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.M4zxIqUevFPOepd2": {
+		"Commercial Customization": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.M67HrFy6LGBfU9Jv": {
@@ -1634,6 +1931,11 @@
 			"ancestral unarmed attack (burning tendril or solar flare)": "\"ancestral-unarmed-attack:burning-tendril\"|\"ancestral-unarmed-attack:solar-flare\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.MR7HChNvESbbCRQS": {
+		"Tactical Drone": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.MRfRe8pL4rzDrXRE": {
 		"AbadarCorp Rep Dedication": {
 			"trained in deception, diplomacy, or society": "(\"skill:deception:rank\">=1)|(\"skill:diplomacy:rank\">=1)|(\"skill:society:rank\">=1)"
@@ -1659,6 +1961,11 @@
 			"trained in arcana, nature, occultism or religion": "(\"skill:arcana:rank\">=1)|(\"skill:nature:rank\">=1)|(\"skill:occultism:rank\">=1)|(\"skill:religion:rank\">=1)"
 		}
 	},
+	"Compendium.sf2e.feats.Item.MmenE1IGPAhn11Hf": {
+		"Evolved Acclimation": {
+			"bioharmonic verthani heritage": "\"heritage:bioharmonic-verthani\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.MmqX1j6FVxLHW8FX": {
 		"Distracting Cling": {
 			"you have a climb speed": "\"speed:climb\""
@@ -1668,6 +1975,11 @@
 		"Akashic Transcendence": {
 			"legendary in occultism": "\"skill:occultism:rank\">=4",
 			"akashic sync": "\"feat:akashic-sync\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.Mq9lERNh4htB5qi6": {
+		"Pit Stop": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.MvdrAD88Lj9cpmQ3": {
@@ -1680,6 +1992,11 @@
 			"consistently quadrupedal": "\"feat:consistently-quadrupedal\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.MyM3lOx4I14qi046": {
+		"Area Denial Turret": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.MynMNhm17QFnLb5k": {
 		"Cheek Holster": {
 			"cheek pouches": "\"feat:cheek-pouches\""
@@ -1688,6 +2005,11 @@
 	"Compendium.sf2e.feats.Item.N0B2ArhFUVipdGV2": {
 		"Incredible Ferocity": {
 			"shobhad ferocity": "\"feat:shobhad-ferocity\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.N3bivAZwUddI4Aft": {
+		"Shielded Turret": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.N5GJdLrVfgkHd4hz": {
@@ -1725,6 +2047,16 @@
 	"Compendium.sf2e.feats.Item.NdYH8iWlYQWPW9rA": {
 		"Sudden Withdrawal": {
 			"make a tiny target": "\"feat:make-a-tiny-target\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.NjPZgnvZsBLLA79b": {
+		"Dual Shielded Defense": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.NjdSm8KRwEhnQzIf": {
+		"Selective Blast": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.NnMqtvTK2Povm72j": {
@@ -1783,6 +2115,11 @@
 			"trained in deception": "(\"skill:deception:rank\">=1)"
 		}
 	},
+	"Compendium.sf2e.feats.Item.OrmIARUOGb9Mo7wY": {
+		"Convertible Chassis": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.OuyecSkppgvS8bHV": {
 		"Ancient Izalguun Engineering": {
 			"ancient izalguun heritage": "\"heritage:ancient-izalguun\""
@@ -1821,6 +2158,11 @@
 	"Compendium.sf2e.feats.Item.P9HCz0uR6xPHuw72": {
 		"Multilingual": {
 			"trained in society": "\"skill:society:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.PLRkQOHWSQKHLAwD": {
+		"Enhanced Energy Neutralizer": {
+			"energy neutralizer": "\"feat:energy-neutralizer\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.PMTK69dBhvDkHBsx": {
@@ -1863,6 +2205,12 @@
 			"call forth gravity": "\"feat:call-forth-gravity\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.Pg7ypM5Hg4UhPNy0": {
+		"Shield Warden": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\"",
+			"shield block": "\"feat:shield-block\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.PiUe3tpv7UVtnfvS": {
 		"Impeccable Crafting": {
 			"master in crafting": "\"skill:crafting:rank\">=3",
@@ -1882,6 +2230,11 @@
 	"Compendium.sf2e.feats.Item.Pow1h2QqTny9Ycmz": {
 		"Bionanite Skin": {
 			"biotech android heritage": "\"heritage:biotech-android\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.PozTqQyUgos1diDI": {
+		"Jailbreak the System": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.Pr7LsOGoVQlPGCWv": {
@@ -1904,9 +2257,19 @@
 			"expert in deception": "\"skill:deception:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.QAtnWNwYkNJ3ZxHs": {
+		"Augmentation Surgeon": {
+			"augmented dedication": "\"feat:augmented-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.QCNC3ooL3fD1y2ht": {
 		"Travel-Tongue": {
 			"avid traveler": "\"feat:avid-traveler\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.QEmNN2i5RCzhP8Db": {
+		"Cyberbully": {
+			"trained in intimidation": "\"skill:intimidation:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.QImUeDyZg8KKzNdx": {
@@ -1939,9 +2302,19 @@
 			"bulky armplates": "\"feat:bulky-armplates\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.QiAgsGKXOEtuqiML": {
+		"Paint the Future": {
+			"moodsynced verthani heritage": "\"heritage:moodsynced-verthani\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.Qlp8wThYXFBjlqZ2": {
 		"Underwater Athlete": {
 			"trained in athletics": "\"skill:athletics:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.QmXQb52CrxLdnnDd": {
+		"Tactical Customization": {
+			"tactical drone": "\"feat:tactical-drone\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.QtKp7pYd5AxUKtAs": {
@@ -1954,6 +2327,11 @@
 			"mercurial dragonkin heritage": "\"heritage:mercurial-dragonkin\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.QxxXKLBRXDgeVGA0": {
+		"Airborne Array": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.R9K6Wgm2jYQMyHGX": {
 		"Swarm Evolution": {
 			"swarm exile shirren heritage": "\"heritage:swarm-exile-shirren\""
@@ -1962,6 +2340,12 @@
 	"Compendium.sf2e.feats.Item.RDwKC2xVJVhCjGlE": {
 		"Anticipate Danger": {
 			"eyeswide detective dedication": "\"feat:eyeswide-detective-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.RJBB7n8ElZCLmQv5": {
+		"Confounding Aerobatics": {
+			"legendary in acrobatics": "\"skill:acrobatics:rank\">=4",
+			"aerobatics mastery": "\"feat:aerobatics-mastery\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.RLBYJiGMVkaGL5w9": {
@@ -1974,9 +2358,19 @@
 			"master in intimidation": "\"skill:intimidation:rank\">=3"
 		}
 	},
+	"Compendium.sf2e.feats.Item.ROptw8TAQLBxOsP2": {
+		"Restoration Protocol": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.RRjp2xNrzVQO9sDp": {
 		"Basic Stellar Attunement": {
 			"solarian dedication": "\"feat:solarian-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.RSrfmzN2iO3pJ1EI": {
+		"Superior Drone": {
+			"advanced drone": "\"feat:advanced-drone\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.RWVJY1IMhXP6YIUl": {
@@ -2030,14 +2424,35 @@
 			"center thoughts": "\"feat:center-thoughts\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.Rrl2NPYekwkurnwZ": {
+		"Area Defender": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\"",
+			"shield block": "\"feat:shield-block\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.Ru3mI5xoPXns5HiS": {
 		"Power Slide": {
 			"expert in piloting": "\"skill:piloting:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.RxFBsK5PQy3UvMIZ": {
+		"Vehicular Menace": {
+			"expert in piloting": "\"skill:piloting:rank\">=2"
+		}
+	},
+	"Compendium.sf2e.feats.Item.RyTau718PpsZplK8": {
+		"Enhanced Familiar": {
+			"a familiar": "\"feat-filter:has-familiar\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.S0XPUjurbuyOnjTc": {
 		"Consistent Communalism": {
 			"communalism": "\"feat:communalism\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.SE05tUtM0BV996su": {
+		"Crisis Care": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.SEqvBdZITnGXTIhS": {
@@ -2070,6 +2485,11 @@
 			"eyeswide detective dedication": "\"feat:eyeswide-detective-dedication\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.SZn6QoviYWXwVwvm": {
+		"Defensive Driving": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.SgJFHwae4R2rPkz5": {
 		"Knowledge Bomb": {
 			"trained in lore": "\"feat-filter:lore:best:rank\">=1"
@@ -2083,6 +2503,11 @@
 	"Compendium.sf2e.feats.Item.Sz3oK3cBYq1o6PbG": {
 		"Flight Specialist": {
 			"basic flight": "\"feat:basic-flight\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.SzG4u0KXnQBFQsra": {
+		"Incredible Familiar": {
+			"enhanced familiar": "\"feat:enhanced-familiar\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.T1qCX1q70OVDascg": {
@@ -2113,6 +2538,11 @@
 	"Compendium.sf2e.feats.Item.TRnzPCxk7caxPtaG": {
 		"Medicinal Trinket": {
 			"personal trinket": "\"feat:personal-trinket\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.TUAv1ri2nVtdKdmE": {
+		"Double Toss": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.TVFfTP9fHRidwBlW": {
@@ -2204,6 +2634,11 @@
 	"Compendium.sf2e.feats.Item.ULTJ4nXo9Nq1l8sG": {
 		"Paint Splash": {
 			"glow painter": "\"feat:glow-painter\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.UMNfD0zfH2mnW5dX": {
+		"Overclock Onlaunch": {
+			"overclock gear": "\"feat:overclock-gear\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.UMzpmkcHhyaD5WGL": {
@@ -2300,9 +2735,29 @@
 			"class granting no more hit points per level than 8 + your constitution modifier": "\"feat-filter:class:hp\"<=8"
 		}
 	},
+	"Compendium.sf2e.feats.Item.Ve3Rz0Vy0xb7y5Jf": {
+		"Turbocharge Batteries": {
+			"servoshell programming language": "\"feature:servoshell\"|\"feat:technomancer-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.VsWhJvllZtcdc3pg": {
+		"Identity Mimicry": {
+			"shift skin": "\"speed:climb\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.VxmkzyDr4ShmJnNZ": {
 		"Electrical Engineer": {
 			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.W1OuoBSzvR5dFxYF": {
+		"Magitech Nanites": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.W4PdR8z1FAypstfK": {
+		"Basic Technomancy": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.W6Gl9ePmItfDHji0": {
@@ -2340,6 +2795,16 @@
 			"maze lost": "\"feat:maze-lost\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.WZHDzDecdc98rxP9": {
+		"Proximity Alert Mines": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.Wc0MPfCQkXe8FWZV": {
+		"Shake 'Em Off": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.Wc26O3XFKxWfxY5N": {
 		"Deadlift": {
 			"trained in athletics": "\"skill:athletics:rank\">=1"
@@ -2348,6 +2813,11 @@
 	"Compendium.sf2e.feats.Item.WpJCB3dCycbIzG3w": {
 		"Infernal Armaments": {
 			"hellknight dedication": "\"feat:hellknight-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.WpMMWkAznG80oCF4": {
+		"High Voltage": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.WuSl6BGTt02jRxe6": {
@@ -2401,6 +2871,11 @@
 			"elebrian cantrip": "\"feat:elebrian-cantrip\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.XZ8uily76P1USyKE": {
+		"Drift Racer": {
+			"expert in piloting": "\"skill:piloting:rank\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.Xddm9zD1u2FJ6u2j": {
 		"Aspalasch Faithful": {
 			"aspalasch worshipper": "\"feat:aspalasch-worshipper\""
@@ -2416,6 +2891,11 @@
 			"jumping atraxid heritage": "\"heritage:jumping-atraxid\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.XqF4tIIUWvWI00cC": {
+		"Hit Record": {
+			"trained in performance": "\"skill:performance:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.XvX1EyxWbbBF32NV": {
 		"Unmistakable Lore": {
 			"expert in lore": "\"feat-filter:lore:best:rank\">=2"
@@ -2426,14 +2906,34 @@
 			"constitution +2": "\"attribute:con:mod\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.Xx9dJ2qVhoG84CQr": {
+		"Nanite Bind": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.Y0JmiMh4SKti5Kgk": {
 		"Theory of Everything": {
 			"legendary in one or more lore skills, follower of yaraesa": "(\"feat-filter:lore:best:rank\">=4)&\"deity:primary:yaraesa\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.YGMPOw1IFw9AAf1o": {
+		"Signal Relay": {
+			"servoshell programming language": "\"feature:servoshell\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.YGnbJwYlMfJsyOnL": {
 		"Mutantest Goblin": {
 			"mutant goblin heritage": "\"heritage:mutant-goblin\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.YOGXzGaGwOmx10dx": {
+		"Blinding Light": {
+			"trick of the light": "\"feat:trick-of-the-light\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.YPbe8n8mA2GNOges": {
+		"Coordinated Fire (Mechanic)": {
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.YRAFkSogKx3WhxPc": {
@@ -2454,6 +2954,11 @@
 	"Compendium.sf2e.feats.Item.YSSGwaMHcLR7dW4D": {
 		"Stylish Jeweler": {
 			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.YfoLxP5Fk8noUsgb": {
+		"Firmware Enhancement": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.Yj4mpROEjdCjQzMd": {
@@ -2481,6 +2986,11 @@
 			"strength +2": "\"attribute:str:mod\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.ZA6noZkUIWyoRM4o": {
+		"Zoom In, Zoom Out": {
+			"reprogram appearance": "\"feat:reprogram-appearance\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.ZBhvJ9O8MvBFAlhq": {
 		"Quick Jump": {
 			"trained in athletics": "\"skill:athletics:rank\">=1"
@@ -2491,6 +3001,11 @@
 			"expert in survival": "\"skill:survival:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.ZMnWWa7WgjYRGgOv": {
+		"Technomancer Dedication": {
+			"intelligence +2": "\"attribute:int:mod\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.ZOuBKbHt7E3BrksL": {
 		"Iomedae's Shield": {
 			"knight of golarion dedication": "\"feat:knight-of-golarion-dedication\""
@@ -2499,6 +3014,12 @@
 	"Compendium.sf2e.feats.Item.ZPBbez3ZvXHCJKtY": {
 		"Life-Giving Light": {
 			"vital spark novian heritage": "\"heritage:vital-spark-novian\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.ZPZxjx7XSOckwShJ": {
+		"Parallel Reposition": {
+			"exocortex experimenter": "\"feat:exocortex-experimenter\"",
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.ZX7RgHviBOn9PyOh": {
@@ -2538,9 +3059,25 @@
 			"xenowarden or follower of the green faith": "xenowarden or follower of the green faith"
 		}
 	},
+	"Compendium.sf2e.feats.Item.a4Y8BFkcrMHybz58": {
+		"Drive-By Attack": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.a94ZPHt2O6in4EHk": {
+		"Hover Pro": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\"",
+			"master in piloting": "\"skill:piloting:rank\">=3"
+		}
+	},
 	"Compendium.sf2e.feats.Item.aAoFc10cOpxGypOY": {
 		"Sign Language": {
 			"trained in society": "\"skill:society:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.aC2o2R3MSEIOd4vR": {
+		"Roadkill": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.aE3S7P6x9p1HRJtl": {
@@ -2551,6 +3088,11 @@
 	"Compendium.sf2e.feats.Item.aNlH5doV7DLZ037x": {
 		"Cheer Up": {
 			"trained in medicine": "\"skill:medicine:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.aOkAWCtwO26ZoYWw": {
+		"Plentiful Grenades": {
+			"grenade specialist": "\"feat:grenade-specialist\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.aQ2VW51nBxfNXaTQ": {
@@ -2589,6 +3131,11 @@
 			"prehensile limbs (tail)": "\"feat:prehensile-limbs\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.akak2s07J7YJs1zI": {
+		"Efficient Clinician": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.akrQJ3KbYdSQGc0m": {
 		"The Science of Motion": {
 			"trained in athletics": "\"skill:athletics:rank\">=1",
@@ -2620,6 +3167,16 @@
 			"subtle coloration": "\"feat:subtle-coloration\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.bAyfyfuhHRQ7aCVP": {
+		"Redeploy Munitions": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.bE6Xd0d2319oUpOE": {
+		"Living Missile": {
+			"trained in acrobatics": "\"skill:acrobatics:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.bFoh3267kNLk68cU": {
 		"Quick Swim": {
 			"master in athletics": "\"skill:athletics:rank\">=3"
@@ -2648,6 +3205,16 @@
 	"Compendium.sf2e.feats.Item.bUQPddjc1Y7CpLBh": {
 		"Leader's Confidence": {
 			"envoy dedication": "\"feat:envoy-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.bWG3oy6TIqzikKvj": {
+		"Thermoelectric Phase Change": {
+			"dps++ programming language": "\"feature:dps\"|\"feat:technomancer-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.bWlPO9UZYtnHvmcC": {
+		"Advanced Engineering": {
+			"basic engineering": "\"feat:basic-engineering\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.bX2U1gmiLwmU6p4V": {
@@ -2683,6 +3250,11 @@
 	"Compendium.sf2e.feats.Item.bw08tJhH52SDt6lB": {
 		"Pheromone Connection": {
 			"static mind lashunta heritage": "\"heritage:static-mind-lashunta\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.byehSQeJq2PVJJZB": {
+		"Mobile Deployment": {
+			"mine or turret exocortex": "\"feature:mine\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.bzrvvxwRs9XMn1hN": {
@@ -2730,6 +3302,11 @@
 			"nanite armament boost": "\"feat:nanite-armament-boost\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.cP4Z99D13zYZICaC": {
+		"Nanomedical Safeguards": {
+			"trained in medicine": "\"skill:medicine:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.cQATSilsdyzci70z": {
 		"Camouflage Expert": {
 			"shifthide orocoran heritage": "\"heritage:shifthide-orocoran\""
@@ -2740,9 +3317,19 @@
 			"glitching memory": "\"feat:glitching-memory\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.cS81bdbimzZiwwIF": {
+		"Advanced Pharmacologist": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.cc8O47KFsODReoBe": {
 		"Glad-Hand": {
 			"expert in diplomacy": "\"skill:diplomacy:rank\">=2"
+		}
+	},
+	"Compendium.sf2e.feats.Item.co5KQMLYZUHHH9j4": {
+		"Persistent Mimicry": {
+			"identity mimicry": "\"feat:identity-mimicry\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.cqcLrR2nLyI0I3eB": {
@@ -2765,6 +3352,12 @@
 			"cosmopolitan atraxid heritage": "\"heritage:cosmopolitan-atraxid\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.dCy7xJnN4B1jm6t8": {
+		"Gift Grenade": {
+			"legendary in thievery": "\"skill:thievery:rank\">=4",
+			"dirty trick": "\"feat:dirty-trick\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.dPszYiqwUW3UyYrZ": {
 		"Izalraan Leader's Ingenuity": {
 			"izalraan izalguun heritage": "\"heritage:izalraan-izalguun\""
@@ -2780,6 +3373,11 @@
 			"legendary in religion": "\"skill:religion:rank\">=4"
 		}
 	},
+	"Compendium.sf2e.feats.Item.dabyrIoWR77x8f3A": {
+		"Critical Explosion": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.dapMcPgR17HUFJfT": {
 		"Boundless Energy": {
 			"zoomies": "\"feat:zoomies\""
@@ -2793,6 +3391,11 @@
 	"Compendium.sf2e.feats.Item.dcAVCzF4dlHEaSm4": {
 		"Prophet's Premonition": {
 			"sigiled scales": "\"feat:sigiled-scales\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.ddlozAEqoOI8ZsUU": {
+		"Booster Rip": {
+			"master in acrobatics": "\"skill:acrobatics:rank\">=3"
 		}
 	},
 	"Compendium.sf2e.feats.Item.deGy1JMa2uLfKnIb": {
@@ -2860,6 +3463,12 @@
 			"expert in intimidation": "\"skill:intimidation:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.eSM6qC9F0GL194CM": {
+		"Incognito Spell": {
+			"conceal spell": "\"feat:conceal-spell\"",
+			"servoshell programming language": "\"feature:servoshell\"|\"feat:technomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.ejdm893xxpz5Aulz": {
 		"Arcane Consumption": {
 			"magic fortification": "\"feat:magic-fortification\""
@@ -2910,6 +3519,11 @@
 			"flame belch": "\"feat:flame-belch\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.fRxIpJltFrK4qgm0": {
+		"Augmented Harmony": {
+			"augmented dedication": "\"feat:augmented-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.fUynQ1g3ORxCZdvf": {
 		"Ignore Radiation": {
 			"void acolyte kasatha heritage": "\"heritage:void-acolyte-kasatha\""
@@ -2946,6 +3560,16 @@
 			"focus pool": "\"feat-filter:focus:max\">0"
 		}
 	},
+	"Compendium.sf2e.feats.Item.fwYmXKpwBFfeddIa": {
+		"That's Not What I Heard": {
+			"master in society": "\"skill:society:rank\">=3"
+		}
+	},
+	"Compendium.sf2e.feats.Item.fy5osK1cfSsVaiqx": {
+		"Foolproof Debilitations": {
+			"debilitating exocortex": "\"feat:debilitating-exocortex\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.g7xhT2A6IqTohPCU": {
 		"Basic Warp Spell": {
 			"witchwarper dedication": "\"feat:witchwarper-dedication\""
@@ -2954,6 +3578,16 @@
 	"Compendium.sf2e.feats.Item.gBSPbQRXdagZTUwY": {
 		"Kip Up": {
 			"master in acrobatics": "\"skill:acrobatics:rank\">=3"
+		}
+	},
+	"Compendium.sf2e.feats.Item.gDAKvgjnFIxOfMnc": {
+		"Dirty Trick": {
+			"trained in thievery": "\"skill:thievery:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.gGEseOyA1FLkDzO7": {
+		"Tactical Team-Up": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.gONGXKNcYkO0VtFA": {
@@ -2981,6 +3615,21 @@
 			"trained in intimidation": "\"skill:intimidation:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.gXNHb7UAKbw0wjVH": {
+		"Spell Protection Protocol": {
+			"fortrun or servoshell programming language": "\"feature:fortrun\"|\"feature:servoshell\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.gXRMsMzPs8arHcwN": {
+		"Inject Serum": {
+			"trained in medicine": "\"skill:medicine:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.gXhBn7fOeEgZkNuP": {
+		"Critical Care": {
+			"master in medicine": "\"skill:medicine:rank\">=3"
+		}
+	},
 	"Compendium.sf2e.feats.Item.gZ7zghmY31rM2ez1": {
 		"Masterful Imitation": {
 			"master in one or more lore skills": "\"feat-filter:lore:best:rank\">=3"
@@ -2994,6 +3643,11 @@
 	"Compendium.sf2e.feats.Item.gibsdQ8jgyL8FZQc": {
 		"Death Blossom": {
 			"run hot": "\"feat:run-hot\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.goQ3sUgedWI9BeLo": {
+		"Advanced Customization": {
+			"advanced drone": "\"feat:advanced-drone\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.gp9Bz9lE0NE95qUB": {
@@ -3012,6 +3666,11 @@
 			"legendary in connection skill": "(\"feature:akashic\"&(\"skill:occultism:rank\">=4))\n|(\"feature:elemental\"&(\"skill:nature:rank\">=4))\n|(\"feature:healing\"&(\"skill:medicine:rank\">=4))\n|(\"feature:rhythm\"&(\"skill:performance:rank\">=4))\n|(\"feature:shadow\"&(\"skill:stealth:rank\">=4))"
 		}
 	},
+	"Compendium.sf2e.feats.Item.h0dvl1IsRJaav9Ew": {
+		"Medical Weapon Familiarity": {
+			"pharmacologist dedication": "\"feat:pharmacologist-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.h2S3pV2tH4iKhQnD": {
 		"Electrolocation Mastery": {
 			"electrolocation": "\"feat:electrolocation\""
@@ -3025,6 +3684,16 @@
 	"Compendium.sf2e.feats.Item.hDGosy2ZTwnyctEP": {
 		"Oddity Identification": {
 			"trained in occultism": "\"skill:occultism:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.hEisOLfq9mtR11wK": {
+		"Finely Tuned": {
+			"augmented dedication": "\"feat:augmented-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.hIEydYkQp6GTflk2": {
+		"Log Spell Execution": {
+			"viper programming language": "\"feature:viper\"|\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.hVZbnsDuXihggylt": {
@@ -3045,6 +3714,11 @@
 	"Compendium.sf2e.feats.Item.hhBewg22JWXz067x": {
 		"Nanite Scream": {
 			"nanite communication": "\"feat:nanite-communication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.hiuBa1Y2UMA77ZlQ": {
+		"Pharmacologist Dedication": {
+			"trained in medicine": "\"skill:medicine:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.hmz3Y7W3SiO1k5Xy": {
@@ -3100,6 +3774,11 @@
 	"Compendium.sf2e.feats.Item.iDOe44t6NDW3Wvr8": {
 		"Spore Shot": {
 			"spore-producing leshy heritage": "\"heritage:spore-producing-leshy\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.iDjru7A40S1ShMtX": {
+		"Amplify Glitch": {
+			"legendary in nature": "\"skill:nature:rank\">=4"
 		}
 	},
 	"Compendium.sf2e.feats.Item.iDokrsmjTue1ucCf": {
@@ -3163,6 +3842,11 @@
 			"artificial scion android or networked android heritage": "\"heritage:artificial-scion-android\"|\"heritage:networked-android\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.j3qYyncNg4VE5ekw": {
+		"Debilitating Nanites": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.jDdOqFmZLwE4dblQ": {
 		"Pickpocket": {
 			"trained in thievery": "\"skill:thievery:rank\">=1"
@@ -3183,6 +3867,11 @@
 			"biting corpsefolk": "\"feat:biting-corpsefolk\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.jTTxLWlSP47aZ5sk": {
+		"Energy Expulsion": {
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.jdhywreq2TuKsytW": {
 		"Horns of the Hunter": {
 			"surithic worlanisi heritage": "\"heritage:surithic-worlanisi\""
@@ -3191,6 +3880,16 @@
 	"Compendium.sf2e.feats.Item.jhXr8Pitlgrxp8rf": {
 		"Pulse Light": {
 			"moonflower leshy heritage": "\"heritage:moonflower-leshy\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.jhrKPErQ8iykrNMk": {
+		"Shield Ace Dedication": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.jiNuKNa9NcU27Bh2": {
+		"Fabricator": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.jkPKKWlxEQPPf2Y2": {
@@ -3206,6 +3905,11 @@
 	"Compendium.sf2e.feats.Item.jlfPjyWEzxQ2GiDh": {
 		"Anchoring Impacts": {
 			"suppressing fire": "\"feature:suppressing-fire\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.jrFqZfBOKUmT5P3v": {
+		"Stretching Reach": {
+			"large size": "\"self:size:large\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.jsHIAHWseRSVILx0": {
@@ -3248,6 +3952,11 @@
 			"xenodruid dedication": "\"feat:xenodruid-dedication\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.kR36Ox3Kv35oIUpx": {
+		"Instinctive Camouflage": {
+			"shift skin": "\"speed:climb\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.kTmHzD83BRz8bvmg": {
 		"Endlessly Adaptive": {
 			"adaptive talent": "\"feature:adaptive-talent\""
@@ -3272,6 +3981,16 @@
 	"Compendium.sf2e.feats.Item.kjJmFQy2kJ30QHdu": {
 		"Shedding Flurry": {
 			"winterborn ryphorian heritage": "\"heritage:winterborn-ryphorian\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.kt1yaRw12tUXMWqF": {
+		"Augmentation Power Surge": {
+			"augmented dedication": "\"feat:augmented-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.l7WYKK6sOF70qMMn": {
+		"Long Thrower": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.lEgYzFHransLkSvI": {
@@ -3319,6 +4038,18 @@
 			"master in nature": "\"skill:nature:rank\">=3"
 		}
 	},
+	"Compendium.sf2e.feats.Item.lwx64KEaRekCih5C": {
+		"Maneuvering Mines": {
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.m1nUqHjAIL5pDtaY": {
+		"Roughcast Armor": {
+			"junkomancer dedication": "\"feat:junkomancer-dedication\"",
+			"able to cast junk armor": "\"feat-filter:spell:junk-armor\"",
+			"expert in crafting": "\"skill:crafting:rank\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.mEIEIigEPpXfWo50": {
 		"Learned From the Tunnels": {
 			"apostae delver orc heritage": "\"heritage:apostae-delver-orc\""
@@ -3329,9 +4060,20 @@
 			"ocean diver barathu heritage": "\"heritage:ocean-diver-barathu\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.mJGZQ0U74omYjXxO": {
+		"Shielding Kickflip": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.mJkdbGat3b6d8a1r": {
 		"Brainsplain": {
 			"limited telepathy": "\"feat:limited-telepathy\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.mO7JBI2h1b58Chza": {
+		"Master Technomancer Spellcasting": {
+			"expert technomancer spellcasting": "\"feat:expert-technomancer-spellcasting\"",
+			"legendary in arcana": "\"skill:arcana:rank\">=4"
 		}
 	},
 	"Compendium.sf2e.feats.Item.mRCdIo4Jho6TSX1x": {
@@ -3427,6 +4169,11 @@
 			"expert in intimidation": "\"skill:intimidation:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.nhow9Elrd1ORFGAm": {
+		"Junk Barricade": {
+			"junkomancer dedication": "\"feat:junkomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.nowEaHgIyij7im8F": {
 		"Train Animal": {
 			"trained in nature": "\"skill:nature:rank\">=1"
@@ -3487,6 +4234,11 @@
 			"void acolyte kasatha heritage": "\"heritage:void-acolyte-kasatha\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.pQOZBfwofLcFdZwx": {
+		"Repair Expert": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.pUjY86BZzj5pFbDa": {
 		"Solar Nimbus": {
 			"solarian dedication": "\"feat:solarian-dedication\""
@@ -3495,6 +4247,12 @@
 	"Compendium.sf2e.feats.Item.pekKtubQTkG9m1xK": {
 		"Quiet Allies": {
 			"expert in stealth": "\"skill:stealth:rank\">=2"
+		}
+	},
+	"Compendium.sf2e.feats.Item.pmVWQPZMjHdwix7g": {
+		"Reduce Reuse Recycle": {
+			"augmented dedication": "\"feat:augmented-dedication\"",
+			"master in survival": "\"skill:survival:rank\">=3"
 		}
 	},
 	"Compendium.sf2e.feats.Item.pn68Ko7hwiPZmCIb": {
@@ -3548,6 +4306,11 @@
 			"hostless entu heritage": "\"heritage:hostless-entu\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.qZMnE3kqLBMH4Qwy": {
+		"Breaching Grenades": {
+			"grenadier dedication": "\"feat:grenadier-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.qdYOLC9JVaA8tGuR": {
 		"Basic Distortion": {
 			"witchwarper dedication": "\"feat:witchwarper-dedication\""
@@ -3583,6 +4346,18 @@
 			"mageslayer": "\"feat:mageslayer\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.rMm519tgGuuGiETY": {
+		"Parallel Deployment": {
+			"exocortex experimenter": "\"feat:exocortex-experimenter\"",
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\"",
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.rQDYIDQRcsgD9bRm": {
+		"Junk Ammo": {
+			"junkomancer dedication": "\"feat:junkomancer-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.rQsfFYEapefaGHOx": {
 		"Partitioned Focus": {
 			"focus pool": "\"feat-filter:focus:max\">0"
@@ -3598,9 +4373,31 @@
 			"voidcore android heritage": "\"heritage:voidcore-android\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.rhxjzSS4g9SQbJl9": {
+		"Roughcast Weapons": {
+			"junkomancer dedication": "\"feat:junkomancer-dedication\"",
+			"able to cast junk weapon": "\"feat-filter:spell:junk-weapon\"",
+			"expert in crafting": "\"skill:crafting:rank\">=2"
+		}
+	},
 	"Compendium.sf2e.feats.Item.rihC7g7SmIz0nlSV": {
 		"Plated Deflection": {
 			"plated vesk heritage or armor ace": "\"heritage:plated-vesk\"|\"feat:armor-ace\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.rjZdhOFWm7JMUw4t": {
+		"Devotional's Shield": {
+			"devotional verthani heritage": "\"heritage:devotional-verthani\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.rlJCgrzPOvCcvpYe": {
+		"Disinformation Dealer": {
+			"expert in deception": "\"skill:deception:rank\">=2"
+		}
+	},
+	"Compendium.sf2e.feats.Item.rqPa4WAQ6A5fWlfl": {
+		"Basic Magic Hack": {
+			"technomancer dedication": "\"feat:technomancer-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.rv6hhsxfZwI7vfyR": {
@@ -3669,9 +4466,35 @@
 			"eyes open": "\"feat:eyes-open\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.sSNCFGpdOgP5PMQj": {
+		"Ferrofluid Defense": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.sUVT4HWKumiRJHVB": {
+		"Rocket Boosters": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.sZLRG34lTLSSdKOx": {
+		"Augmented Mobility": {
+			"augmented dedication": "\"feat:augmented-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.se9TxluLwAWMGbsc": {
+		"Energetic Defender": {
+			"shield ace dedication": "\"feat:shield-ace-dedication\"",
+			"shield block": "\"feat:shield-block\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.sjZxfyj0DghSmAq4": {
 		"Impenetrable Mind": {
 			"never again": "\"feat:never-again\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.snpdvJK1jvYRnRao": {
+		"Advanced Transmutative Casing": {
+			"transmutative casing": "\"feat:transmutative-casing\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.spIr4dKoOld003LY": {
@@ -3682,6 +4505,11 @@
 	"Compendium.sf2e.feats.Item.swg2tjUYIx6BPSH8": {
 		"Explosive Engineering": {
 			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.sxKiyDASFFM2SuDQ": {
+		"Improved Junk Ammo": {
+			"junk ammo": "\"feat:junk-ammo\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.t07TTsegeAMBCf8w": {
@@ -3720,9 +4548,19 @@
 			"expert in acrobatics": "\"skill:acrobatics:rank\">=2"
 		}
 	},
+	"Compendium.sf2e.feats.Item.tSyGA5F9nuPP1nnN": {
+		"Alteration Array": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.tZpDvVvEqBGIKJ2n": {
 		"Not Falling for That": {
 			"ghost courier dedication": "\"feat:ghost-courier-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.tcKDias6YeWkkUhz": {
+		"Principled Packer": {
+			"trained in survival": "\"skill:survival:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.tgnqTa3ICUx5pp6o": {
@@ -3755,9 +4593,39 @@
 			"void acolyte kasatha heritage": "\"heritage:void-acolyte-kasatha\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.u0o7PrLluOm6mgGV": {
+		"Spinning Blades": {
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.u1N3vnV1wd7c1Z4b": {
+		"Superior Transmutative Casing": {
+			"transmutative casing": "\"feat:transmutative-casing\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.u1j0BvWoU9M7KtMG": {
+		"Impressive Healing Mines": {
+			"healing mines": "\"feat:healing-mines\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.u50aNlvXWrBWoc10": {
+		"Alakablam": {
+			"dps++ or viper programming language": "\"feature:dps\"|\"feature:viper\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.uDjmNIypyI1lNQRC": {
 		"Expanded Solar Reserves": {
 			"siphon solar vitality": "\"feat:siphon-solar-vitality\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.uHiH1MWuOdbIAcO2": {
+		"Disorienting Display": {
+			"shift skin": "\"speed:climb\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.uJ8vngvIfDcOFDZy": {
+		"Mobile Exocortex": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.uQQ9v2KdOaKi67dY": {
@@ -3810,6 +4678,11 @@
 			"trained in acrobatics": "\"skill:acrobatics:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.v0AEgn7iJHsucKfT": {
+		"Digital Branding": {
+			"trained in deception": "(\"skill:deception:rank\">=1)"
+		}
+	},
 	"Compendium.sf2e.feats.Item.v1WEgt6b1ZWczZvp": {
 		"That'll Show 'Em": {
 			"watch out": "\"feat:watch-out\""
@@ -3840,6 +4713,17 @@
 			"test-subject ysoki heritage": "\"heritage:test-subject-ysoki\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.vLfN1EomD1AehEm6": {
+		"Modify": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.vO2eMj2gE1GvIP4Y": {
+		"Crash Ready": {
+			"vehicle pilot dedication": "\"feat:vehicle-pilot-dedication\"",
+			"master in piloting": "\"skill:piloting:rank\">=3"
+		}
+	},
 	"Compendium.sf2e.feats.Item.vc2fiI68PUxqn5Gs": {
 		"Fantastic Ferocity": {
 			"shobhad ferocity": "\"feat:shobhad-ferocity\""
@@ -3866,9 +4750,24 @@
 			"master in connection skill": "(\"feature:akashic\"&(\"skill:occultism:rank\">=3))\n|(\"feature:elemental\"&(\"skill:nature:rank\">=3))\n|(\"feature:healing\"&(\"skill:medicine:rank\">=3))\n|(\"feature:rhythm\"&(\"skill:performance:rank\">=3))\n|(\"feature:shadow\"&(\"skill:stealth:rank\">=3))"
 		}
 	},
+	"Compendium.sf2e.feats.Item.vpuzqeIPIDlxd2If": {
+		"Mechanic's Ingenuity": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.w3yI7Iipbx67HXoK": {
+		"Repair Array": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.w4j8DV50UcaBygFq": {
 		"Vibration Whiskers": {
 			"oozebonded pahtra heritage": "\"heritage:oozebonded-pahtra\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.w5M92EQZUYV5QagM": {
+		"Reprogram Appearance": {
+			"you aren’t an aeonheart living hologram": "!(\"heritage:aeonheart-living-hologram\")"
 		}
 	},
 	"Compendium.sf2e.feats.Item.w5dy713giA8jM7k3": {
@@ -3911,11 +4810,6 @@
 			"abadarcorp rep dedication": "\"feat:abadarcorp-rep-dedication\""
 		}
 	},
-	"Compendium.sf2e.feats.Item.wxDASXmKkVwvpwau": {
-		"Stretching Reach": {
-			"large size or larger": "\"self:size\">=3"
-		}
-	},
 	"Compendium.sf2e.feats.Item.x0TfqgVnwUW3Hxdv": {
 		"Tectonic Psychic": {
 			"sapping psychic": "\"feat:sapping-psychic\""
@@ -3929,6 +4823,11 @@
 	"Compendium.sf2e.feats.Item.x2XR7MKpZf4bM5tr": {
 		"No Memory Left Behind": {
 			"memories of valor": "\"feat:memories-of-valor\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.x2hv1bC7pKX43PKL": {
+		"Basic Engineering": {
+			"mechanic dedication": "\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.sf2e.feats.Item.x7EMZNMavris2aHY": {
@@ -3981,6 +4880,11 @@
 			"hostless entu heritage": "\"heritage:hostless-entu\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.xf3LLDcobMmW0Bwy": {
+		"Hoverbot": {
+			"medium or small size": "\"self:size:small\"|\"self:size:medium\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.xhiYiTaTlZ3lzzZu": {
 		"Read 'Em Like A Book": {
 			"know your audience": "\"feat:know-your-audience\""
@@ -4022,6 +4926,11 @@
 			"homeguard or skyguard": "\"feat:homeguard\"|\"feat:skyguard\""
 		}
 	},
+	"Compendium.sf2e.feats.Item.yPOkHyoKdrhu3GsZ": {
+		"Spontaneous Crafting": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
+		}
+	},
 	"Compendium.sf2e.feats.Item.yQysR8OZFrL4Arlf": {
 		"Extreme Accuracy": {
 			"keep them in your sights": "\"feat:keep-them-in-your-sights\""
@@ -4030,6 +4939,11 @@
 	"Compendium.sf2e.feats.Item.yUuU9xyotrpwpTyC": {
 		"Read Lips": {
 			"trained in society": "\"skill:society:rank\">=1"
+		}
+	},
+	"Compendium.sf2e.feats.Item.yWXeUnosRKOKkPLU": {
+		"Junk Cobbler": {
+			"trained in crafting": "\"skill:crafting:rank\">=1"
 		}
 	},
 	"Compendium.sf2e.feats.Item.yasxZn3sgWv55kFC": {
@@ -4090,6 +5004,11 @@
 	"Compendium.sf2e.feats.Item.zNsHuFBbMYHwP38n": {
 		"Manifold Evolution": {
 			"convergent evolution": "\"feat:convergent-evolution\""
+		}
+	},
+	"Compendium.sf2e.feats.Item.zSFQxqmf97ReeU2C": {
+		"Mechanic Dedication": {
+			"intelligence +2": "\"attribute:int:mod\">=2"
 		}
 	},
 	"Compendium.sf2e.feats.Item.zU38mtkpwtED7Hp6": {

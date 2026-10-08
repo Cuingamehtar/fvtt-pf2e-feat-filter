@@ -62,6 +62,11 @@
 			"heritage:expertise-and-more-expertise-phasorq"
 		]
 	],
+	"Compendium.sf2e.feats.Item.0N2S5bOrXstAbMvA": [
+		[
+			"feat:grenadier-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.0NYtCN1pHUVry3tw": [
 		[
 			"speed:swim"
@@ -88,6 +93,16 @@
 				"gte": [
 					"skill:computers:rank",
 					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.0btB4z1Y4ow5QFxZ": [
+		[
+			{
+				"gte": [
+					"skill:acrobatics:rank",
+					3
 				]
 			}
 		]
@@ -158,6 +173,19 @@
 			"feat:basic-mystic-spellcasting"
 		]
 	],
+	"Compendium.sf2e.feats.Item.0xhVTQwPdlwFljzj": [
+		[
+			"feat:grenadier-dedication"
+		],
+		[
+			{
+				"or": [
+					"feature:primary-target",
+					"feature:suppressing-fire"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.12BUPDiWlvLD4TBo": [
 		[
 			"heritage:infogriefer-goblin"
@@ -167,6 +195,16 @@
 				"gte": [
 					"skill:computers:rank",
 					2
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.1368tRZ6F007FIF7": [
+		[
+			{
+				"or": [
+					"feature:viper",
+					"feat:technomancer-dedication"
 				]
 			}
 		]
@@ -247,6 +285,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.1ERCCoQE826Sqf8S": [
+		[
+			{
+				"or": [
+					"feature:dps",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.1EVHMoEDM4jg1Mkb": [
 		[
 			"ancestral-unarmed-attack:jaws"
@@ -318,6 +366,21 @@
 			"feat:verdant-psychic"
 		]
 	],
+	"Compendium.sf2e.feats.Item.1kFShopd36zsmjsf": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.1qken4xcjDOb1lRX": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.1uOzmRSCSLM0So5v": [
 		[
 			"heritage:rugged-explorer-barathu"
@@ -348,6 +411,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.27TjlN0l3WZ470vj": [
+		[
+			{
+				"or": [
+					"feature:fortrun",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.27xLGTvz21PHLHBp": [
 		[
 			{
@@ -373,9 +446,19 @@
 			"heritage:liminal-ryphorian"
 		]
 	],
+	"Compendium.sf2e.feats.Item.2TnPY3xqKkcLY5x8": [
+		[
+			"feat:technomancer-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.2Ye5H37ZP0AYpxHT": [
 		[
 			"feat:solar-barrage"
+		]
+	],
+	"Compendium.sf2e.feats.Item.2ZMV4KzfCZQPRxBa": [
+		[
+			"feat:shield-ace-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.2en3arTothKuIOB9": [
@@ -458,6 +541,17 @@
 			"feat:recognize-spell"
 		]
 	],
+	"Compendium.sf2e.feats.Item.2veDSsZhDdP5qmFQ": [
+		[
+			{
+				"or": [
+					"feat:anti-glitch-response",
+					"feat:light-hop",
+					"heritage:mascot-living-hologram"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.2xEv22i8cPgGrmBb": [
 		[
 			"feat:expert-witchwarper-spellcasting"
@@ -499,6 +593,11 @@
 					}
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.2yMUoh3PqLCpNkH4": [
+		[
+			"feat:improved-debilitating-exocortex"
 		]
 	],
 	"Compendium.sf2e.feats.Item.3DUtNXxoBNzWi3KM": [
@@ -547,6 +646,11 @@
 			"feat:hardor-spine"
 		]
 	],
+	"Compendium.sf2e.feats.Item.3YWWEpymraa5vxQM": [
+		[
+			"feat:mechanic-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.3ZerjLH8ls3JT6cD": [
 		[
 			{
@@ -560,6 +664,11 @@
 	"Compendium.sf2e.feats.Item.3ahX6ykhR0eUbvGX": [
 		[
 			"feat:envoy-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.3dDS1JRIas8Mk9D5": [
+		[
+			"heritage:wacky-living-hologram"
 		]
 	],
 	"Compendium.sf2e.feats.Item.3jq7KEJRwr5UGlYR": [
@@ -634,6 +743,11 @@
 		],
 		[
 			"feat:bug-bite"
+		]
+	],
+	"Compendium.sf2e.feats.Item.4GAARKj7GIzCXqHR": [
+		[
+			"feat:debilitating-exocortex"
 		]
 	],
 	"Compendium.sf2e.feats.Item.4PcTMdHFYpK7RYOe": [
@@ -791,6 +905,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.66QwnNVNQ7Z1oWgx": [
+		[
+			"feat:technomancer-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.6ErQf23Gm9km8YSz": [
 		[
 			{
@@ -839,6 +958,16 @@
 	"Compendium.sf2e.feats.Item.6eXffyvqxpIzig2O": [
 		[
 			"feat:nanite-surge"
+		]
+	],
+	"Compendium.sf2e.feats.Item.6ijYGQdQHCdFaDmL": [
+		[
+			{
+				"gte": [
+					"skill:computers:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.6jNni17eQ3k3vwbh": [
@@ -907,9 +1036,24 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.7HZaJdu3Ezx1zXRp": [
+		[
+			{
+				"or": [
+					"feature:fortrun",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.7J0VJ9S3MBx7pLva": [
 		[
 			"feat:augmented-shell"
+		]
+	],
+	"Compendium.sf2e.feats.Item.7JKZu3a3JiC0wBXF": [
+		[
+			"feat:mechanic-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.7KTmO5ZTMfrGDfms": [
@@ -943,6 +1087,11 @@
 		],
 		[
 			"feat:xenoarchaeologist-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.7fbcnz0LXKnGTYkG": [
+		[
+			"feat:basic-technomancy"
 		]
 	],
 	"Compendium.sf2e.feats.Item.7kCWmCSwlKQqQkLh": [
@@ -1003,9 +1152,24 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.8FInXFSYs5Eho2sr": [
+		[
+			{
+				"or": [
+					"feature:viper",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.8MTJ72rLLLqFCKhe": [
 		[
 			"feat:the-bigger-they-are"
+		]
+	],
+	"Compendium.sf2e.feats.Item.8MYOadnbkBilVvgj": [
+		[
+			"speed:climb"
 		]
 	],
 	"Compendium.sf2e.feats.Item.8NaeI5k09p1Al1np": [
@@ -1066,6 +1230,21 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.8tgfcqoK69RYv9gh": [
+		[
+			{
+				"gte": [
+					"skill:computers:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.8uhOhlyw58uRHEmE": [
+		[
+			"feat:cloud-array"
+		]
+	],
 	"Compendium.sf2e.feats.Item.8wu2kshtZlfqbASt": [
 		[
 			{
@@ -1106,6 +1285,21 @@
 	"Compendium.sf2e.feats.Item.945n4wnTxdc1v6x8": [
 		[
 			"feat:tunnel-vision"
+		]
+	],
+	"Compendium.sf2e.feats.Item.97BcEtnPdUk2HzXS": [
+		[
+			"feat:superior-drone"
+		]
+	],
+	"Compendium.sf2e.feats.Item.9BIfqhTLrgsMQ2Bx": [
+		[
+			{
+				"gte": [
+					"skill:thievery:rank",
+					2
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.9CIKxLVRVKWnnn5o": [
@@ -1178,6 +1372,29 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.A0tAJB8UpuSIUGxb": [
+		[
+			"feat:cloud-array"
+		]
+	],
+	"Compendium.sf2e.feats.Item.A1s0AASv6uK4PJLg": [
+		[
+			"feat:plugged-in"
+		]
+	],
+	"Compendium.sf2e.feats.Item.A4DqKN94cY008kWn": [
+		[
+			"feat:basic-technomancer-spellcasting"
+		],
+		[
+			{
+				"gte": [
+					"skill:arcana:rank",
+					3
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.A4EDLmXBfCczp08E": [
 		[
 			"feat:sturdy-scrap"
@@ -1217,9 +1434,52 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.AVFcDlxRxm6bdlcj": [
+		[
+			"speed:climb"
+		]
+	],
+	"Compendium.sf2e.feats.Item.AY1Go7mSSbsOfiBo": [
+		[
+			"feat:grenadier-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.AYVY1hHtokfVvm00": [
 		[
 			"feat:unleashed-anger"
+		]
+	],
+	"Compendium.sf2e.feats.Item.Aalz0UFokoztJTvo": [
+		[
+			"feat:pharmacologist-dedication"
+		],
+		[
+			{
+				"or": [
+					{
+						"gte": [
+							"skill:crafting:rank",
+							1
+						]
+					},
+					{
+						"gte": [
+							"skill:religion:rank",
+							1
+						]
+					}
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.AbIisgRtZ1MTOw8X": [
+		[
+			{
+				"or": [
+					"feature:dps",
+					"feat:technomancer-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.AhczNO5tmDBRX4o8": [
@@ -1245,6 +1505,11 @@
 					2
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.AtFbqTGqXKGLhFki": [
+		[
+			"feat:tactical-drone"
 		]
 	],
 	"Compendium.sf2e.feats.Item.B6HbYsLBWb1RR6Fx": [
@@ -1435,6 +1700,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.BHd1h174wmq9VWXu": [
+		[
+			"feat:shield-ace-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.BL34yKdTM1gPrBAK": [
 		[
 			{
@@ -1520,6 +1790,11 @@
 	"Compendium.sf2e.feats.Item.BpeLt0TB3NiYJfSl": [
 		[
 			"feat:role repertoire"
+		]
+	],
+	"Compendium.sf2e.feats.Item.BsrFdVNb897HGFXw": [
+		[
+			"feat:pharmacologist-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.BuTSr1Lo8vRxZ2cb": [
@@ -1702,6 +1977,16 @@
 			"heritage:teal-blooded-madrosarai"
 		]
 	],
+	"Compendium.sf2e.feats.Item.DOXImF89UwwnuKcJ": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.DP5VVZHERQlYuYTa": [
 		[
 			"feat:nanite-surge"
@@ -1748,6 +2033,16 @@
 	"Compendium.sf2e.feats.Item.DsS3TFeyVQiqhr3c": [
 		[
 			"feat:enhanced-echolocation"
+		]
+	],
+	"Compendium.sf2e.feats.Item.Dvj8faWGtj27eefJ": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.Dvz54d6aPhjsmUux": [
@@ -1815,6 +2110,21 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.EQ0LOA1TTAv82qsJ": [
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.ESVzgBJaAjfb5shE": [
+		[
+			"feat:alteration-array"
+		]
+	],
 	"Compendium.sf2e.feats.Item.Ea4bswXApUsR4dGW": [
 		[
 			"feat:basic-distortion"
@@ -1850,9 +2160,24 @@
 			"feat:brood-minder"
 		]
 	],
+	"Compendium.sf2e.feats.Item.EhtYkrXnKwJSqrmj": [
+		[
+			"feature:administrator-privileges"
+		]
+	],
 	"Compendium.sf2e.feats.Item.EkWxHNgjU56Fp62S": [
 		[
 			"feat:cite-the-deep-lore"
+		]
+	],
+	"Compendium.sf2e.feats.Item.EnkRRNSi9I0rSiSk": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.Er8wuOwAZN6cEOCU": [
@@ -1880,9 +2205,29 @@
 			"feat:peacekeeper-dedication"
 		]
 	],
+	"Compendium.sf2e.feats.Item.FcTbnNn43v9gW8eX": [
+		[
+			{
+				"or": [
+					"feature:fortrun",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.FlMtCbhm4ARYYhpt": [
 		[
 			"heritage:empathic-vlaka"
+		]
+	],
+	"Compendium.sf2e.feats.Item.FwHl8SuyRHkMXLOg": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.FwNss6LroM7KZSUB": [
@@ -1928,6 +2273,24 @@
 			{
 				"gte": [
 					"skill:athletics:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.GNJqfY7mNo6YsQFG": [
+		[
+			{
+				"gte": [
+					"feat-filter:spellcasting:rank",
+					1
+				]
+			}
+		],
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
 					1
 				]
 			}
@@ -2025,6 +2388,17 @@
 					}
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.GtXsLCVjuGJOAoGk": [
+		[
+			"feat:advanced-magic-hack"
+		],
+		[
+			"feat:greater-magic-hack"
+		],
+		[
+			"feat:cross-platform-application"
 		]
 	],
 	"Compendium.sf2e.feats.Item.GuDgLbliZdWpHPYd": [
@@ -2214,6 +2588,16 @@
 			"feat:dragonkin-breath"
 		]
 	],
+	"Compendium.sf2e.feats.Item.I9NVbjWCRvnUBAUm": [
+		[
+			{
+				"gte": [
+					"attribute:con:mod",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.IA8eJsPKwNbWOrs0": [
 		[
 			"heritage:voidcore-android"
@@ -2227,6 +2611,16 @@
 	"Compendium.sf2e.feats.Item.ICzoR3Mm5diqAq7S": [
 		[
 			"heritage:bulky-nuar"
+		]
+	],
+	"Compendium.sf2e.feats.Item.IF8rTAKisq7mcjlg": [
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.IJQJBnD5CjKvFYEx": [
@@ -2278,6 +2672,16 @@
 	"Compendium.sf2e.feats.Item.IYhooDxEG5NqFSom": [
 		[
 			"feat:consume-flesh"
+		]
+	],
+	"Compendium.sf2e.feats.Item.IZSzl61zeoKPKVBF": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					3
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.IZbjUaZI5zHTd1Vp": [
@@ -2483,6 +2887,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.J5QAMNNjs7aw7WpW": [
+		[
+			{
+				"gte": [
+					"skill:nature:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.JAP8KKCFe3oAhlzE": [
 		[
 			{
@@ -2554,6 +2968,11 @@
 			"feat:nimble-tail"
 		]
 	],
+	"Compendium.sf2e.feats.Item.JlbYIWIRm3KSz07U": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.JmLo14LlJ61halQE": [
 		[
 			"heritage:damaya-lashunta"
@@ -2567,6 +2986,11 @@
 	"Compendium.sf2e.feats.Item.JtsiGUg84RHEZW3u": [
 		[
 			"feat:your-lucky-number"
+		]
+	],
+	"Compendium.sf2e.feats.Item.K1bVHYOZthCY2C8V": [
+		[
+			"feat:nanocyte-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.K3FU7WhB96s9ztEA": [
@@ -2653,6 +3077,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.KTnwlMa5GkNfB0Z7": [
+		[
+			"feat:basic-technomancer-spellcasting"
+		]
+	],
 	"Compendium.sf2e.feats.Item.KYdtXJXPBbLMRUB6": [
 		[
 			"feat:solar-shield"
@@ -2667,6 +3096,16 @@
 				"gte": [
 					"skill:intimidation:rank",
 					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.KhMHNtpzGvsphdUu": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -2719,6 +3158,24 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.L14KRt6ELsPOOmpU": [
+		[
+			"feat:overclock-gear"
+		]
+	],
+	"Compendium.sf2e.feats.Item.L3PnS3CDaWxpZlDG": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
+		],
+		[
+			"feat:electrical-engineer"
 		]
 	],
 	"Compendium.sf2e.feats.Item.L5eWGPz5Cl7P7fpW": [
@@ -2804,6 +3261,17 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.LTbnIRn6dcuh3oPW": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.LyIiPEmiTCejLvQa": [
 		[
 			{
@@ -2822,6 +3290,16 @@
 	"Compendium.sf2e.feats.Item.M4aHa23sh4Phpu9s": [
 		[
 			"heritage:clinging-gnarefuroid"
+		]
+	],
+	"Compendium.sf2e.feats.Item.M4zxIqUevFPOepd2": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.M67HrFy6LGBfU9Jv": [
@@ -2856,6 +3334,16 @@
 				"or": [
 					"ancestral-unarmed-attack:burning-tendril",
 					"ancestral-unarmed-attack:solar-flare"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.MR7HChNvESbbCRQS": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -2938,6 +3426,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.MmenE1IGPAhn11Hf": [
+		[
+			"heritage:bioharmonic-verthani"
+		]
+	],
 	"Compendium.sf2e.feats.Item.MmqX1j6FVxLHW8FX": [
 		[
 			"speed:climb"
@@ -2956,6 +3449,16 @@
 			"feat:akashic-sync"
 		]
 	],
+	"Compendium.sf2e.feats.Item.Mq9lERNh4htB5qi6": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.MvdrAD88Lj9cpmQ3": [
 		[
 			"heritage:song-of-the-river-ord"
@@ -2966,6 +3469,16 @@
 			"feat:consistently-quadrupedal"
 		]
 	],
+	"Compendium.sf2e.feats.Item.MyM3lOx4I14qi046": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.MynMNhm17QFnLb5k": [
 		[
 			"feat:cheek-pouches"
@@ -2974,6 +3487,16 @@
 	"Compendium.sf2e.feats.Item.N0B2ArhFUVipdGV2": [
 		[
 			"feat:shobhad-ferocity"
+		]
+	],
+	"Compendium.sf2e.feats.Item.N3bivAZwUddI4Aft": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.N5GJdLrVfgkHd4hz": [
@@ -3154,6 +3677,16 @@
 			"feat:make-a-tiny-target"
 		]
 	],
+	"Compendium.sf2e.feats.Item.NjPZgnvZsBLLA79b": [
+		[
+			"feat:shield-ace-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.NjdSm8KRwEhnQzIf": [
+		[
+			"feat:grenadier-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.NnMqtvTK2Povm72j": [
 		[
 			{
@@ -3226,6 +3759,16 @@
 				"gte": [
 					"skill:deception:rank",
 					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.OrmIARUOGb9Mo7wY": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -3305,6 +3848,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.PLRkQOHWSQKHLAwD": [
+		[
+			"feat:energy-neutralizer"
+		]
+	],
 	"Compendium.sf2e.feats.Item.PMTK69dBhvDkHBsx": [
 		[
 			"feat:personal-trinket"
@@ -3350,6 +3898,14 @@
 			"feat:call-forth-gravity"
 		]
 	],
+	"Compendium.sf2e.feats.Item.Pg7ypM5Hg4UhPNy0": [
+		[
+			"feat:shield-ace-dedication"
+		],
+		[
+			"feat:shield-block"
+		]
+	],
 	"Compendium.sf2e.feats.Item.PiUe3tpv7UVtnfvS": [
 		[
 			{
@@ -3376,6 +3932,11 @@
 	"Compendium.sf2e.feats.Item.Pow1h2QqTny9Ycmz": [
 		[
 			"heritage:biotech-android"
+		]
+	],
+	"Compendium.sf2e.feats.Item.PozTqQyUgos1diDI": [
+		[
+			"feat:technomancer-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.Pr7LsOGoVQlPGCWv": [
@@ -3420,9 +3981,24 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.QAtnWNwYkNJ3ZxHs": [
+		[
+			"feat:augmented-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.QCNC3ooL3fD1y2ht": [
 		[
 			"feat:avid-traveler"
+		]
+	],
+	"Compendium.sf2e.feats.Item.QEmNN2i5RCzhP8Db": [
+		[
+			{
+				"gte": [
+					"skill:intimidation:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.QImUeDyZg8KKzNdx": [
@@ -3465,6 +4041,11 @@
 			"feat:bulky-armplates"
 		]
 	],
+	"Compendium.sf2e.feats.Item.QiAgsGKXOEtuqiML": [
+		[
+			"heritage:moodsynced-verthani"
+		]
+	],
 	"Compendium.sf2e.feats.Item.Qlp8wThYXFBjlqZ2": [
 		[
 			{
@@ -3473,6 +4054,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.QmXQb52CrxLdnnDd": [
+		[
+			"feat:tactical-drone"
 		]
 	],
 	"Compendium.sf2e.feats.Item.QtKp7pYd5AxUKtAs": [
@@ -3485,6 +4071,11 @@
 			"heritage:mercurial-dragonkin"
 		]
 	],
+	"Compendium.sf2e.feats.Item.QxxXKLBRXDgeVGA0": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.R9K6Wgm2jYQMyHGX": [
 		[
 			"heritage:swarm-exile-shirren"
@@ -3493,6 +4084,19 @@
 	"Compendium.sf2e.feats.Item.RDwKC2xVJVhCjGlE": [
 		[
 			"feat:eyeswide-detective-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.RJBB7n8ElZCLmQv5": [
+		[
+			{
+				"gte": [
+					"skill:acrobatics:rank",
+					4
+				]
+			}
+		],
+		[
+			"feat:aerobatics-mastery"
 		]
 	],
 	"Compendium.sf2e.feats.Item.RLBYJiGMVkaGL5w9": [
@@ -3515,9 +4119,19 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.ROptw8TAQLBxOsP2": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.RRjp2xNrzVQO9sDp": [
 		[
 			"feat:solarian-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.RSrfmzN2iO3pJ1EI": [
+		[
+			"feat:advanced-drone"
 		]
 	],
 	"Compendium.sf2e.feats.Item.RWVJY1IMhXP6YIUl": [
@@ -3593,6 +4207,14 @@
 			"feat:center-thoughts"
 		]
 	],
+	"Compendium.sf2e.feats.Item.Rrl2NPYekwkurnwZ": [
+		[
+			"feat:shield-ace-dedication"
+		],
+		[
+			"feat:shield-block"
+		]
+	],
 	"Compendium.sf2e.feats.Item.Ru3mI5xoPXns5HiS": [
 		[
 			{
@@ -3603,9 +4225,29 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.RxFBsK5PQy3UvMIZ": [
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					2
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.RyTau718PpsZplK8": [
+		[
+			"feat-filter:has-familiar"
+		]
+	],
 	"Compendium.sf2e.feats.Item.S0XPUjurbuyOnjTc": [
 		[
 			"feat:communalism"
+		]
+	],
+	"Compendium.sf2e.feats.Item.SE05tUtM0BV996su": [
+		[
+			"feat:pharmacologist-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.SEqvBdZITnGXTIhS": [
@@ -3643,6 +4285,11 @@
 			"feat:eyeswide-detective-dedication"
 		]
 	],
+	"Compendium.sf2e.feats.Item.SZn6QoviYWXwVwvm": [
+		[
+			"feat:vehicle-pilot-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.SgJFHwae4R2rPkz5": [
 		[
 			{
@@ -3661,6 +4308,11 @@
 	"Compendium.sf2e.feats.Item.Sz3oK3cBYq1o6PbG": [
 		[
 			"feat:basic-flight"
+		]
+	],
+	"Compendium.sf2e.feats.Item.SzG4u0KXnQBFQsra": [
+		[
+			"feat:enhanced-familiar"
 		]
 	],
 	"Compendium.sf2e.feats.Item.T1qCX1q70OVDascg": [
@@ -3701,6 +4353,11 @@
 	"Compendium.sf2e.feats.Item.TRnzPCxk7caxPtaG": [
 		[
 			"feat:personal-trinket"
+		]
+	],
+	"Compendium.sf2e.feats.Item.TUAv1ri2nVtdKdmE": [
+		[
+			"feat:grenadier-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.TVFfTP9fHRidwBlW": [
@@ -3820,6 +4477,11 @@
 	"Compendium.sf2e.feats.Item.ULTJ4nXo9Nq1l8sG": [
 		[
 			"feat:glow-painter"
+		]
+	],
+	"Compendium.sf2e.feats.Item.UMNfD0zfH2mnW5dX": [
+		[
+			"feat:overclock-gear"
 		]
 	],
 	"Compendium.sf2e.feats.Item.USVOLgHHKvSfynMT": [
@@ -3974,6 +4636,21 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.Ve3Rz0Vy0xb7y5Jf": [
+		[
+			{
+				"or": [
+					"feature:servoshell",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.VsWhJvllZtcdc3pg": [
+		[
+			"speed:climb"
+		]
+	],
 	"Compendium.sf2e.feats.Item.VxmkzyDr4ShmJnNZ": [
 		[
 			{
@@ -3982,6 +4659,16 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.W1OuoBSzvR5dFxYF": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.W4PdR8z1FAypstfK": [
+		[
+			"feat:technomancer-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.W75pq86D7sYW6Myx": [
@@ -4092,6 +4779,21 @@
 			"feat:maze-lost"
 		]
 	],
+	"Compendium.sf2e.feats.Item.WZHDzDecdc98rxP9": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.Wc0MPfCQkXe8FWZV": [
+		[
+			"feat:vehicle-pilot-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.Wc26O3XFKxWfxY5N": [
 		[
 			{
@@ -4105,6 +4807,16 @@
 	"Compendium.sf2e.feats.Item.WpJCB3dCycbIzG3w": [
 		[
 			"feat:hellknight-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.WpMMWkAznG80oCF4": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.WuSl6BGTt02jRxe6": [
@@ -4190,6 +4902,16 @@
 			"feat:elebrian-cantrip"
 		]
 	],
+	"Compendium.sf2e.feats.Item.XZ8uily76P1USyKE": [
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.Xddm9zD1u2FJ6u2j": [
 		[
 			"feat:aspalasch-worshipper"
@@ -4208,6 +4930,16 @@
 	"Compendium.sf2e.feats.Item.XmyWmmqlCdSae1EX": [
 		[
 			"heritage:jumping-atraxid"
+		]
+	],
+	"Compendium.sf2e.feats.Item.XqF4tIIUWvWI00cC": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.XvX1EyxWbbBF32NV": [
@@ -4230,6 +4962,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.Xx9dJ2qVhoG84CQr": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.Y0JmiMh4SKti5Kgk": [
 		[
 			{
@@ -4241,9 +4978,35 @@
 			"deity:primary:yaraesa"
 		]
 	],
+	"Compendium.sf2e.feats.Item.YGMPOw1IFw9AAf1o": [
+		[
+			{
+				"or": [
+					"feature:servoshell",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.YGnbJwYlMfJsyOnL": [
 		[
 			"heritage:mutant-goblin"
+		]
+	],
+	"Compendium.sf2e.feats.Item.YOGXzGaGwOmx10dx": [
+		[
+			"feat:trick-of-the-light"
+		]
+	],
+	"Compendium.sf2e.feats.Item.YPbe8n8mA2GNOges": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.YRAFkSogKx3WhxPc": [
@@ -4274,6 +5037,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.YfoLxP5Fk8noUsgb": [
+		[
+			"feat:technomancer-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.Yj4mpROEjdCjQzMd": [
@@ -4316,6 +5084,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.ZA6noZkUIWyoRM4o": [
+		[
+			"feat:reprogram-appearance"
+		]
+	],
 	"Compendium.sf2e.feats.Item.ZBhvJ9O8MvBFAlhq": [
 		[
 			{
@@ -4336,6 +5109,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.ZMnWWa7WgjYRGgOv": [
+		[
+			{
+				"gte": [
+					"attribute:int:mod",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.ZOuBKbHt7E3BrksL": [
 		[
 			"feat:knight-of-golarion-dedication"
@@ -4344,6 +5127,19 @@
 	"Compendium.sf2e.feats.Item.ZPBbez3ZvXHCJKtY": [
 		[
 			"heritage:vital-spark-novian"
+		]
+	],
+	"Compendium.sf2e.feats.Item.ZPZxjx7XSOckwShJ": [
+		[
+			"feat:exocortex-experimenter"
+		],
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.ZX7RgHviBOn9PyOh": [
@@ -4414,6 +5210,24 @@
 		],
 		null
 	],
+	"Compendium.sf2e.feats.Item.a4Y8BFkcrMHybz58": [
+		[
+			"feat:vehicle-pilot-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.a94ZPHt2O6in4EHk": [
+		[
+			"feat:vehicle-pilot-dedication"
+		],
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					3
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.aAoFc10cOpxGypOY": [
 		[
 			{
@@ -4422,6 +5236,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.aC2o2R3MSEIOd4vR": [
+		[
+			"feat:vehicle-pilot-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.aE3S7P6x9p1HRJtl": [
@@ -4437,6 +5256,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.aOkAWCtwO26ZoYWw": [
+		[
+			"feat:grenade-specialist"
 		]
 	],
 	"Compendium.sf2e.feats.Item.aQ2VW51nBxfNXaTQ": [
@@ -4487,6 +5311,11 @@
 			"feat:prehensile-limbs"
 		]
 	],
+	"Compendium.sf2e.feats.Item.akak2s07J7YJs1zI": [
+		[
+			"feat:pharmacologist-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.akrQJ3KbYdSQGc0m": [
 		[
 			{
@@ -4529,6 +5358,26 @@
 			"feat:subtle-coloration"
 		]
 	],
+	"Compendium.sf2e.feats.Item.bAyfyfuhHRQ7aCVP": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.bE6Xd0d2319oUpOE": [
+		[
+			{
+				"gte": [
+					"skill:acrobatics:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.bFoh3267kNLk68cU": [
 		[
 			{
@@ -4562,6 +5411,21 @@
 	"Compendium.sf2e.feats.Item.bUQPddjc1Y7CpLBh": [
 		[
 			"feat:envoy-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.bWG3oy6TIqzikKvj": [
+		[
+			{
+				"or": [
+					"feature:dps",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.bWlPO9UZYtnHvmcC": [
+		[
+			"feat:basic-engineering"
 		]
 	],
 	"Compendium.sf2e.feats.Item.bX2U1gmiLwmU6p4V": [
@@ -4617,6 +5481,17 @@
 	"Compendium.sf2e.feats.Item.bw08tJhH52SDt6lB": [
 		[
 			"heritage:static-mind-lashunta"
+		]
+	],
+	"Compendium.sf2e.feats.Item.byehSQeJq2PVJJZB": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.bzrvvxwRs9XMn1hN": [
@@ -4679,6 +5554,16 @@
 			"feat:nanite-armament-boost"
 		]
 	],
+	"Compendium.sf2e.feats.Item.cP4Z99D13zYZICaC": [
+		[
+			{
+				"gte": [
+					"skill:medicine:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.cQATSilsdyzci70z": [
 		[
 			"heritage:shifthide-orocoran"
@@ -4689,6 +5574,11 @@
 			"feat:glitching-memory"
 		]
 	],
+	"Compendium.sf2e.feats.Item.cS81bdbimzZiwwIF": [
+		[
+			"feat:pharmacologist-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.cc8O47KFsODReoBe": [
 		[
 			{
@@ -4697,6 +5587,11 @@
 					2
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.co5KQMLYZUHHH9j4": [
+		[
+			"feat:identity-mimicry"
 		]
 	],
 	"Compendium.sf2e.feats.Item.cqcLrR2nLyI0I3eB": [
@@ -4717,6 +5612,19 @@
 	"Compendium.sf2e.feats.Item.d87wwRf3ESK81Fxl": [
 		[
 			"heritage:cosmopolitan-atraxid"
+		]
+	],
+	"Compendium.sf2e.feats.Item.dCy7xJnN4B1jm6t8": [
+		[
+			{
+				"gte": [
+					"skill:thievery:rank",
+					4
+				]
+			}
+		],
+		[
+			"feat:dirty-trick"
 		]
 	],
 	"Compendium.sf2e.feats.Item.dPszYiqwUW3UyYrZ": [
@@ -4744,6 +5652,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.dabyrIoWR77x8f3A": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.dapMcPgR17HUFJfT": [
 		[
 			"feat:zoomies"
@@ -4762,6 +5680,16 @@
 	"Compendium.sf2e.feats.Item.dcAVCzF4dlHEaSm4": [
 		[
 			"feat:sigiled-scales"
+		]
+	],
+	"Compendium.sf2e.feats.Item.ddlozAEqoOI8ZsUU": [
+		[
+			{
+				"gte": [
+					"skill:acrobatics:rank",
+					3
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.deGy1JMa2uLfKnIb": [
@@ -4865,6 +5793,19 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.eSM6qC9F0GL194CM": [
+		[
+			"feat:conceal-spell"
+		],
+		[
+			{
+				"or": [
+					"feature:servoshell",
+					"feat:technomancer-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.ejdm893xxpz5Aulz": [
 		[
 			"feat:magic-fortification"
@@ -4925,6 +5866,11 @@
 			"feat:flame-belch"
 		]
 	],
+	"Compendium.sf2e.feats.Item.fRxIpJltFrK4qgm0": [
+		[
+			"feat:augmented-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.fUynQ1g3ORxCZdvf": [
 		[
 			"heritage:void-acolyte-kasatha"
@@ -4960,6 +5906,21 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.fwYmXKpwBFfeddIa": [
+		[
+			{
+				"gte": [
+					"skill:society:rank",
+					3
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.fy5osK1cfSsVaiqx": [
+		[
+			"feat:debilitating-exocortex"
+		]
+	],
 	"Compendium.sf2e.feats.Item.g7xhT2A6IqTohPCU": [
 		[
 			"feat:witchwarper-dedication"
@@ -4971,6 +5932,26 @@
 				"gte": [
 					"skill:acrobatics:rank",
 					3
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.gDAKvgjnFIxOfMnc": [
+		[
+			{
+				"gte": [
+					"skill:thievery:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.gGEseOyA1FLkDzO7": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
 				]
 			}
 		]
@@ -5005,6 +5986,36 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.gXNHb7UAKbw0wjVH": [
+		[
+			{
+				"or": [
+					"feature:fortrun",
+					"feature:servoshell"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.gXRMsMzPs8arHcwN": [
+		[
+			{
+				"gte": [
+					"skill:medicine:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.gXhBn7fOeEgZkNuP": [
+		[
+			{
+				"gte": [
+					"skill:medicine:rank",
+					3
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.gZ7zghmY31rM2ez1": [
 		[
 			{
@@ -5028,6 +6039,11 @@
 	"Compendium.sf2e.feats.Item.gibsdQ8jgyL8FZQc": [
 		[
 			"feat:run-hot"
+		]
+	],
+	"Compendium.sf2e.feats.Item.goQ3sUgedWI9BeLo": [
+		[
+			"feat:advanced-drone"
 		]
 	],
 	"Compendium.sf2e.feats.Item.gp9Bz9lE0NE95qUB": [
@@ -5116,6 +6132,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.h0dvl1IsRJaav9Ew": [
+		[
+			"feat:pharmacologist-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.h2S3pV2tH4iKhQnD": [
 		[
 			"feat:electrolocation"
@@ -5132,6 +6153,21 @@
 				"gte": [
 					"skill:occultism:rank",
 					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.hEisOLfq9mtR11wK": [
+		[
+			"feat:augmented-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.hIEydYkQp6GTflk2": [
+		[
+			{
+				"or": [
+					"feature:viper",
+					"feat:technomancer-dedication"
 				]
 			}
 		]
@@ -5159,6 +6195,16 @@
 	"Compendium.sf2e.feats.Item.hhBewg22JWXz067x": [
 		[
 			"feat:nanite-communication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.hiuBa1Y2UMA77ZlQ": [
+		[
+			{
+				"gte": [
+					"skill:medicine:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.hmz3Y7W3SiO1k5Xy": [
@@ -5271,6 +6317,16 @@
 			"heritage:spore-producing-leshy"
 		]
 	],
+	"Compendium.sf2e.feats.Item.iDjru7A40S1ShMtX": [
+		[
+			{
+				"gte": [
+					"skill:nature:rank",
+					4
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.iDokrsmjTue1ucCf": [
 		[
 			"feat:need-for-speed"
@@ -5349,6 +6405,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.j3qYyncNg4VE5ekw": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.jDdOqFmZLwE4dblQ": [
 		[
 			{
@@ -5374,6 +6435,16 @@
 			"feat:biting-corpsefolk"
 		]
 	],
+	"Compendium.sf2e.feats.Item.jTTxLWlSP47aZ5sk": [
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.jdhywreq2TuKsytW": [
 		[
 			"heritage:surithic-worlanisi"
@@ -5382,6 +6453,26 @@
 	"Compendium.sf2e.feats.Item.jhXr8Pitlgrxp8rf": [
 		[
 			"heritage:moonflower-leshy"
+		]
+	],
+	"Compendium.sf2e.feats.Item.jhrKPErQ8iykrNMk": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.jiNuKNa9NcU27Bh2": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.jkPKKWlxEQPPf2Y2": [
@@ -5397,6 +6488,11 @@
 	"Compendium.sf2e.feats.Item.jlfPjyWEzxQ2GiDh": [
 		[
 			"feature:suppressing-fire"
+		]
+	],
+	"Compendium.sf2e.feats.Item.jrFqZfBOKUmT5P3v": [
+		[
+			"self:size:large"
 		]
 	],
 	"Compendium.sf2e.feats.Item.jsHIAHWseRSVILx0": [
@@ -5444,6 +6540,11 @@
 			"feat:xenodruid-dedication"
 		]
 	],
+	"Compendium.sf2e.feats.Item.kR36Ox3Kv35oIUpx": [
+		[
+			"speed:climb"
+		]
+	],
 	"Compendium.sf2e.feats.Item.kTmHzD83BRz8bvmg": [
 		[
 			"feature:adaptive-talent"
@@ -5483,6 +6584,16 @@
 	"Compendium.sf2e.feats.Item.kjJmFQy2kJ30QHdu": [
 		[
 			"heritage:winterborn-ryphorian"
+		]
+	],
+	"Compendium.sf2e.feats.Item.kt1yaRw12tUXMWqF": [
+		[
+			"feat:augmented-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.l7WYKK6sOF70qMMn": [
+		[
+			"feat:grenadier-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.lEgYzFHransLkSvI": [
@@ -5555,6 +6666,32 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.lwx64KEaRekCih5C": [
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.m1nUqHjAIL5pDtaY": [
+		[
+			"feat:junkomancer-dedication"
+		],
+		[
+			"feat-filter:spell:junk-armor"
+		],
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.mEIEIigEPpXfWo50": [
 		[
 			"heritage:apostae-delver-orc"
@@ -5565,9 +6702,27 @@
 			"heritage:ocean-diver-barathu"
 		]
 	],
+	"Compendium.sf2e.feats.Item.mJGZQ0U74omYjXxO": [
+		[
+			"feat:vehicle-pilot-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.mJkdbGat3b6d8a1r": [
 		[
 			"feat:limited-telepathy"
+		]
+	],
+	"Compendium.sf2e.feats.Item.mO7JBI2h1b58Chza": [
+		[
+			"feat:expert-technomancer-spellcasting"
+		],
+		[
+			{
+				"gte": [
+					"skill:arcana:rank",
+					4
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.mRCdIo4Jho6TSX1x": [
@@ -5720,6 +6875,11 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.nhow9Elrd1ORFGAm": [
+		[
+			"feat:junkomancer-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.nowEaHgIyij7im8F": [
 		[
 			{
@@ -5818,6 +6978,16 @@
 			"heritage:void-acolyte-kasatha"
 		]
 	],
+	"Compendium.sf2e.feats.Item.pQOZBfwofLcFdZwx": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.pUjY86BZzj5pFbDa": [
 		[
 			"feat:solarian-dedication"
@@ -5829,6 +6999,19 @@
 				"gte": [
 					"skill:stealth:rank",
 					2
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.pmVWQPZMjHdwix7g": [
+		[
+			"feat:augmented-dedication"
+		],
+		[
+			{
+				"gte": [
+					"skill:survival:rank",
+					3
 				]
 			}
 		]
@@ -5896,6 +7079,11 @@
 			"heritage:hostless-entu"
 		]
 	],
+	"Compendium.sf2e.feats.Item.qZMnE3kqLBMH4Qwy": [
+		[
+			"feat:grenadier-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.qdYOLC9JVaA8tGuR": [
 		[
 			"feat:witchwarper-dedication"
@@ -5943,6 +7131,32 @@
 			"feat:mageslayer"
 		]
 	],
+	"Compendium.sf2e.feats.Item.rMm519tgGuuGiETY": [
+		[
+			"feat:exocortex-experimenter"
+		],
+		[
+			{
+				"or": [
+					"feature:mine",
+					"feat:mechanic-dedication"
+				]
+			}
+		],
+		[
+			{
+				"or": [
+					"feature:turret",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.rQDYIDQRcsgD9bRm": [
+		[
+			"feat:junkomancer-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.rQsfFYEapefaGHOx": [
 		[
 			{
@@ -5968,6 +7182,22 @@
 			"heritage:voidcore-android"
 		]
 	],
+	"Compendium.sf2e.feats.Item.rhxjzSS4g9SQbJl9": [
+		[
+			"feat:junkomancer-dedication"
+		],
+		[
+			"feat-filter:spell:junk-weapon"
+		],
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.rihC7g7SmIz0nlSV": [
 		[
 			{
@@ -5976,6 +7206,26 @@
 					"feat:armor-ace"
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.rjZdhOFWm7JMUw4t": [
+		[
+			"heritage:devotional-verthani"
+		]
+	],
+	"Compendium.sf2e.feats.Item.rlJCgrzPOvCcvpYe": [
+		[
+			{
+				"gte": [
+					"skill:deception:rank",
+					2
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.rqPa4WAQ6A5fWlfl": [
+		[
+			"feat:technomancer-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.rv6hhsxfZwI7vfyR": [
@@ -6066,9 +7316,42 @@
 			"feat:eyes-open"
 		]
 	],
+	"Compendium.sf2e.feats.Item.sSNCFGpdOgP5PMQj": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.sUVT4HWKumiRJHVB": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.sZLRG34lTLSSdKOx": [
+		[
+			"feat:augmented-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.se9TxluLwAWMGbsc": [
+		[
+			"feat:shield-ace-dedication"
+		],
+		[
+			"feat:shield-block"
+		]
+	],
 	"Compendium.sf2e.feats.Item.sjZxfyj0DghSmAq4": [
 		[
 			"feat:never-again"
+		]
+	],
+	"Compendium.sf2e.feats.Item.snpdvJK1jvYRnRao": [
+		[
+			"feat:transmutative-casing"
 		]
 	],
 	"Compendium.sf2e.feats.Item.spIr4dKoOld003LY": [
@@ -6094,6 +7377,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.sxKiyDASFFM2SuDQ": [
+		[
+			"feat:junk-ammo"
 		]
 	],
 	"Compendium.sf2e.feats.Item.t07TTsegeAMBCf8w": [
@@ -6154,9 +7442,24 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.tSyGA5F9nuPP1nnN": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.tZpDvVvEqBGIKJ2n": [
 		[
 			"feat:ghost-courier-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.tcKDias6YeWkkUhz": [
+		[
+			{
+				"gte": [
+					"skill:survival:rank",
+					1
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.tgnqTa3ICUx5pp6o": [
@@ -6199,9 +7502,49 @@
 			"heritage:void-acolyte-kasatha"
 		]
 	],
+	"Compendium.sf2e.feats.Item.u0o7PrLluOm6mgGV": [
+		[
+			{
+				"or": [
+					"feature:drone",
+					"feat:mechanic-dedication"
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.u1N3vnV1wd7c1Z4b": [
+		[
+			"feat:transmutative-casing"
+		]
+	],
+	"Compendium.sf2e.feats.Item.u1j0BvWoU9M7KtMG": [
+		[
+			"feat:healing-mines"
+		]
+	],
+	"Compendium.sf2e.feats.Item.u50aNlvXWrBWoc10": [
+		[
+			{
+				"or": [
+					"feature:dps",
+					"feature:viper"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.uDjmNIypyI1lNQRC": [
 		[
 			"feat:siphon-solar-vitality"
+		]
+	],
+	"Compendium.sf2e.feats.Item.uHiH1MWuOdbIAcO2": [
+		[
+			"speed:climb"
+		]
+	],
+	"Compendium.sf2e.feats.Item.uJ8vngvIfDcOFDZy": [
+		[
+			"feat:mechanic-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.uR62fVC9FyQAMCO1": [
@@ -6291,6 +7634,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.v0AEgn7iJHsucKfT": [
+		[
+			{
+				"gte": [
+					"skill:deception:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.v1WEgt6b1ZWczZvp": [
 		[
 			"feat:watch-out"
@@ -6329,6 +7682,24 @@
 	"Compendium.sf2e.feats.Item.vKV9KJ397Bf1fBdD": [
 		[
 			"heritage:test-subject-ysoki"
+		]
+	],
+	"Compendium.sf2e.feats.Item.vLfN1EomD1AehEm6": [
+		[
+			"feat:mechanic-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.vO2eMj2gE1GvIP4Y": [
+		[
+			"feat:vehicle-pilot-dedication"
+		],
+		[
+			{
+				"gte": [
+					"skill:piloting:rank",
+					3
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.vc2fiI68PUxqn5Gs": [
@@ -6422,9 +7793,26 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.vpuzqeIPIDlxd2If": [
+		[
+			"feat:mechanic-dedication"
+		]
+	],
+	"Compendium.sf2e.feats.Item.w3yI7Iipbx67HXoK": [
+		[
+			"feat:nanocyte-dedication"
+		]
+	],
 	"Compendium.sf2e.feats.Item.w4j8DV50UcaBygFq": [
 		[
 			"heritage:oozebonded-pahtra"
+		]
+	],
+	"Compendium.sf2e.feats.Item.w5M92EQZUYV5QagM": [
+		[
+			{
+				"not": "heritage:aeonheart-living-hologram"
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.w5dy713giA8jM7k3": [
@@ -6477,16 +7865,6 @@
 			"feat:abadarcorp-rep-dedication"
 		]
 	],
-	"Compendium.sf2e.feats.Item.wxDASXmKkVwvpwau": [
-		[
-			{
-				"gte": [
-					"self:size",
-					3
-				]
-			}
-		]
-	],
 	"Compendium.sf2e.feats.Item.x0TfqgVnwUW3Hxdv": [
 		[
 			"feat:sapping-psychic"
@@ -6505,6 +7883,11 @@
 	"Compendium.sf2e.feats.Item.x2XR7MKpZf4bM5tr": [
 		[
 			"feat:memories-of-valor"
+		]
+	],
+	"Compendium.sf2e.feats.Item.x2hv1bC7pKX43PKL": [
+		[
+			"feat:mechanic-dedication"
 		]
 	],
 	"Compendium.sf2e.feats.Item.x7EMZNMavris2aHY": [
@@ -6577,6 +7960,16 @@
 			"heritage:hostless-entu"
 		]
 	],
+	"Compendium.sf2e.feats.Item.xf3LLDcobMmW0Bwy": [
+		[
+			{
+				"or": [
+					"self:size:small",
+					"self:size:medium"
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.xhiYiTaTlZ3lzzZu": [
 		[
 			"feat:know-your-audience"
@@ -6635,6 +8028,16 @@
 			}
 		]
 	],
+	"Compendium.sf2e.feats.Item.yPOkHyoKdrhu3GsZ": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.sf2e.feats.Item.yQysR8OZFrL4Arlf": [
 		[
 			"feat:keep-them-in-your-sights"
@@ -6645,6 +8048,16 @@
 			{
 				"gte": [
 					"skill:society:rank",
+					1
+				]
+			}
+		]
+	],
+	"Compendium.sf2e.feats.Item.yWXeUnosRKOKkPLU": [
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
 					1
 				]
 			}
@@ -6729,6 +8142,16 @@
 	"Compendium.sf2e.feats.Item.zNsHuFBbMYHwP38n": [
 		[
 			"feat:convergent-evolution"
+		]
+	],
+	"Compendium.sf2e.feats.Item.zSFQxqmf97ReeU2C": [
+		[
+			{
+				"gte": [
+					"attribute:int:mod",
+					2
+				]
+			}
 		]
 	],
 	"Compendium.sf2e.feats.Item.zU38mtkpwtED7Hp6": [

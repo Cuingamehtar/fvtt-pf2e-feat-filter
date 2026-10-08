@@ -17,7 +17,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.3pECBue6eD8n6hFr": {
 		"Expansive Array": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.4I6ScCmwww00UfWL": {
@@ -27,12 +27,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.5ACIwIRT5Yo5TQ5i": {
 		"Tactical Drone": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.6Fdmz3GUgiVMiPbO": {
 		"Commercial Customization": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.6pZARjBxIknNR23c": {
@@ -42,12 +42,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.7uu6A7xGfOmZn6Ea": {
 		"Mobile Deployment": {
-			"mine or turret exocortex": "\"feature:mine\"|\"feature:turret\""
+			"mine or turret exocortex": "\"feature:mine\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.8DvA2UN1s1RF5Tnh": {
 		"Energy Explusion": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.9GpbLy4OVDnAdI2x": {
@@ -57,12 +57,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.APqXBX9z5QvCM8D3": {
 		"Self-Repairing Exocortex": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.B9i0xqPjdC6QTx0K": {
 		"Self-Destruct": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.HmfE4GCt9BEYasWB": {
@@ -72,7 +72,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.IYgtzbYuIxYnR3Ia": {
 		"Shielded Turret": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.IZ5WdZEF9H8GQLOn": {
@@ -82,27 +82,27 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.K33h2rU01YgMuvJW": {
 		"Deploy Bunker": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.MWnCk1cnoC9IU8xd": {
 		"Coordinated Fire": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.MhtGaX3p8AVRT8Bi": {
 		"Convertible Chassis": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.NArdhm558fcyiMr7": {
 		"Tactical Team-Up": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.NYlp6k2v0YYRo83L": {
 		"Synchronized Advance": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.PAGvdGtLMS4RPR4G": {
@@ -112,7 +112,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.QOPSHo0fmdeCnOR8": {
 		"Ultimate Drone": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.QlLVeUCcxEIuV5JU": {
@@ -123,7 +123,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.RU9a0ySCuPhxw0yT": {
 		"Area Denial Turret": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.U1ymA7nsasWPaQlV": {
@@ -138,42 +138,42 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.WSAmoipq35PMXVNp": {
 		"Healing Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.WZ9IQUfcaPLRY4XU": {
 		"Elite Drone": {
-			"superior drone": "superior drone"
+			"superior drone": "\"feat:superior-drone\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.axCkzoGD9lN53Jrz": {
 		"Spinning Blades": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.b8tSUNzLutqH9tc4": {
 		"Superior Customization": {
-			"superior drone": "superior drone"
+			"superior drone": "\"feat:superior-drone\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.bNGZfNR68nUxRnfl": {
 		"Defensive Programming": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.bzoa0Y0iH3vFTp7b": {
 		"Cloaking Companion": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.ckFZJjLqLwS97RwK": {
 		"Auto-Target": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.dRQSoYD52B3YZ9ul": {
 		"Gravitic Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.fCxMLfp1CIJqUqhU": {
@@ -211,12 +211,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.oXhgWmaT9YeEbsig": {
 		"Double Detonation": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.oYwYd035NWR9Lv8V": {
 		"Rocket Boosters": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.r984ICP7J1uAnyBI": {
@@ -226,7 +226,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.tAioe4VoXtS0YEL7": {
 		"High Voltage": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.tUgq5YjakyZFAd4m": {
@@ -241,12 +241,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.vpSBUWHGS8lmmq2G": {
 		"Proximity Alert Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.x5rhl6ThqqjHGglD": {
 		"Double Deployment": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.x6o0NOyKwbyBWkxz": {
@@ -261,7 +261,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.feats.Item.zsXV8mcHVZqx6FVj": {
 		"Critical Explosion": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-companions.Item.iQm1MiAMgJCNdFAy": {
@@ -282,7 +282,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.3pECBue6eD8n6hFr": {
 		"Expansive Array": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.4I6ScCmwww00UfWL": {
@@ -292,12 +292,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.5ACIwIRT5Yo5TQ5i": {
 		"Tactical Drone": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.6Fdmz3GUgiVMiPbO": {
 		"Commercial Customization": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.6pZARjBxIknNR23c": {
@@ -307,12 +307,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.7uu6A7xGfOmZn6Ea": {
 		"Mobile Deployment": {
-			"mine or turret exocortex": "\"feature:mine\"|\"feature:turret\""
+			"mine or turret exocortex": "\"feature:mine\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.8DvA2UN1s1RF5Tnh": {
 		"Energy Explusion": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.9GpbLy4OVDnAdI2x": {
@@ -322,12 +322,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.APqXBX9z5QvCM8D3": {
 		"Self-Repairing Exocortex": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.B9i0xqPjdC6QTx0K": {
 		"Self-Destruct": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.HmfE4GCt9BEYasWB": {
@@ -337,7 +337,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.IYgtzbYuIxYnR3Ia": {
 		"Shielded Turret": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.IZ5WdZEF9H8GQLOn": {
@@ -347,27 +347,27 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.K33h2rU01YgMuvJW": {
 		"Deploy Bunker": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.MWnCk1cnoC9IU8xd": {
 		"Coordinated Fire": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.MhtGaX3p8AVRT8Bi": {
 		"Convertible Chassis": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.NArdhm558fcyiMr7": {
 		"Tactical Team-Up": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.NYlp6k2v0YYRo83L": {
 		"Synchronized Advance": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.PAGvdGtLMS4RPR4G": {
@@ -377,7 +377,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.QOPSHo0fmdeCnOR8": {
 		"Ultimate Drone": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.QlLVeUCcxEIuV5JU": {
@@ -388,7 +388,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.RU9a0ySCuPhxw0yT": {
 		"Area Denial Turret": {
-			"turret exocortex": "\"feature:turret\""
+			"turret exocortex": "\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.U1ymA7nsasWPaQlV": {
@@ -403,42 +403,42 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.WSAmoipq35PMXVNp": {
 		"Healing Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.WZ9IQUfcaPLRY4XU": {
 		"Elite Drone": {
-			"superior drone": "superior drone"
+			"superior drone": "\"feat:superior-drone\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.axCkzoGD9lN53Jrz": {
 		"Spinning Blades": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.b8tSUNzLutqH9tc4": {
 		"Superior Customization": {
-			"superior drone": "superior drone"
+			"superior drone": "\"feat:superior-drone\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.bNGZfNR68nUxRnfl": {
 		"Defensive Programming": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.bzoa0Y0iH3vFTp7b": {
 		"Cloaking Companion": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.ckFZJjLqLwS97RwK": {
 		"Auto-Target": {
-			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\""
+			"drone or turret exocortex": "\"feature:drone\"|\"feature:turret\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.dRQSoYD52B3YZ9ul": {
 		"Gravitic Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.fCxMLfp1CIJqUqhU": {
@@ -476,12 +476,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.oXhgWmaT9YeEbsig": {
 		"Double Detonation": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.oYwYd035NWR9Lv8V": {
 		"Rocket Boosters": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.r984ICP7J1uAnyBI": {
@@ -491,7 +491,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.tAioe4VoXtS0YEL7": {
 		"High Voltage": {
-			"drone exocortex": "\"feature:drone\""
+			"drone exocortex": "\"feature:drone\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.tUgq5YjakyZFAd4m": {
@@ -506,12 +506,12 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.vpSBUWHGS8lmmq2G": {
 		"Proximity Alert Mines": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.x5rhl6ThqqjHGglD": {
 		"Double Deployment": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.x6o0NOyKwbyBWkxz": {
@@ -526,7 +526,7 @@
 	},
 	"Compendium.starfinder-field-test-for-pf2e.sf2e-feats.Item.zsXV8mcHVZqx6FVj": {
 		"Critical Explosion": {
-			"mine exocortex": "\"feature:mine\""
+			"mine exocortex": "\"feature:mine\"|\"feat:mechanic-dedication\""
 		}
 	}
 }

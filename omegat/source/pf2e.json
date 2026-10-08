@@ -109,7 +109,7 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.0Bu48kn3Deq9gHQE": {
 		"Practiced Guidance": {
-			"bellflower dedication": "bellflower dedication"
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.0Dy8RlFqrzCVOTl4": {
@@ -130,6 +130,11 @@
 	"Compendium.pf2e.feats-srd.Item.0FNLI8APwj9NsBDa": {
 		"Alchemical Discoveries": {
 			"alchemical sciences methodology": "alchemical sciences methodology"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.0FhAVgP4Z44BM6c5": {
+		"Eyes of Night (Midnight Illusionist)": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.0FqbyC5tR2DC0DOk": {
@@ -1081,6 +1086,11 @@
 			"proteankin": "proteankin"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.3JzIfiiFmxeFsdPB": {
+		"Call Hellfire": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.3KVFBmWPVSItUuq3": {
 		"Protect the Royal Line": {
 			"prophesied monarch dedication": "prophesied monarch dedication"
@@ -1143,6 +1153,12 @@
 			"chronoskimmer dedication": "chronoskimmer dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.3aUlLF4V2KW7Hga5": {
+		"Born in the Saddle": {
+			"cavalier dedication": "cavalier dedication",
+			"trained in nature": "trained in nature"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.3acizttblPMfO1O7": {
 		"Hellknight-Errant": {
 			"hellknight dedication": "hellknight dedication",
@@ -1189,6 +1205,11 @@
 			"blackjacket dedication": "blackjacket dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.3qBGxQSIC9ccJnKy": {
+		"Bushwhack": {
+			"trained in stealth": "trained in stealth"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.3qvanRQLNhOTzpXV": {
 		"Fabricated Credentials": {
 			"twilight talon dedication": "twilight talon dedication",
@@ -1208,6 +1229,12 @@
 	"Compendium.pf2e.feats-srd.Item.3r5rg0BCqSh5RBNS": {
 		"Specialized Companion (Druid)": {
 			"incredible companion": "incredible companion"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.3tD1qyKmHH1XWK4G": {
+		"Fiend Worshipper": {
+			"you have a fiendish patron deity": "you have a fiendish patron deity",
+			"you are not holy": "you are not holy"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.3tddWriePr7etTOt": {
@@ -1304,6 +1331,11 @@
 	"Compendium.pf2e.feats-srd.Item.4Bum44iMs6tQz90v": {
 		"Waking Dream": {
 			"sleepwalker dedication": "sleepwalker dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.4CF5zlYC7WHX8mwG": {
+		"Devil's Wings": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.4Cc0gQauzUqcYdLw": {
@@ -1992,6 +2024,11 @@
 			"you have a spellcasting class feature": "you have a spellcasting class feature"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.63HiyXoIndq7yYmV": {
+		"Pin the Spears in the Lamb": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.63L2iSAxkHyq6qEt": {
 		"Hallowed Necromancer Dedication": {
 			"good alignment": "good alignment",
@@ -2070,7 +2107,7 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.6Hv4kpHj8IexNUey": {
 		"Tiller's Aid": {
-			"bellflower dedication": "bellflower dedication"
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.6I0iZWBdDWZ7oX5a": {
@@ -2531,6 +2568,11 @@
 			"marine marauder dedication": "marine marauder dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.7W5VJV9n6um3lBwu": {
+		"Fiendish Arms": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.7WBIXGqZbAKbqEU6": {
 		"Named Artillery": {
 			"artillerist dedication": "artillerist dedication",
@@ -2577,6 +2619,11 @@
 	"Compendium.pf2e.feats-srd.Item.7gYTO86pkFmm6zBn": {
 		"Feline Dance": {
 			"clawdancer dedication": "clawdancer dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.7hIAI7oObcWvg0hf": {
+		"Contract Blade": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.7hucfLLgeNeX5Pkw": {
@@ -3791,6 +3838,11 @@
 			"captivator dedication": "captivator dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.BDXVgZHye1O7kGeA": {
+		"Harvest Moon": {
+			"bellflower tiller dedication": "bellflower tiller dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.BE5YNJooh0jfVVfM": {
 		"Golden Erinys Stance": {
 			"sister of the golden erinys dedication": "sister of the golden erinys dedication"
@@ -3975,6 +4027,12 @@
 	"Compendium.pf2e.feats-srd.Item.BndS11cLoHSIZc49": {
 		"Final Shot Knows the Way": {
 			"warshard warrior dedication": "warshard warrior dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.BoDfpvHIRHXheOyM": {
+		"Silo Crop": {
+			"bellflower tiller dedication": "bellflower tiller dedication",
+			"expert in deception": "expert in deception"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.BoLeT3uNl7iikQuI": {
@@ -4168,6 +4226,11 @@
 		"Spiritual Flurry": {
 			"scion of domora dedication": "scion of domora dedication",
 			"spiritual strike": "spiritual strike"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.CNljtxbhWMEGrHVr": {
+		"Icy Influence": {
+			"wikkawak bugbear heritage": "wikkawak bugbear heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.CO7O8PT8RSAR2S1I": {
@@ -4423,6 +4486,11 @@
 			"qi spells": "qi spells"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.DBWQQ5L6B8golwEZ": {
+		"Hellbound Aspirant Dedication": {
+			"you do not have the holy trait": "you do not have the holy trait"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.DBWfPOYZaupwo3rz": {
 		"Adaptive Adept": {
 			"adapted cantrip": "adapted cantrip",
@@ -4595,6 +4663,11 @@
 			"ghost hunter dedication": "ghost hunter dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.DavIoulC8GmZ1SNR": {
+		"Impose Order (Infernal Pactbreaker)": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.Dcr63tofZUome1Ze": {
 		"Manifold Edge": {
 			"hunter's edge": "hunter's edge",
@@ -4615,6 +4688,11 @@
 	"Compendium.pf2e.feats-srd.Item.DfSe0BFocS9AuJTP": {
 		"Flashy Roll": {
 			"flashy dodge": "flashy dodge"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.DfsVIWqZWzSiXShK": {
+		"Looming Gait": {
+			"towering bugbear heritage": "towering bugbear heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.DfsX531DADwSRb64": {
@@ -4817,6 +4895,11 @@
 			"master in spell attack rolls and spell dcs": "master in spell attack rolls and spell dcs"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.EE5hE8Ibf49jCome": {
+		"Nidarrmar Steed": {
+			"horse animal companion": "horse animal companion"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.EEnL4zyCDo4HD6Rn": {
 		"Fey Transcendence": {
 			"fey influence": "fey influence"
@@ -4993,6 +5076,11 @@
 			"expert in crafting, herbalism lore, or medicine": "expert in crafting, herbalism lore, or medicine"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Eo8YhsaxIA2KxxW2": {
+		"The Devil Inside": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.EoKgJXfNfHwsy2sk": {
 		"Superimpose Time Duplicates": {
 			"chronoskimmer dedication": "chronoskimmer dedication"
@@ -5124,6 +5212,11 @@
 		"Three Clear Breaths": {
 			"cultivator dedication": "cultivator dedication",
 			"constitution +2": "constitution +2"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.FFn6obt0uPkGsLvA": {
+		"Fine Print": {
+			"contract blade": "contract blade"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.FGdKV40UiS6jvBmI": {
@@ -5422,6 +5515,11 @@
 			"expert in nature": "expert in nature"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.G9p58lYW9vlaBpY2": {
+		"Glimpse the Netherworld": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.GBFHOgMDZlNas6DF": {
 		"Second Sight": {
 			"timewracked dedication": "timewracked dedication"
@@ -5430,6 +5528,11 @@
 	"Compendium.pf2e.feats-srd.Item.GByIIkeHN3JWkZIZ": {
 		"Mask Familiar": {
 			"magaambyan attendant dedication": "magaambyan attendant dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.GChkYVGsDVimNB40": {
+		"Infernal Pactbreaker Dedication": {
+			"trained in legal lore or religion": "trained in legal lore or religion"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.GDYy2HaaTAEWRfGQ": {
@@ -5798,6 +5901,11 @@
 	"Compendium.pf2e.feats-srd.Item.HXjDDIannDMNxMIz": {
 		"Wing Bounce": {
 			"winged warrior dedication": "winged warrior dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.HY00EuyGBBbUb7ZT": {
+		"Painful Spell": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.HbBNuT1bqdcCU9hM": {
@@ -6585,7 +6693,7 @@
 	"Compendium.pf2e.feats-srd.Item.K55m23rd9QlKEQsK": {
 		"Keepsake of Power": {
 			"hedge mage dedication": "hedge mage dedication",
-			"master in either arcana,\nnature, occultism, or religion": "master in either arcana,\nnature, occultism, or religion"
+			"master in either arcana, nature, occultism, or religion": "master in either arcana, nature, occultism, or religion"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.K5pXeeJLmdE8XuvM": {
@@ -6786,6 +6894,11 @@
 	"Compendium.pf2e.feats-srd.Item.Kl1O0WK37KMTumv1": {
 		"Hidden Paragon": {
 			"legendary in stealth": "legendary in stealth"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.KlfXgSaTCdnUeW8C": {
+		"Sunless Slide": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.KnaKxKP3eCUcCZC7": {
@@ -7592,6 +7705,11 @@
 			"sleepwalker dedication": "sleepwalker dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.NKCeu18Y8VoZyfsX": {
+		"Commandeer Hellmouth": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.NKsNDA8rS9R5MmAX": {
 		"Living Epic": {
 			"eternal legend dedication": "eternal legend dedication"
@@ -7765,6 +7883,11 @@
 	"Compendium.pf2e.feats-srd.Item.NzE3QK3P6U1t142f": {
 		"Uncanny Vitae": {
 			"lastwall sentry dedication": "lastwall sentry dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.NzxKWwem1M4RmO7W": {
+		"Infernal Magic": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.O0POcPD2aELYTcIK": {
@@ -8362,6 +8485,11 @@
 			"mental forge": "mental forge"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Pcv6IF8V1yT9tYrN": {
+		"Combustible Poison": {
+			"toxicologist research field": "toxicologist research field"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.PdQ3wVgMqvBlC2at": {
 		"Venomous Weapons": {
 			"poisoned sticks and stones": "poisoned sticks and stones"
@@ -8539,6 +8667,11 @@
 			"a familiar": "a familiar"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Q64lP7DFoiM4dAqo": {
+		"Diabolic Usurpation": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.Q6EkzXkbMuuk8f7c": {
 		"Lion's Might": {
 			"bright lion dedication": "bright lion dedication"
@@ -8557,6 +8690,11 @@
 	"Compendium.pf2e.feats-srd.Item.QA4IJbtW1NoYJY9M": {
 		"Rapid Hybridization": {
 			"werecreature dedication": "werecreature dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.QAkxGCvXJTw41XMj": {
+		"Submit to Shadow": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.QBOhIDAIvpHUGSji": {
@@ -8815,6 +8953,12 @@
 	"Compendium.pf2e.feats-srd.Item.Qvz6pGnwWfh4tZGC": {
 		"Catch and Kill": {
 			"venture-gossip dedication": "venture-gossip dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.QxsVOQ9lD2hMaVFu": {
+		"Master Pactbreaker Spellcasting": {
+			"expert pactbreaker spellcasting": "expert pactbreaker spellcasting",
+			"legendary in legal lore or religion": "legendary in legal lore or religion"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.QyZ1cheU54Gag800": {
@@ -9093,7 +9237,7 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.RivbJYEBUyfLwPh7": {
 		"Scarecrow": {
-			"bellflower dedication": "bellflower dedication"
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.RkEvEqwc8pCBcusz": {
@@ -10087,6 +10231,11 @@
 			"avenging runelord dedication": "avenging runelord dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.UVfNMSVC2ZKTDlgf": {
+		"Condemn Soul": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.UVgRZf3zHV8aXa5L": {
 		"Palatine Enchantment": {
 			"palatine detective dedication": "palatine detective dedication"
@@ -10133,6 +10282,11 @@
 	"Compendium.pf2e.feats-srd.Item.UcIyf7bTDf6RwydU": {
 		"Makeshift Strike": {
 			"weapon improviser dedication": "weapon improviser dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.Ud1OVw0NcqvA0Jy4": {
+		"And Yet it Still Hurts": {
+			"midnight illusionist dedication": "midnight illusionist dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.UetL3DTdUa3JYSSU": {
@@ -10243,6 +10397,11 @@
 	"Compendium.pf2e.feats-srd.Item.UsJtnrqWOs7puRZa": {
 		"Dragon Spit": {
 			"tian-dan ethnicity": "tian-dan ethnicity"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.UseAF1tBCb9O2eO7": {
+		"Unfaltering Ranks": {
+			"friend of fear": "friend of fear"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.UtUT6JngJbQRHySX": {
@@ -10458,6 +10617,11 @@
 	"Compendium.pf2e.feats-srd.Item.VXIfIC7mFHx1Tl7C": {
 		"Broad Snare": {
 			"snarecrafter dedication": "snarecrafter dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.VXNeR6rmIhPih84h": {
+		"Fumigate": {
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.VYdZmTifZRkRF7ey": {
@@ -10815,8 +10979,8 @@
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.Wo0HNBh6CCgPN3Co": {
-		"Tiller's Drive": {
-			"bellflower dedication": "bellflower dedication"
+		"Swift Sower": {
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.WoLh16gyDp8y9WOZ": {
@@ -10859,6 +11023,11 @@
 	"Compendium.pf2e.feats-srd.Item.WtswAs4isNAQUNey": {
 		"Inked Cache": {
 			"talon's mark": "talon's mark"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.WuNGNNe9bGTn6jgH": {
+		"Clarify Hellfire": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.WxL8NMW9JQ5igu0C": {
@@ -11352,6 +11521,11 @@
 			"thlipit contestant dedication": "thlipit contestant dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.YLSkjQB0o4o3Gs1N": {
+		"Plan the Hunt": {
+			"expert in survival": "expert in survival"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.YNk0BekymS3bBvCT": {
 		"Ancestral Mage": {
 			"ancestral blood magic": "ancestral blood magic"
@@ -11492,6 +11666,11 @@
 	"Compendium.pf2e.feats-srd.Item.Yj4mpROEjdCjQzMd": {
 		"Planar Survival": {
 			"master in survival": "master in survival"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.Yjet0FGAHPx7gjod": {
+		"Hardening Necrosis": {
+			"koblak bugbear heritage": "koblak bugbear heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.YojUMTTPbLdqk5Rq": {
@@ -11933,6 +12112,12 @@
 			"butterfly blade dedication": "butterfly blade dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.aObP7lhSmskzLhr6": {
+		"Midnight Illusionist Dedication": {
+			"ability to cast spells from spell slots": "ability to cast spells from spell slots",
+			"worshipper of zon-kuthon": "worshipper of zon-kuthon"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.aQjWHbjK1pk8HESM": {
 		"Perfect Ki Adept": {
 			"student of perfection dedication": "student of perfection dedication"
@@ -11956,6 +12141,11 @@
 	"Compendium.pf2e.feats-srd.Item.aTI1r1RaZ1o0givR": {
 		"Lonely Army": {
 			"guerrilla weaponry": "guerrilla weaponry"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.aUQg6y0Q1sbpreoZ": {
+		"Basic Pactbreaker Spellcasting": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.aVzkG1UhNjQr22pE": {
@@ -12285,7 +12475,8 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.bXoGskH0SYfdcEtJ": {
 		"Garden Path": {
-			"bellflower dedication": "bellflower dedication"
+			"bellflower tiller dedication": "bellflower tiller dedication",
+			"expert in stealth or survival": "expert in stealth or survival"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.bYyou5TjkCmzoizu": {
@@ -12924,6 +13115,11 @@
 			"member of the pure legion": "member of the pure legion"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.dPOH2iZ6ZT1jwpz9": {
+		"Quick Harvest": {
+			"bellflower tiller dedication": "bellflower tiller dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.dPmJ91qawZW2U8K3": {
 		"Staff Sweep": {
 			"staff acrobat dedication": "staff acrobat dedication"
@@ -13098,11 +13294,9 @@
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.dwL0Y0P2x4pn2cft": {
-		"Bellflower Dedication": {
-			"expert in stealth": "expert in stealth",
-			"expert in survival": "expert in survival",
-			"member of the bellflower network": "member of the bellflower network",
-			"charisma +2": "charisma +2"
+		"Bellflower Tiller Dedication": {
+			"trained in stealth and survival": "trained in stealth and survival",
+			"member of the bellflower network": "member of the bellflower network"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.dwloLQzWgwjJWzXt": {
@@ -13422,6 +13616,12 @@
 	"Compendium.pf2e.feats-srd.Item.esKk5XrnlqRayDPG": {
 		"Celestial Magic": {
 			"angelkin, lawbringer, musetouched, or another lineage feat associated with celestials": "angelkin, lawbringer, musetouched, or another lineage feat associated with celestials"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.eshvpnN9gTXXqwRd": {
+		"Expert Pactbreaker Spellcasting": {
+			"basic pactbreaker spellcasting": "basic pactbreaker spellcasting",
+			"master in legal lore or religion": "master in legal lore or religion"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.espST21gwaZQFxpw": {
@@ -13805,6 +14005,11 @@
 			"puncturing horn or xyloshi": "puncturing horn or xyloshi"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.g2Mp4lupU01pyt9h": {
+		"Archdiabolic Usurpation": {
+			"diabolic usurpation": "diabolic usurpation"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.g2qwr5maymONJAVI": {
 		"Morning Side Dishes": {
 			"wandering chef dedication": "wandering chef dedication"
@@ -13820,6 +14025,11 @@
 		"Scholastic Identification": {
 			"archaeologist dedication": "archaeologist dedication",
 			"master in society": "master in society"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.g64AWb9hj46ZmhlR": {
+		"Chiardmar Steed": {
+			"horse animal companion": "horse animal companion"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.g6P1NvbbHpJGgoXU": {
@@ -14997,6 +15207,11 @@
 			"champion dedication": "champion dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.jm4phmw7NbnX4PXk": {
+		"Abrasive Drag": {
+			"cavalier dedication": "cavalier dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.jm8kchZRznjxRy0C": {
 		"Clockwork Reanimator Dedication": {
 			"trained in crafting": "trained in crafting"
@@ -15331,6 +15546,12 @@
 			"eldritch archer dedication": "eldritch archer dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.ks47UekSCM8gek6M": {
+		"Reckless Riding Lunge": {
+			"cavalier dedication": "cavalier dedication",
+			"trained in acrobatics": "trained in acrobatics"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.kvhouG3yJ2vQkzah": {
 		"Rabid Sprint": {
 			"dog kholo heritage": "dog kholo heritage"
@@ -15656,6 +15877,11 @@
 			"beastbrood": "beastbrood"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.lfw7OFBNN7joVftG": {
+		"Proscribe Devilry": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.lgEihn7deZwHczGE": {
 		"Dragon Transformation": {
 			"dragon's rage wings": "dragon's rage wings"
@@ -15849,6 +16075,11 @@
 			"arcane cascade": "arcane cascade"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.mCW0SmOYCKq42C3i": {
+		"Crush Their Spirits": {
+			"expert in intimidation": "expert in intimidation"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.mCXoiMLAbGHGsZS3": {
 		"Improved Swift Banishment": {
 			"swift banishment": "swift banishment"
@@ -15899,6 +16130,11 @@
 	"Compendium.pf2e.feats-srd.Item.mNsNl6w3l5rXx8dL": {
 		"Juggler Dedication": {
 			"dexterity +2": "dexterity +2"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.mOWtfL7lhW9XpdBN": {
+		"Stranglehold": {
+			"master in athletics": "master in athletics"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.mRHkGMLecd5aaj2R": {
@@ -16488,6 +16724,11 @@
 			"harrower dedication": "harrower dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.nqhqZErE8diYFabI": {
+		"Infernal Anguish": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.nr2ZvNFTuvshuq3Y": {
 		"Elemental Apotheosis": {
 			"nourishing gate": "nourishing gate",
@@ -16704,6 +16945,11 @@
 			"sanguimancer dedication": "sanguimancer dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.oUCQymKo4eWxgteP": {
+		"Ride-By Recovery": {
+			"cavalier dedication": "cavalier dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.oUcB71V1jVaM8SFx": {
 		"Shared Assault": {
 			"courageous assault": "courageous assault"
@@ -16712,6 +16958,12 @@
 	"Compendium.pf2e.feats-srd.Item.oUhwrijg4rClCplO": {
 		"Brutal Bully": {
 			"expert in athletics": "expert in athletics"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.oWABw81zqCAu5aDu": {
+		"Devil in Disguise": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication",
+			"trained in deception": "trained in deception"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.oXoQ9wwOmDe0hwbU": {
@@ -17090,6 +17342,12 @@
 			"geomancer dedication": "geomancer dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.pfJXDXtkCTtLT6CL": {
+		"Symphony of Agony": {
+			"midnight illusionist dedication": "midnight illusionist dedication",
+			"expert in intimidation": "expert in intimidation"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.pfVTsZ2asd6cnVed": {
 		"Stunt Performer Stance": {
 			"kitharodian actor dedication": "kitharodian actor dedication"
@@ -17137,6 +17395,11 @@
 	"Compendium.pf2e.feats-srd.Item.pog3LJUEhSeGikl3": {
 		"You Don't Smell Right": {
 			"werecreature dedication": "werecreature dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.pp04AVdROQXSeaA8": {
+		"Blazing Mutagen": {
+			"mutagenist research field": "mutagenist research field"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.ppKEt8flkNJM7n0r": {
@@ -17451,6 +17714,11 @@
 			"frighten undead": "frighten undead"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.qpdhn8p77bzqw7YU": {
+		"Unholy Pact": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.qpoE2KhsPbF1ZDsx": {
 		"Ravenous Charge": {
 			"zombie dedication": "zombie dedication"
@@ -17499,8 +17767,7 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.r0twuF5nxXN5lkLk": {
 		"Cut the Bonds": {
-			"bellflower dedication": "bellflower dedication",
-			"expert in a melee weapon": "expert in a melee weapon"
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.r1um0cn7MRIMLqcq": {
@@ -17620,6 +17887,11 @@
 			"vigilante dedication": "vigilante dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.rO62pAX3UXXkg5Wl": {
+		"Lingering Bomb": {
+			"bomber research field": "bomber research field"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.rOoQcydsTLhwE51g": {
 		"Close Formation": {
 			"fan dancer dedication": "fan dancer dedication",
@@ -17683,6 +17955,11 @@
 	"Compendium.pf2e.feats-srd.Item.riQ8sn3Gpbr3LdtR": {
 		"Gusting Spell": {
 			"winged warrior dedication": "winged warrior dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.rjPSDCxSbWuQ6LaR": {
+		"Swamp Gas Form": {
+			"murd bugbear heritage": "murd bugbear heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.rkViV16nuFbm6hPj": {
@@ -18027,6 +18304,11 @@
 			"master in deception": "master in deception"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.t3BjX2tF2WbHM6Fg": {
+		"Balm Bomb": {
+			"chirurgeon research field": "chirurgeon research field"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.t3Eky3ijnAJTiCV5": {
 		"Towering Presence": {
 			"faultspawn": "faultspawn"
@@ -18128,6 +18410,12 @@
 	"Compendium.pf2e.feats-srd.Item.tH5w8vIfFCFNVP7T": {
 		"Invoke the Crimson Oath": {
 			"knight reclaimant dedication": "knight reclaimant dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.tHORuuSEUZEE5S1N": {
+		"Unassuming Laborer": {
+			"bellflower tiller dedication": "bellflower tiller dedication",
+			"expert in deception": "expert in deception"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.tIeVe9jOmxW7NgCK": {
@@ -18583,6 +18871,11 @@
 			"trained in nature and religion": "trained in nature and religion"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.uihMSLvIe7jdyrz4": {
+		"Annul Compulsion": {
+			"infernal pactbreaker dedication": "infernal pactbreaker dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.uixN9wbfe0veOHRn": {
 		"Auspicious Mount": {
 			"imposing destrier": "imposing destrier"
@@ -18906,6 +19199,11 @@
 	"Compendium.pf2e.feats-srd.Item.vgR68JyGFRCcTSew": {
 		"Channeled Protection": {
 			"channeler's stance": "channeler's stance"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.vgtU5Man6Ipb2V0w": {
+		"Dispute Terms": {
+			"hellbound aspirant dedication": "hellbound aspirant dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.vhHKUooXX3PYqGaU": {
@@ -19722,6 +20020,11 @@
 	"Compendium.pf2e.feats-srd.Item.yFoBVSOCnC2R2r8s": {
 		"Eternal Composition": {
 			"maestro muse": "maestro muse"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.yHiH50dPLyvemeL5": {
+		"Crop Protection": {
+			"bellflower tiller dedication": "bellflower tiller dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.yIDJTe4kimRoZN0L": {

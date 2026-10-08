@@ -46,6 +46,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>a mature animal companion or an advanced construct companion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074350Z" creationid="Kromko" creationdate="20261007T074350Z">
+        <seg>"feat:mature-animal-companion-druid"|"feat:mature-animal-companion-ranger"|"feat:advanced-construct-companion"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>a retainer</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T141000Z" creationid="Kromko" creationdate="20260227T141000Z">
@@ -351,6 +359,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>able to cast arcane or occult spells</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060028Z" creationid="Kromko" creationdate="20261008T060028Z">
+        <seg>"feat-filter:spellcasting:rank"&gt;=1</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>able to cast junk armor</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061314Z" creationid="Kromko" creationdate="20261008T061314Z">
+        <seg>"feat-filter:spell:junk-armor"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>able to cast junk weapon</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061328Z" creationid="Kromko" creationdate="20261008T061328Z">
+        <seg>"feat-filter:spell:junk-weapon"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>able to cast spells</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251117T214021Z" creationid="Kromko" creationdate="20251117T214021Z">
@@ -624,6 +656,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>advanced drone</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061146Z" creationid="Kromko" creationdate="20261008T061146Z">
+        <seg>"feat:advanced-drone"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>advanced element control</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -692,6 +732,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:aeonbound"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>aerobatics mastery</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075321Z" creationid="Kromko" creationdate="20261007T075321Z">
+        <seg>"feat:aerobatics-mastery"</seg>
       </tuv>
     </tu>
     <tu>
@@ -836,6 +884,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T201226Z" creationid="Kromko" creationdate="20251114T201226Z">
         <seg>"feat:alter-ego-dedication"|"feat:vigilante-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>alteration array</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060003Z" creationid="Kromko" creationdate="20261008T060003Z">
+        <seg>"feat:alteration-array"</seg>
       </tuv>
     </tu>
     <tu>
@@ -1164,6 +1220,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T212352Z" creationid="Kromko" creationdate="20251116T212352Z">
         <seg>"feature:anomaly"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>anti-glitch response, light hop, or mascot living hologram heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055823Z" creationid="Kromko" creationdate="20261008T055823Z">
+        <seg>"feat:anti-glitch-response"|"feat:light-hop"|"heritage:mascot-living-hologram"</seg>
       </tuv>
     </tu>
     <tu>
@@ -1592,6 +1656,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>augmented dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061143Z" creationid="Kromko" creationdate="20261008T061143Z">
+        <seg>"feat:augmented-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>augmented shell</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T141857Z" creationid="Kromko" creationdate="20260404T141857Z">
@@ -1920,6 +1992,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>basic engineering</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061219Z" creationid="Kromko" creationdate="20261008T061219Z">
+        <seg>"feat:basic-engineering"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>basic fey magic</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T194159Z" creationid="Kromko" creationdate="20260227T194159Z">
@@ -2104,6 +2184,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>basic pactbreaker spellcasting</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075153Z" creationid="Kromko" creationdate="20261007T075153Z">
+        <seg>"feat:basic-pactbreaker-spellcasting"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>basic prophet spellcasting</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -2220,6 +2308,22 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:basic-synergy"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>basic technomancer spellcasting</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055944Z" creationid="Kromko" creationdate="20261008T055944Z">
+        <seg>"feat:basic-technomancer-spellcasting"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>basic technomancy</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055836Z" creationid="Kromko" creationdate="20261008T055836Z">
+        <seg>"feat:basic-technomancy"</seg>
       </tuv>
     </tu>
     <tu>
@@ -2424,6 +2528,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>bellflower tiller dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T073937Z" creationid="Kromko" creationdate="20261007T073937Z">
+        <seg>"feat:bellflower-tiller-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>benefactor's strike, dracomancer, or kobold breath</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260117T111120Z" creationid="Kromko" creationdate="20260117T111120Z">
@@ -2460,6 +2572,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260806T200226Z" creationid="Kromko" creationdate="20260806T200226Z">
         <seg>"feat:bind-heroic-spirit"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>bioharmonic verthani heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061138Z" creationid="Kromko" creationdate="20261008T061138Z">
+        <seg>"heritage:bioharmonic-verthani"</seg>
       </tuv>
     </tu>
     <tu>
@@ -2796,6 +2916,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:boasters-challenge"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>bomber research field</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075242Z" creationid="Kromko" creationdate="20261007T075242Z">
+        <seg>"feature:bomber"</seg>
       </tuv>
     </tu>
     <tu>
@@ -3640,6 +3768,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>chirurgeon research field</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075300Z" creationid="Kromko" creationdate="20261007T075300Z">
+        <seg>"feature:chirurgeon"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>chronoskimmer dedication</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -3864,6 +4000,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>cloud array</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055932Z" creationid="Kromko" creationdate="20261008T055932Z">
+        <seg>"feat:cloud-array"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>cloudleaper lizardfolk heritage</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T203614Z" creationid="Kromko" creationdate="20251114T203614Z">
@@ -4072,6 +4216,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>conceal spell</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061225Z" creationid="Kromko" creationdate="20261008T061225Z">
+        <seg>"feat:conceal-spell"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>confident actualization</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T212826Z" creationid="Kromko" creationdate="20251116T212826Z">
@@ -4221,6 +4373,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T211333Z" creationid="Kromko" creationdate="20251116T211333Z">
         <seg>"feat:consume-flesh"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>contract blade</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074607Z" creationid="Kromko" creationdate="20261007T074607Z">
+        <seg>"feat:contract-blade"</seg>
       </tuv>
     </tu>
     <tu>
@@ -4476,6 +4636,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>cross-platform application</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060750Z" creationid="Kromko" creationdate="20261008T060750Z">
+        <seg>"feat:cross-platform-application"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>crossblooded evolution</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -4712,6 +4880,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:debilitating-bomb"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>debilitating exocortex</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055834Z" creationid="Kromko" creationdate="20261008T055834Z">
+        <seg>"feat:debilitating-exocortex"</seg>
       </tuv>
     </tu>
     <tu>
@@ -4998,6 +5174,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>devotional verthani heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061331Z" creationid="Kromko" creationdate="20261008T061331Z">
+        <seg>"heritage:devotional-verthani"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>devour writing</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T143115Z" creationid="Kromko" creationdate="20260227T143115Z">
@@ -5018,6 +5202,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T052734Z" creationid="Kromko" creationdate="20251114T052734Z">
         <seg>"attribute:dex:mod"&gt;=3</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>diabolic usurpation</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075209Z" creationid="Kromko" creationdate="20261007T075209Z">
+        <seg>"feat:diabolic-usurpation"</seg>
       </tuv>
     </tu>
     <tu>
@@ -5413,6 +5605,15 @@
       </tuv>
     </tu>
     <tu>
+      <note>Technomancer dedication gives programming language but not the feature</note>
+      <tuv lang="en-US">
+        <seg>dps++ programming language</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060513Z" creationid="Kromko" creationdate="20261008T055800Z">
+        <seg>"feature:dps"|"feat:technomancer-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en-US">
         <seg>dracomancer</seg>
       </tuv>
@@ -5669,19 +5870,21 @@
       </tuv>
     </tu>
     <tu>
+      <note>Mechanic dedication grants exocortex, but not the feature</note>
       <tuv lang="en-US">
         <seg>drone exocortex</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T215421Z" creationid="Kromko" creationdate="20251116T215421Z">
-        <seg>"feature:drone"</seg>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061027Z" creationid="Kromko" creationdate="20251116T215421Z">
+        <seg>"feature:drone"|"feat:mechanic-dedication"</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Mechanic dedication grants exocortex, but not the feature</note>
       <tuv lang="en-US">
         <seg>drone or turret exocortex</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T215513Z" creationid="Kromko" creationdate="20251116T215513Z">
-        <seg>"feature:drone"|"feature:turret"</seg>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061059Z" creationid="Kromko" creationdate="20251116T215513Z">
+        <seg>"feature:drone"|"feature:turret"|"feat:mechanic-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -5926,6 +6129,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>electrical engineer</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075317Z" creationid="Kromko" creationdate="20261007T075317Z">
+        <seg>"feat:electrical-engineer"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>electrolocation</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T155155Z" creationid="Kromko" creationdate="20260404T155155Z">
@@ -6150,6 +6361,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>energy neutralizer</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061141Z" creationid="Kromko" creationdate="20261008T061141Z">
+        <seg>"feat:energy-neutralizer"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>energy shielding</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T213555Z" creationid="Kromko" creationdate="20251116T213555Z">
@@ -6370,6 +6589,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:exemplar-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>exocortex experimenter</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061208Z" creationid="Kromko" creationdate="20261008T061208Z">
+        <seg>"feat:exocortex-experimenter"</seg>
       </tuv>
     </tu>
     <tu>
@@ -7172,6 +7399,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>expert in stealth or survival</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075128Z" creationid="Kromko" creationdate="20261007T075128Z">
+        <seg>("skill:stealth:rank"&gt;=2)|("skill:survival:rank"&gt;=2)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>expert in stealth or thievery</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T142744Z" creationid="Kromko" creationdate="20260227T142724Z">
@@ -7286,6 +7521,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>expert pactbreaker spellcasting</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074846Z" creationid="Kromko" creationdate="20261007T074846Z">
+        <seg>"feat:expert-pactbreaker-spellcasting"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>expert prophet spellcasting</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -7378,6 +7621,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T144203Z" creationid="Kromko" creationdate="20260227T144203Z">
         <seg>"feat:expert-tapestric-spellcasting"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>expert technomancer spellcasting</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061320Z" creationid="Kromko" creationdate="20261008T061320Z">
+        <seg>"feat:expert-technomancer-spellcasting"</seg>
       </tuv>
     </tu>
     <tu>
@@ -8117,6 +8368,15 @@
       </tuv>
     </tu>
     <tu>
+      <note>Technomancer dedication gives programming language but not the feature</note>
+      <tuv lang="en-US">
+        <seg>fortrun programming language</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060525Z" creationid="Kromko" creationdate="20261008T055806Z">
+        <seg>"feature:fortrun"|"feat:technomancer-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en-US">
         <seg>fox alternate form</seg>
       </tuv>
@@ -8154,6 +8414,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T145728Z" creationid="Kromko" creationdate="20260404T145728Z">
         <seg>"feat:frenzy"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>friend of fear</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074918Z" creationid="Kromko" creationdate="20261007T074918Z">
+        <seg>"feat:friend-of-fear"</seg>
       </tuv>
     </tu>
     <tu>
@@ -8894,6 +9162,22 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>grenade specialist</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061214Z" creationid="Kromko" creationdate="20261008T061214Z">
+        <seg>"feat:grenade-specialist"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>grenadier dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055436Z" creationid="Kromko" creationdate="20261008T055436Z">
+        <seg>"feat:grenadier-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>grey paladin cause</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260301T154339Z" creationid="Kromko" creationdate="20260301T154339Z">
@@ -9246,6 +9530,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>healing mines</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061341Z" creationid="Kromko" creationdate="20261008T061341Z">
+        <seg>"feat:healing-mines"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>healing transformation</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -9298,6 +9590,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T210009Z" creationid="Kromko" creationdate="20251116T210009Z">
         <seg>"feat:heightened-thoughtsense"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>hellbound aspirant dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074045Z" creationid="Kromko" creationdate="20261007T074045Z">
+        <seg>"feat:hellbound-aspirant-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -9758,6 +10058,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>identity mimicry</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061222Z" creationid="Kromko" creationdate="20261008T061222Z">
+        <seg>"feat:identity-mimicry"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>idyllkin</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -9842,6 +10150,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:improved-command-undead"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>improved debilitating exocortex</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055827Z" creationid="Kromko" creationdate="20261008T055827Z">
+        <seg>"feat:improved-debilitating-exocortex"</seg>
       </tuv>
     </tu>
     <tu>
@@ -9994,6 +10310,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T195504Z" creationid="Kromko" creationdate="20251114T195504Z">
         <seg>"feature:inexorable-iron"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>infernal pactbreaker dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074230Z" creationid="Kromko" creationdate="20261007T074230Z">
+        <seg>"feat:infernal-pactbreaker-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -10382,10 +10706,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>junk ammo</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061335Z" creationid="Kromko" creationdate="20261008T061335Z">
+        <seg>"feat:junk-ammo"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>junker goblin heritage</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T141200Z" creationid="Kromko" creationdate="20260404T141200Z">
         <seg>"heritage:junker-goblin"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>junkomancer dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061304Z" creationid="Kromko" creationdate="20261008T061304Z">
+        <seg>"feat:junkomancer-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -10598,6 +10938,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>koblak bugbear heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074941Z" creationid="Kromko" creationdate="20261007T074941Z">
+        <seg>"heritage:koblak-bugbear"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>kobold breath</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -10634,6 +10982,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T144553Z" creationid="Kromko" creationdate="20260227T144553Z">
         <seg>"feature:lamplighter-methodology"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>large size</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061259Z" creationid="Kromko" creationdate="20261008T061259Z">
+        <seg>"self:size:large"</seg>
       </tuv>
     </tu>
     <tu>
@@ -10912,6 +11268,14 @@
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T052602Z" creationid="Kromko" creationdate="20251114T052602Z">
         <seg>"skill:intimidation:rank"&gt;=4</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>legendary in legal lore or religion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074855Z" creationid="Kromko" creationdate="20261007T074855Z">
+        <seg>("skill:legal-lore:rank"&gt;=4)|("skill:religion:rank"&gt;=4)</seg>
       </tuv>
     </tu>
     <tu>
@@ -12166,6 +12530,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>master in either arcana, nature, occultism, or religion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074738Z" creationid="Kromko" creationdate="20261007T074738Z">
+        <seg>("skill:arcana:rank"&gt;=3)|("skill:nature:rank"&gt;=3)|("skill:occultism:rank"&gt;=3)|("skill:religion:rank"&gt;=3)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>master in either diplomacy or intimidation</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260606T152652Z" creationid="Kromko" creationdate="20260606T152652Z">
@@ -12218,6 +12590,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T052203Z" creationid="Kromko" creationdate="20251114T052203Z">
         <seg>"skill:intimidation:rank"&gt;=3</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>master in legal lore or religion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075159Z" creationid="Kromko" creationdate="20261007T075159Z">
+        <seg>("skill:legal-lore:rank"&gt;=3)|("skill:religion:rank"&gt;=3)</seg>
       </tuv>
     </tu>
     <tu>
@@ -12577,6 +12957,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>mechanic dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055829Z" creationid="Kromko" creationdate="20261008T055829Z">
+        <seg>"feat:mechanic-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>medic dedication</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T085205Z" creationid="Kromko" creationdate="20251114T085205Z">
@@ -12713,6 +13101,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>midnight illusionist dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074005Z" creationid="Kromko" creationdate="20261007T074005Z">
+        <seg>"feat:midnight-illusionist-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>mightyfall kobold heritage</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T180944Z" creationid="Kromko" creationdate="20251114T180944Z">
@@ -12752,19 +13148,21 @@ nature, occultism, or religion</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Mechanic dedication grants exocortex, but not the feature</note>
       <tuv lang="en-US">
         <seg>mine exocortex</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T215620Z" creationid="Kromko" creationdate="20251116T215620Z">
-        <seg>"feature:mine"</seg>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061004Z" creationid="Kromko" creationdate="20251116T215620Z">
+        <seg>"feature:mine"|"feat:mechanic-dedication"</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Mechanic dedication grants exocortex, but not the feature</note>
       <tuv lang="en-US">
         <seg>mine or turret exocortex</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T215451Z" creationid="Kromko" creationdate="20251116T215451Z">
-        <seg>"feature:mine"|"feature:turret"</seg>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061033Z" creationid="Kromko" creationdate="20251116T215451Z">
+        <seg>"feature:mine"|"feature:turret"|"feat:mechanic-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -12869,6 +13267,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T174623Z" creationid="Kromko" creationdate="20260227T174623Z">
         <seg>"feat:monstrous-ingredients"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>moodsynced verthani heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061144Z" creationid="Kromko" creationdate="20261008T061144Z">
+        <seg>"heritage:moodsynced-verthani"</seg>
       </tuv>
     </tu>
     <tu>
@@ -12993,6 +13399,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>murd bugbear heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075250Z" creationid="Kromko" creationdate="20261007T075250Z">
+        <seg>"heritage:murd-bugbear"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>musetouched</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -13013,6 +13427,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T152936Z" creationid="Kromko" creationdate="20260227T152936Z">
         <seg>"feat:mutagenic-physiology"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>mutagenist research field</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T075229Z" creationid="Kromko" creationdate="20261007T075229Z">
+        <seg>"feature:mutagenist"</seg>
       </tuv>
     </tu>
     <tu>
@@ -13133,6 +13555,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T151111Z" creationid="Kromko" creationdate="20260404T151111Z">
         <seg>"feat:nanite-tool"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>nanocyte dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055803Z" creationid="Kromko" creationdate="20261008T055803Z">
+        <seg>"feat:nanocyte-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -13769,6 +14199,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>overclock gear</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060832Z" creationid="Kromko" creationdate="20261008T060832Z">
+        <seg>"feat:overclock-gear"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>overcrowd</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -14041,6 +14479,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>pharmacologist dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055954Z" creationid="Kromko" creationdate="20261008T055954Z">
+        <seg>"feat:pharmacologist-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>phreaker</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260806T200936Z" creationid="Kromko" creationdate="20260806T200936Z">
@@ -14213,6 +14659,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:pluck-from-the-sky"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>plugged in</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055940Z" creationid="Kromko" creationdate="20261008T055940Z">
+        <seg>"feat:plugged-in"</seg>
       </tuv>
     </tu>
     <tu>
@@ -14445,6 +14899,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:primal-dragonblood"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>primary target or suppressing fire class features</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055606Z" creationid="Kromko" creationdate="20261008T055606Z">
+        <seg>"feature:primary-target"|"feature:suppressing-fire"</seg>
       </tuv>
     </tu>
     <tu>
@@ -15054,6 +15516,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
         <seg>"feat:reprepare-spell"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>reprogram appearance</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061158Z" creationid="Kromko" creationdate="20261008T061158Z">
+        <seg>"feat:reprogram-appearance"</seg>
       </tuv>
     </tu>
     <tu>
@@ -15842,6 +16312,15 @@ nature, occultism, or religion</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Technomancer dedication gives programming language but not the feature</note>
+      <tuv lang="en-US">
+        <seg>servoshell programming language</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060550Z" creationid="Kromko" creationdate="20261008T060550Z">
+        <seg>"feature:servoshell"|"feat:technomancer-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en-US">
         <seg>shackleborn</seg>
       </tuv>
@@ -16003,6 +16482,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>shield ace dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055814Z" creationid="Kromko" creationdate="20261008T055814Z">
+        <seg>"feat:shield-ace-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>shield block</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -16063,6 +16550,14 @@ nature, occultism, or religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251117T221346Z" creationid="Kromko" creationdate="20251117T221346Z">
         <seg>"feat-filter:spell:shields-of-the-spirit"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>shift skin</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055949Z" creationid="Kromko" creationdate="20261008T055949Z">
+        <seg>"speed:climb"</seg>
       </tuv>
     </tu>
     <tu>
@@ -17588,6 +18083,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>superior drone</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055935Z" creationid="Kromko" creationdate="20261008T055935Z">
+        <seg>"feat:superior-drone"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>supernatural order</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T193048Z" creationid="Kromko" creationdate="20260227T193048Z">
@@ -17972,6 +18475,14 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>technomancer dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055810Z" creationid="Kromko" creationdate="20261008T055810Z">
+        <seg>"feat:technomancer-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>technosymbiote</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T155921Z" creationid="Kromko" creationdate="20260404T155921Z">
@@ -18308,10 +18819,26 @@ nature, occultism, or religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>towering bugbear heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074322Z" creationid="Kromko" creationdate="20261007T074322Z">
+        <seg>"heritage:towering-bugbear"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>toxic herbology</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T193031Z" creationid="Kromko" creationdate="20260227T193031Z">
         <seg>"feat:toxic-herbology"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>toxicologist research field</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074805Z" creationid="Kromko" creationdate="20261007T074805Z">
+        <seg>"feature:toxicologist"</seg>
       </tuv>
     </tu>
     <tu>
@@ -18567,6 +19094,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>trained in crafting or religion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060001Z" creationid="Kromko" creationdate="20261008T060001Z">
+        <seg>("skill:crafting:rank"&gt;=1)|("skill:religion:rank"&gt;=1)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>trained in crafting, herbalism lore, or medicine</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T191544Z" creationid="Kromko" creationdate="20251114T191544Z">
@@ -18771,6 +19306,14 @@ religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20251114T050319Z" creationid="Kromko" creationdate="20251114T050319Z">
         <seg>"skill:legal-lore:rank"&gt;=1</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>trained in legal lore or religion</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074713Z" creationid="Kromko" creationdate="20261007T074713Z">
+        <seg>("skill:legal-lore:rank"&gt;=1)|("skill:religion:rank"&gt;=1)</seg>
       </tuv>
     </tu>
     <tu>
@@ -19111,6 +19654,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>transmutative casing</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061333Z" creationid="Kromko" creationdate="20261008T061333Z">
+        <seg>"feat:transmutative-casing"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>transposable compliance</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -19167,6 +19718,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>trick of the light</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061157Z" creationid="Kromko" creationdate="20261008T061157Z">
+        <seg>"feat:trick-of-the-light"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>trick shot</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="OmegaT Aligner" changedate="20251114T180936Z" creationid="OmegaT Aligner" creationdate="20251114T180936Z">
@@ -19214,11 +19773,12 @@ religion</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Mechanic dedication grants exocortex, but not the feature</note>
       <tuv lang="en-US">
         <seg>turret exocortex</seg>
       </tuv>
-      <tuv lang="ru-RU" changeid="Kromko" changedate="20251116T215349Z" creationid="Kromko" creationdate="20251116T215349Z">
-        <seg>"feature:turret"</seg>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061009Z" creationid="Kromko" creationdate="20251116T215349Z">
+        <seg>"feature:turret"|"feat:mechanic-dedication"</seg>
       </tuv>
     </tu>
     <tu>
@@ -19671,6 +20231,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>vehicle pilot dedication</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061148Z" creationid="Kromko" creationdate="20261008T061148Z">
+        <seg>"feat:vehicle-pilot-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>veil dancer dedication</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260801T124338Z" creationid="Kromko" creationdate="20260801T124338Z">
@@ -19830,6 +20398,15 @@ religion</seg>
       </tuv>
     </tu>
     <tu>
+      <note>Technomancer dedication gives programming language but not the feature</note>
+      <tuv lang="en-US">
+        <seg>viper programming language</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T060503Z" creationid="Kromko" creationdate="20261008T055745Z">
+        <seg>"feature:viper"|"feat:technomancer-dedication"</seg>
+      </tuv>
+    </tu>
+    <tu>
       <tuv lang="en-US">
         <seg>virga may</seg>
       </tuv>
@@ -19979,6 +20556,14 @@ religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260404T155041Z" creationid="Kromko" creationdate="20260404T155041Z">
         <seg>"heritage:vorlathi-worlanisi"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>wacky living hologram heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T055831Z" creationid="Kromko" creationdate="20261008T055831Z">
+        <seg>"heritage:wacky-living-hologram"</seg>
       </tuv>
     </tu>
     <tu>
@@ -20435,6 +21020,14 @@ religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260904T171546Z" creationid="Kromko" creationdate="20260904T171546Z">
         <seg>"feat:widen-field-of-view"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>wikkawak bugbear heritage</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074311Z" creationid="Kromko" creationdate="20261007T074311Z">
+        <seg>"heritage:wikkawak-bugbear"</seg>
       </tuv>
     </tu>
     <tu>
@@ -20933,6 +21526,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>worshipper of zon-kuthon</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074026Z" creationid="Kromko" creationdate="20261007T074026Z">
+        <seg>"deity:primary:zon-kuthon"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>wraith dedication</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T104758Z" creationid="Kromko" creationdate="20260227T104758Z">
@@ -21037,6 +21638,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>you are not holy</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074122Z" creationid="Kromko" creationdate="20261007T074122Z">
+        <seg>!("self:trait:holy")</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>you are not sanctified</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260301T130537Z" creationid="Kromko" creationdate="20260301T130537Z">
@@ -21085,6 +21694,14 @@ religion</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>you aren’t an aeonheart living hologram</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261008T061441Z" creationid="Kromko" creationdate="20261008T061441Z">
+        <seg>!("heritage:aeonheart-living-hologram")</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>you can cast spells from spell slots or have a focus pool</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T112528Z" creationid="Kromko" creationdate="20260227T112528Z">
@@ -21129,6 +21746,14 @@ religion</seg>
       </tuv>
       <tuv lang="ru-RU" changeid="Kromko" changedate="20260227T190003Z" creationid="Kromko" creationdate="20260227T190003Z">
         <seg>!("self:trait:holy"|"self:trait:unholy")</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>you do not have the holy trait</seg>
+      </tuv>
+      <tuv lang="ru-RU" changeid="Kromko" changedate="20261007T074054Z" creationid="Kromko" creationdate="20261007T074054Z">
+        <seg>!("self:trait:holy")</seg>
       </tuv>
     </tu>
     <tu>

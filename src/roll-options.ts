@@ -8,15 +8,20 @@ export function getExtendedRollOptions(actor: CharacterPF2e) {
     if (translatedLores && translatedLores.length > 0)
         rollOptions.push(...translatedLores);
 
+    const autoLores = Object.values(actor.skills)
+        .filter((s) => s.lore)
+        .map((s) => `skill:${s.slug}:rank:${s.rank}`)
+        .filter((l) => !translatedLores?.includes(l));
+    if (autoLores.length > 0) rollOptions.push(...autoLores);
+
     if (!game.settings.get(MODULE_ID, "use-extended-predicates"))
         return rollOptions;
 
     // best lore
-    rollOptions.push(
-        `feat-filter:lore:best:rank:${Object.values(actor.itemTypes.lore)
-            .map((e) => e.system.proficient.value)
-            .reduce((acc, e) => (acc > e ? acc : e), 0)}`,
-    );
+    const bestLore = Object.values(actor.skills)
+        .filter((s) => s.lore)
+        .reduce((acc, s) => Math.max(acc, s.rank), 0);
+    rollOptions.push(`feat-filter:lore:best:rank:${bestLore}`);
 
     // focus
     const focus = actor.system.resources.focus?.max ?? 0;
