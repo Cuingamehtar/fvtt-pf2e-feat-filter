@@ -2287,6 +2287,11 @@
 			"trained in medicine": "\"skill:medicine:rank\">=1"
 		}
 	},
+	"Compendium.sf2e.feats.Item.QYbtev2bTaFPkWTE": {
+		"Quickened Nanites": {
+			"nanocyte dedication": "\"feat:nanocyte-dedication\""
+		}
+	},
 	"Compendium.sf2e.feats.Item.QZTPMHVvZSlDrnCF": {
 		"Fundamental Understanding": {
 			"analyst paradox": "\"feature:analyst\""

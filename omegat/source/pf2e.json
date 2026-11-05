@@ -29,6 +29,11 @@
 			"pactbound dedication": "pactbound dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.01gapNO8U6kbLSbD": {
+		"Gremlin Aviator": {
+			"beating wings": "beating wings"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.03mVGvudDLyGEpTZ": {
 		"Spirit's Absolution": {
 			"exorcist dedication": "exorcist dedication"
@@ -150,6 +155,11 @@
 	"Compendium.pf2e.feats-srd.Item.0Gao1ez4dGH6dIZ2": {
 		"Expeditious Advance": {
 			"lion blade dedication": "lion blade dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.0HoViOwAXOAb6uBy": {
+		"Misdirecting Composition": {
+			"trickster muse": "trickster muse"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.0IVnIC6gQUdQyM8b": {
@@ -527,6 +537,11 @@
 			"lepidstadt surgeon dedication": "lepidstadt surgeon dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.1UjbjLKStciBzeA7": {
+		"Faceless Trickster": {
+			"trickster muse": "trickster muse"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.1VLIJgnTUxNlf7T8": {
 		"Ferocious Charge": {
 			"beastmaster dedication": "beastmaster dedication",
@@ -717,6 +732,11 @@
 	"Compendium.pf2e.feats-srd.Item.24giyNqSjqrEnhN9": {
 		"Call From Death's Door": {
 			"caretaker's calling": "caretaker's calling"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.25DYmHsV9D48L7fi": {
+		"Unrivaled Performer": {
+			"legendary in performance": "legendary in performance"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.27R8yZcY2uXH6pZN": {
@@ -944,6 +964,11 @@
 			"recognize spell": "recognize spell"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.2rxdjhUlTf6fxNI6": {
+		"Luckless": {
+			"pugwampi gremlin heritage": "pugwampi gremlin heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.2s8sjTIDzMXXp1og": {
 		"United Front": {
 			"broken chain dedication": "broken chain dedication"
@@ -972,6 +997,12 @@
 	"Compendium.pf2e.feats-srd.Item.2uYigDgvlfCZVg9e": {
 		"Divine Presence": {
 			"mortal herald dedication": "mortal herald dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.2unXyjsmSMXAEL6x": {
+		"Skins of the Slain": {
+			"wild hunter dedication": "wild hunter dedication",
+			"trained in light or medium armor": "trained in light or medium armor"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.2wLfchKVDSKBOIpV": {
@@ -1104,6 +1135,12 @@
 	"Compendium.pf2e.feats-srd.Item.3MzFYTfhoSV6894n": {
 		"Channel Divine Spark": {
 			"ascended celestial dedication": "ascended celestial dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.3N8lLZutnPZfPTbV": {
+		"Snare Genius (Gremlin)": {
+			"jinkin gremlin heritage": "jinkin gremlin heritage",
+			"expert in crafting": "expert in crafting"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.3NZSRyoulnzsi3sn": {
@@ -1247,6 +1284,12 @@
 			"dragon instinct": "dragon instinct"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.3urmaBBJ1obyU90b": {
+		"Wild Hunter Dedication": {
+			"expert in perception": "expert in perception",
+			"expert in one of nature, stealth, or survival": "expert in one of nature, stealth, or survival"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.3vjOXL9ZD4ibaJL6": {
 		"Green Empathy": {
 			"leaf order": "leaf order"
@@ -1267,6 +1310,11 @@
 			"viking dedication": "viking dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.3xik5W8vs6bPA9rA": {
+		"Gremlin Flight": {
+			"grimple or haniver gremlin heritage": "grimple or haniver gremlin heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.3xkFb2qlAdgLmdSf": {
 		"Counter Curse": {
 			"curse maelstrom dedication": "curse maelstrom dedication"
@@ -1275,6 +1323,11 @@
 	"Compendium.pf2e.feats-srd.Item.3y459uK2qfWtS9q4": {
 		"Everstand Strike": {
 			"everstand stance": "everstand stance"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.3z786H8IQzEqtSpq": {
+		"Bamboozling Performance": {
+			"trickster muse": "trickster muse"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.3zcjIjJ7ujldN3zr": {
@@ -2248,6 +2301,12 @@
 			"shared stratagem": "shared stratagem"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.6fzu6RGxBfrLfFfh": {
+		"One With the Earth": {
+			"dryad or lampad": "dryad or lampad",
+			"nymph heritage": "nymph heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.6iDd7CTzxkvMp6lB": {
 		"Align Qi": {
 			"qi spells": "qi spells"
@@ -2743,6 +2802,11 @@
 			"morph-risen": "morph-risen"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.81QUajz7ztbVayKK": {
+		"Distracting Pratfall": {
+			"expert in deception": "expert in deception"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.81jVmGF9Uo9dp2dI": {
 		"Heroic Defiance": {
 			"warrior of legend dedication": "warrior of legend dedication"
@@ -3205,6 +3269,11 @@
 			"scrollmaster dedication": "scrollmaster dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.9YyVanrpH0yqAti8": {
+		"Tricky Gremlin": {
+			"any heritage except mitflit": "any heritage except mitflit"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.9aea3IysGvjKY5tT": {
 		"Weaver's Web": {
 			"swarmkeeper dedication": "swarmkeeper dedication"
@@ -3255,6 +3324,12 @@
 	"Compendium.pf2e.feats-srd.Item.9lyFxaoZjF1ZjVN9": {
 		"Know the Beat": {
 			"zephyr guard dedication": "zephyr guard dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.9mMlAkb35NCCguBr": {
+		"Dangerous Game": {
+			"wild hunter dedication": "wild hunter dedication",
+			"legendary in survival": "legendary in survival"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.9mpjAbkfQD59RIpn": {
@@ -3454,6 +3529,11 @@
 			"ascended celestial dedication": "ascended celestial dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.AFEZ3PYAYCdyD1i9": {
+		"Keep the Party Going": {
+			"trained in performance": "trained in performance"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.AFREL0ZE4F832eQG": {
 		"Mass Delusion": {
 			"fabricate truth": "fabricate truth"
@@ -3461,7 +3541,7 @@
 	},
 	"Compendium.pf2e.feats-srd.Item.AFXY5eM4IQuo5Ygj": {
 		"Speak with Bats": {
-			"nyktera heritage": "nyktera heritage"
+			"nyktera sprite heritage": "nyktera sprite heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.AGEr2Zby6Nc5g0bR": {
@@ -3596,6 +3676,11 @@
 		"Juggle": {
 			"dexterity +3": "dexterity +3",
 			"trained in performance": "trained in performance"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.AaRqVsuGfOCcSNau": {
+		"Wild Glance": {
+			"wild hunter dedication": "wild hunter dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.AbgHCPWOKULeXrJ2": {
@@ -3880,6 +3965,11 @@
 			"expert in crafting": "expert in crafting"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.BMHi5yoY40PGMMF4": {
+		"Attune Bond": {
+			"ability to cast spells from spell slots": "ability to cast spells from spell slots"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.BQ50m0Jb9qyoPchi": {
 		"Familiar's Resolve": {
 			"familiar sage dedication": "familiar sage dedication"
@@ -4017,6 +4107,11 @@
 	"Compendium.pf2e.feats-srd.Item.BmKfNH7eN7E1yQXh": {
 		"Stasian Charge": {
 			"in lightning, life": "in lightning, life"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.BmWRjrnv7yWAvPr4": {
+		"Really Itchy Lice": {
+			"grimple gremlin heritage": "grimple gremlin heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.BnBGDllQDfbOTBhZ": {
@@ -4448,6 +4543,11 @@
 			"iridian choirmaster dedication": "iridian choirmaster dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.CzrVOO5h3mAEffu4": {
+		"Dance of the Guiding Lights": {
+			"stellar dancer dedication": "stellar dancer dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.D1o7GUraoFFzjaub": {
 		"Clever Gambit": {
 			"mastermind racket": "mastermind racket"
@@ -4466,6 +4566,16 @@
 	"Compendium.pf2e.feats-srd.Item.D4jwLyzjEsTopn85": {
 		"Extended Kinesis": {
 			"base kinesis": "base kinesis"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.D5h52I3euW4Hrnzc": {
+		"Impressive Unicorn": {
+			"unicorn rider dedication": "unicorn rider dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.D6M1pNeG0RuycuP0": {
+		"Dance of the Eclipse": {
+			"stellar dancer dedication": "stellar dancer dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.D6bncWAOvFYX7hCE": {
@@ -4830,6 +4940,11 @@
 	"Compendium.pf2e.feats-srd.Item.E3NsAdbp7kkOvfnr": {
 		"Quick Positioning": {
 			"game hunter dedication": "game hunter dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.E3WF6K7a2P02CWi0": {
+		"Words of the Worthy": {
+			"unicorn rider dedication": "unicorn rider dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.E3kfs8Erq3iGSE78": {
@@ -5610,6 +5725,12 @@
 			"black powder boost": "black powder boost"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.GWuNyc0Ad22mqHsI": {
+		"Stellar Dancer Dedication": {
+			"trained in performance": "trained in performance",
+			"trained in either nature or fey lore": "trained in either nature or fey lore"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.GXTB1hr7fvOw7PaU": {
 		"Endless Return": {
 			"inevitable return": "inevitable return"
@@ -6067,6 +6188,11 @@
 			"timewracked dedication": "timewracked dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.IBHgq2WVkkppkBeG": {
+		"Dance of the Wanderers": {
+			"stellar dancer dedication": "stellar dancer dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.IDXCr8LjtIKs2ETJ": {
 		"Advanced Death Dealing": {
 			"basic death dealing": "basic death dealing"
@@ -6486,6 +6612,11 @@
 			"expert in occultism": "expert in occultism"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.JT3dC5yiLkDnUn4P": {
+		"First World Resistance": {
+			"expert in nature": "expert in nature"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.JVrA68GeZBvlE9Nv": {
 		"Norgorber's Secret": {
 			"starstone aspirant dedication": "starstone aspirant dedication"
@@ -6715,6 +6846,11 @@
 	"Compendium.pf2e.feats-srd.Item.K9ixUl7PrNbBHGdA": {
 		"Sodbuster": {
 			"dig quickly": "dig quickly"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.KCWLCQsxh8uaDXlR": {
+		"Figure of the Celestial Truth": {
+			"stellar dancer dedication": "stellar dancer dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.KFM6XeDnQoYQsIM5": {
@@ -7010,10 +7146,22 @@
 			"war mage dedication": "war mage dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.L5CFLpFYR5DfaZFG": {
+		"Healing Flame": {
+			"hesperid nymph heritage": "hesperid nymph heritage",
+			"trained in nature": "trained in nature"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.L5n4PvQYhpl2WM9e": {
 		"Impossible Polymath": {
 			"trained in arcana, nature, or religion": "trained in arcana, nature, or religion",
 			"esoteric polymath": "esoteric polymath"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.L6oD8jUz5bOXrf2B": {
+		"Cavorting Accompaniment": {
+			"catchy tune": "catchy tune",
+			"kirakor sprite heritage": "kirakor sprite heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.L7hs5XOCbJmh0H0e": {
@@ -7169,6 +7317,11 @@
 	"Compendium.pf2e.feats-srd.Item.LeQ94pmBffhCKI7B": {
 		"Living Stone": {
 			"stonebound dedication": "stonebound dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.LgPi9WuhnEScqBMb": {
+		"Devastating Beauty": {
+			"otherworldly beauty": "otherworldly beauty"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.LgpATqbuTIfB4o6G": {
@@ -7740,6 +7893,11 @@
 			"plant soul siblings": "plant soul siblings"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.NQCLNMrNL0pfVgth": {
+		"Figure of Dawn's Respite": {
+			"stellar dancer dedication": "stellar dancer dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.NQtIhIowH1tVywZI": {
 		"Replenishing Consumption": {
 			"ghoul dedication": "ghoul dedication"
@@ -8295,6 +8453,11 @@
 			"eternal legend dedication": "eternal legend dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.PBpItpKrQzk75yzl": {
+		"Darklands Light": {
+			"murxie sprite heritage": "murxie sprite heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.PDFbfCrV2z0wfMz0": {
 		"Demon's Hair": {
 			"living hair": "living hair"
@@ -8438,6 +8601,11 @@
 	"Compendium.pf2e.feats-srd.Item.PWKHlkSx7baAcPw4": {
 		"Blackjacket Dedication": {
 			"trained in medium armor and martial weapons": "trained in medium armor and martial weapons"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.PYJWANq9bomjaJnP": {
+		"Dance of the Galactic Whirl": {
+			"stellar dancer dedication": "stellar dancer dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.PZb9yNbDzqd0QiVk": {
@@ -8712,6 +8880,12 @@
 			"ulfen guard dedication": "ulfen guard dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.QCs1P1yEDITX0fld": {
+		"Unicorn Rider Dedication": {
+			"trained in diplomacy": "trained in diplomacy",
+			"can't be an aberration, undead, or unholy": "can't be an aberration, undead, or unholy"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.QDjpZKOrWIV1G8XJ": {
 		"Maker of Miracles": {
 			"miraculous spell": "miraculous spell"
@@ -8974,6 +9148,13 @@
 	"Compendium.pf2e.feats-srd.Item.R00qiDE5pBctgtyU": {
 		"Ranger Dedication": {
 			"dexterity +2": "dexterity +2"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.R0MGKUsTNji0q8SH": {
+		"Pitiless Pursuit": {
+			"wild hunter dedication": "wild hunter dedication",
+			"expert in survival": "expert in survival",
+			"master in nature": "master in nature"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.R337W7VveJxlEddE": {
@@ -9393,6 +9574,11 @@
 			"martial artist dedication": "martial artist dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.S4emcZI9KsvCjSvF": {
+		"Comical Recovery": {
+			"trained in performance": "trained in performance"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.S4rYzJqW3tbdXS1Z": {
 		"Political Virtuoso": {
 			"political acumen": "political acumen"
@@ -9737,6 +9923,12 @@
 	"Compendium.pf2e.feats-srd.Item.T4Xm8vYtnGMOM0Cw": {
 		"Echoing Channel": {
 			"embodiment of balance or cleric": "embodiment of balance or cleric"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.T4fzPM7BHasKlI6P": {
+		"Gremlin Scuttle": {
+			"master in stealth": "master in stealth",
+			"scampering sabotage or scurry!": "scampering sabotage or scurry!"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.T6Twdesb5niBhHuZ": {
@@ -10604,6 +10796,11 @@
 			"at least one inactive undead companion whose remains or anchor are currently in your possession": "at least one inactive undead companion whose remains or anchor are currently in your possession"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.VSMm3I5l2z0epn1v": {
+		"Sublime Equestrian": {
+			"unicorn rider dedication": "unicorn rider dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.VT94b8incDrn91ga": {
 		"Tricksterbane Oath": {
 			"spirit warrior dedication": "spirit warrior dedication"
@@ -10716,6 +10913,11 @@
 	"Compendium.pf2e.feats-srd.Item.VnpI3sPgwLlcCJy3": {
 		"Flash of Omniscience": {
 			"mortal herald dedication": "mortal herald dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.VpW4GIIbWV3ZuUYK": {
+		"Climbing Gremlin": {
+			"grimple or mitflit gremlin heritage": "grimple or mitflit gremlin heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.VphmK5JRR35SyEhV": {
@@ -11385,6 +11587,11 @@
 			"dualistic synergy": "dualistic synergy"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Xr4JQO9vPvTcyR1X": {
+		"Sea Gremlin": {
+			"fuath or haniver gremlin heritage": "fuath or haniver gremlin heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.XrvIHz2bkgdpJ8rI": {
 		"Indomitable Shot": {
 			"warshard warrior dedication": "warshard warrior dedication"
@@ -11725,6 +11932,11 @@
 			"iridian choirmaster dedication": "iridian choirmaster dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Yx5qryW7e5v7Mky7": {
+		"Speedy Sabotage": {
+			"expert in thievery": "expert in thievery"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.Yy9LXo2GaLT7eCOL": {
 		"Deadly Butterfly": {
 			"butterfly blade dedication": "butterfly blade dedication"
@@ -11738,6 +11950,11 @@
 	"Compendium.pf2e.feats-srd.Item.Z4fZuktYgozKUxVV": {
 		"Seize an Advantage": {
 			"dirty trick": "dirty trick"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.Z6SRAuZta7JlOKuy": {
+		"Astral Insight": {
+			"asterid nymph heritage": "asterid nymph heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.Z7M3ImHWqUyGu6cN": {
@@ -11795,6 +12012,11 @@
 	"Compendium.pf2e.feats-srd.Item.ZHPSASbvbbshq1zG": {
 		"Leading Dance": {
 			"trained in performance": "trained in performance"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.ZKNQfZkJAKTrrbnp": {
+		"Spit-Take": {
+			"expert in performance": "expert in performance"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.ZNq7Qgubi9gUqR0L": {
@@ -11903,6 +12125,11 @@
 			"thorough research": "thorough research"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.Zgau1J17u6WOzNfV": {
+		"Double Take": {
+			"trickster muse": "trickster muse"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.ZghzLmYgeE19GqjP": {
 		"Lunging Stance": {
 			"lunge": "lunge",
@@ -11928,6 +12155,12 @@
 	"Compendium.pf2e.feats-srd.Item.Ziky4XVV7syXVbUg": {
 		"Powder Punch Stance": {
 			"martial artist dedication": "martial artist dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.ZkGCcfXemzySER6I": {
+		"Fey Prankster": {
+			"master in thievery": "master in thievery",
+			"dirty trick": "dirty trick"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.ZkGhDEpqe7fzJuSr": {
@@ -12746,6 +12979,11 @@
 			"expert in medicine": "expert in medicine"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.c94YQKb2Tk44LTZV": {
+		"Luminous Flash": {
+			"firefly sprite heritage or darklands light": "firefly sprite heritage or darklands light"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.c9fHUSI5lRdXu1Ic": {
 		"Feather Step": {
 			"dexterity +2": "dexterity +2"
@@ -13357,6 +13595,11 @@
 			"master in deception": "master in deception"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.e8Nj3C1k5i4K3rHe": {
+		"Just a Flesh Wound": {
+			"trickster muse": "trickster muse"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.e9iVLfL7KIfUG3NV": {
 		"Commander Dedication": {
 			"intelligence +2": "intelligence +2"
@@ -13536,6 +13779,11 @@
 			"bloodline spell": "bloodline spell"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.eaa8PAXbgRI2NWGo": {
+		"Theatrical Throwdown": {
+			"trickster muse": "trickster muse"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.eaw645inkbHNylgC": {
 		"Zealous Inevitability": {
 			"avenger dedication": "avenger dedication"
@@ -13685,6 +13933,11 @@
 			"animal order": "animal order"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.f3Aub1qXKPE5nV7o": {
+		"Sickening Pollen": {
+			"dryad nymph heritage": "dryad nymph heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.f4k5ripShCn5orZB": {
 		"Grand Medic's Mask": {
 			"druid dedication or wizard dedication": "druid dedication or wizard dedication"
@@ -13724,6 +13977,11 @@
 	"Compendium.pf2e.feats-srd.Item.f754txt1ZyhVWXHk": {
 		"Advanced Hunter's Trick": {
 			"basic hunter's trick": "basic hunter's trick"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.f7NdhiiLKBgwy7tj": {
+		"Accomplished Shapechanger": {
+			"mortal shape": "mortal shape"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.f8gIyes8j3A5GEzy": {
@@ -13817,6 +14075,11 @@
 	"Compendium.pf2e.feats-srd.Item.fMAUsLdBd5SDoHBz": {
 		"Paradoxical Mystery": {
 			"greater revelation": "greater revelation"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.fMDwcReAkRpVPvHs": {
+		"Living Weapon (Wild Hunter)": {
+			"wild hunter dedication": "wild hunter dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.fMIHi9AuwZF7DufT": {
@@ -14234,6 +14497,11 @@
 			"witch dedication": "witch dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.gelRfO5ZWGdHmf74": {
+		"Monarch's Majesty": {
+			"wild hunter dedication": "wild hunter dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.gepQGtV8Ftr0JJ6O": {
 		"Skyseeker": {
 			"sky and heaven stance": "sky and heaven stance"
@@ -14325,6 +14593,11 @@
 	"Compendium.pf2e.feats-srd.Item.gtHTr77BkK4CckEH": {
 		"Basic Beast Gunner Spellcasting": {
 			"beast gunner dedication": "beast gunner dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.gtJNO66wsTD2KOjN": {
+		"Figure of the North Star": {
+			"stellar dancer dedication": "stellar dancer dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.gv7PJVrnODu3qYB0": {
@@ -14478,6 +14751,11 @@
 	"Compendium.pf2e.feats-srd.Item.hPfqQpiq6W8RPCxz": {
 		"It Was Me All Along!": {
 			"alter ego dedication or vigilante dedication": "alter ego dedication or vigilante dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.hQOCS0lDmbN65KAe": {
+		"Focus Beauty": {
+			"otherworldly beauty": "otherworldly beauty"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.hRJV7byfPUHx1b9P": {
@@ -14799,6 +15077,12 @@
 			"trained in athletics": "trained in athletics"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.iSoIgMUX9sDQpQuf": {
+		"Adaptable Performer": {
+			"master in performance": "master in performance",
+			"virtuosic performer": "virtuosic performer"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.iTdbkP07UFMOo1rI": {
 		"Nimble Reprisal": {
 			"justice cause": "justice cause"
@@ -14870,6 +15154,11 @@
 	"Compendium.pf2e.feats-srd.Item.ifiaewasPbc091BQ": {
 		"Ankle Biter": {
 			"zombie dedication": "zombie dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.iiIpMMHS2o9Ut6Hl": {
+		"Herald the Hunt": {
+			"wild hunter dedication": "wild hunter dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.indcWWwZ2Mg7j9eB": {
@@ -15128,6 +15417,11 @@
 	"Compendium.pf2e.feats-srd.Item.jTOxxy19o2VRJTbH": {
 		"Golden League Xun Dedication": {
 			"master in underworld lore": "master in underworld lore"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.jWbrF2dW6tyJEolk": {
+		"Bug Friends": {
+			"mitflit gremlin heritage": "mitflit gremlin heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.jXi4pZiYVakeqEXF": {
@@ -15504,6 +15798,11 @@
 	"Compendium.pf2e.feats-srd.Item.kbpnrT2ey0O89kWx": {
 		"Peerless Captain": {
 			"captain dedication": "captain dedication"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.kc4xhoGa365cXCFF": {
+		"Otherworldly Prowl": {
+			"wild hunter dedication": "wild hunter dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.kceciNwoldkzAMbq": {
@@ -16122,6 +16421,11 @@
 			"exactly one kinetic element": "exactly one kinetic element"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.mKbj1ayP2JXyFBYX": {
+		"Invigorating Melody": {
+			"trained in performance": "trained in performance"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.mMboqxWsQmwUTQ6m": {
 		"Invigorating Surge": {
 			"wildspell dedication": "wildspell dedication"
@@ -16238,6 +16542,11 @@
 	"Compendium.pf2e.feats-srd.Item.mgs7vxq6d3hQoswa": {
 		"Improved Dueling Riposte": {
 			"dueling riposte": "dueling riposte"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.mhfD080t3EpF7iAv": {
+		"Stone Blows": {
+			"lampad nymph heritage": "lampad nymph heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.mkp6lhBbTASEmKwY": {
@@ -16357,6 +16666,11 @@
 			"runelord": "runelord"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.mzSKb12YVNN8U0NC": {
+		"Scurry! (Gremlin)": {
+			"tiny size": "tiny size"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.mzpLIuRQ81DCYdKU": {
 		"Force Fang": {
 			"focus pool": "focus pool"
@@ -16382,6 +16696,11 @@
 		"Legendary Sneak": {
 			"legendary in stealth": "legendary in stealth",
 			"swift sneak": "swift sneak"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.n1YX7XqPojgPoIfg": {
+		"Foeseeker Stance": {
+			"wild hunter dedication": "wild hunter dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.n1t6foOyrN48OVPK": {
@@ -16491,6 +16810,11 @@
 	"Compendium.pf2e.feats-srd.Item.nJ3EBRat9yUgeWwv": {
 		"Automatic Writing": {
 			"expert in occultism": "expert in occultism"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.nJN7s4uwRuttpp9Y": {
+		"Swift Waters": {
+			"naiad or oceanid nymph heritage": "naiad or oceanid nymph heritage"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.nJTQIUGjzZcDsBHw": {
@@ -17125,6 +17449,11 @@
 			"mummy dedication": "mummy dedication"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.p4rNKaQJ8uCYRJZo": {
+		"Infectious Joke": {
+			"trickster muse": "trickster muse"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.p5Bmj3d0uAGnrzIn": {
 		"Read Psychometric Resonance": {
 			"trained in occultism": "trained in occultism"
@@ -17189,6 +17518,12 @@
 	"Compendium.pf2e.feats-srd.Item.pIG5hWjZtzZJ3VOZ": {
 		"Advanced Witchcraft": {
 			"basic witchcraft": "basic witchcraft"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.pIeysO75VQZnmp8z": {
+		"Figure of the Burning Star": {
+			"stellar dancer dedication": "stellar dancer dedication",
+			"dance of the guiding lights": "dance of the guiding lights"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.pKAjzKWH6ZH10wpb": {
@@ -17924,6 +18259,11 @@
 			"basic trickery": "basic trickery"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.rdC6zJcKN1vyx3I5": {
+		"Figure of the Lunar Embrace": {
+			"stellar dancer dedication": "stellar dancer dedication"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.renUpSO6MJXPSXow": {
 		"Monk Dedication": {
 			"strength +2": "strength +2",
@@ -18066,6 +18406,11 @@
 			"master in the skill associated with your eidolon's tradition": "master in the skill associated with your eidolon's tradition"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.sCTChiMkWZBU8fpi": {
+		"Draxie Dust": {
+			"draxie sprite heritage": "draxie sprite heritage"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.sCkzwTBLyE8FdzWI": {
 		"Smoldering Explosion": {
 			"spell trickster dedication": "spell trickster dedication",
@@ -18197,6 +18542,11 @@
 	"Compendium.pf2e.feats-srd.Item.sfxLo9kz2WkCQiy4": {
 		"Symphony of the Muse": {
 			"harmonize": "harmonize"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.sgOAcJqsJNIwSKdb": {
+		"Unicorn Magic": {
+			"unicorn rider dedication": "unicorn rider dedication"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.shDyS87L0eiabyHw": {
@@ -18500,6 +18850,11 @@
 			"tsukumogami poppet heritage": "tsukumogami poppet heritage"
 		}
 	},
+	"Compendium.pf2e.feats-srd.Item.tY9OothqtV3vMQUe": {
+		"Gremlin Cantrips": {
+			"any heritage except mitflit": "any heritage except mitflit"
+		}
+	},
 	"Compendium.pf2e.feats-srd.Item.tZLixgaZKeWwPXKW": {
 		"Environmental Adaptability": {
 			"wild mimic dedication": "wild mimic dedication"
@@ -18626,6 +18981,11 @@
 	"Compendium.pf2e.feats-srd.Item.txo0xFYUfAjdmyjt": {
 		"Butterfly Blade Dedication": {
 			"trained in butterfly swords": "trained in butterfly swords"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.tz98BwstfiFDgPPe": {
+		"Beating Wings": {
+			"gremlin flight": "gremlin flight"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.u0DA0gkrZxXb0Hle": {
@@ -18836,6 +19196,11 @@
 	"Compendium.pf2e.feats-srd.Item.ueQoFDPHUe3dqmS1": {
 		"Shield from Spells": {
 			"shield from arrows": "shield from arrows"
+		}
+	},
+	"Compendium.pf2e.feats-srd.Item.ufnznbrEeg7lkShZ": {
+		"Pursuing Doom": {
+			"pitiless pursuit": "pitiless pursuit"
 		}
 	},
 	"Compendium.pf2e.feats-srd.Item.ug1uJSKxYmpJ1KNz": {

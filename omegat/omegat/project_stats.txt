@@ -1,17 +1,17 @@
-10/8/26, 9:32 AM
+11/5/26, 10:06 PM
 Project Statistics
 
                  	Segments	Words	Characters (w/o spaces)	Characters (w/ spaces)	#Files	
-Total:           	    5977	19108	                 125072	                138203	     4	
-Remaining:       	     366	 2771	                  13855	                 16253	     4	
-Unique:          	    2440	 9177	                  55174	                 61904	     4	
-Unique Remaining:	     285	 2389	                  11799	                 13896	     4	
+Total:           	    6063	19384	                 126798	                140119	     4	
+Remaining:       	     367	 2773	                  13868	                 16267	     4	
+Unique:          	    2475	 9306	                  55949	                 62773	     4	
+Unique Remaining:	     286	 2391	                  11812	                 13910	     4	
 
 
 Individual File Statistics:
 
 File Name                          	Total Segments	Remaining Segments	Unique Segments	Unique Remaining Segments	Total Words	Remaining Words	Unique Words	Unique Remaining Words	Total Characters (w/o spaces)	Remaining Characters (w/o spaces)	Unique Characters (w/o spaces)	Unique Remaining Characters (w/o spaces)	Total Characters (w/ spaces)	Remaining Characters (w/ spaces)	Unique Characters (w/ spaces)	Unique Remaining Characters (w/ spaces)	
-pf2e.json                          	          4755	               344	           1899	                      270	      15322	           2594	        7391	                  2267	                       100500	                            12962	                         43623	                                   11170	                      111066	                           15205	                        49109	                                  13160	
-sf2e.json                          	          1071	                17	            507	                       12	       3317	            124	        1645	                    92	                        21539	                              621	                         10685	                                     478	                       23787	                             728	                        11823	                                    558	
+pf2e.json                          	          4840	               345	           1934	                      271	      15596	           2596	        7520	                  2269	                       102208	                            12975	                         44398	                                   11183	                      112963	                           15219	                        49978	                                  13174	
+sf2e.json                          	          1072	                17	            507	                       12	       3319	            124	        1645	                    92	                        21557	                              621	                         10685	                                     478	                       23806	                             728	                        11823	                                    558	
 pf2e-playtest-data.json            	            37	                 1	             19	                        1	        129	              7	          73	                     7	                          837	                               30	                           456	                                      30	                         928	                              36	                          509	                                     36	
 starfinder-field-test-for-pf2e.json	           114	                 4	             15	                        2	        340	             46	          68	                    23	                         2196	                              242	                           410	                                     121	                        2422	                             284	                          463	                                    142	

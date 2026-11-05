@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.7.1] - 2026-11-05
+
+- Update data for PF2e 8.7.0/SF2e 1.7.0
+
 ## [0.7.0] - 2026-10-08
 
 - Update data for PF2e 8.6.0/SF2e 1.6.0

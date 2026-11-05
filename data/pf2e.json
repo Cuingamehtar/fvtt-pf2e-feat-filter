@@ -41,6 +41,11 @@
 			"feat:pactbound-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.01gapNO8U6kbLSbD": [
+		[
+			"feat:beating-wings"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.03mVGvudDLyGEpTZ": [
 		[
 			"feat:exorcist-dedication"
@@ -188,6 +193,11 @@
 	"Compendium.pf2e.feats-srd.Item.0Gao1ez4dGH6dIZ2": [
 		[
 			"feat:lion-blade-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.0HoViOwAXOAb6uBy": [
+		[
+			"feature:trickster"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.0IVnIC6gQUdQyM8b": [
@@ -816,6 +826,11 @@
 			"feat:lepidstadt-surgeon-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.1UjbjLKStciBzeA7": [
+		[
+			"feature:trickster"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.1VLIJgnTUxNlf7T8": [
 		[
 			"feat:beastmaster-dedication"
@@ -1152,6 +1167,16 @@
 			"feature:caretakers-calling"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.25DYmHsV9D48L7fi": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					4
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.27R8yZcY2uXH6pZN": [
 		[
 			{
@@ -1486,6 +1511,11 @@
 			"feat:recognize-spell"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.2rxdjhUlTf6fxNI6": [
+		[
+			"heritage:pugwampi-gremlin"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.2s8sjTIDzMXXp1og": [
 		[
 			"feat:broken-chain-dedication"
@@ -1525,6 +1555,29 @@
 	"Compendium.pf2e.feats-srd.Item.2uYigDgvlfCZVg9e": [
 		[
 			"feat:mortal-herald-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.2unXyjsmSMXAEL6x": [
+		[
+			"feat:wild-hunter-dedication"
+		],
+		[
+			{
+				"or": [
+					{
+						"gte": [
+							"defense:light:rank",
+							1
+						]
+					},
+					{
+						"gte": [
+							"defense:medium:rank",
+							1
+						]
+					}
+				]
+			}
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.2wLfchKVDSKBOIpV": [
@@ -1699,6 +1752,19 @@
 	"Compendium.pf2e.feats-srd.Item.3MzFYTfhoSV6894n": [
 		[
 			"feat:ascended-celestial-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.3N8lLZutnPZfPTbV": [
+		[
+			"heritage:jinkin-gremlin"
+		],
+		[
+			{
+				"gte": [
+					"skill:crafting:rank",
+					2
+				]
+			}
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.3NZSRyoulnzsi3sn": [
@@ -1907,6 +1973,40 @@
 			"feature:dragon-instinct"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.3urmaBBJ1obyU90b": [
+		[
+			{
+				"gte": [
+					"perception:rank",
+					2
+				]
+			}
+		],
+		[
+			{
+				"or": [
+					{
+						"gte": [
+							"skill:nature:rank",
+							2
+						]
+					},
+					{
+						"gte": [
+							"skill:stealth:rank",
+							2
+						]
+					},
+					{
+						"gte": [
+							"skill:survival:rank",
+							2
+						]
+					}
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.3vjOXL9ZD4ibaJL6": [
 		[
 			{
@@ -1939,6 +2039,16 @@
 			"feat:viking-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.3xik5W8vs6bPA9rA": [
+		[
+			{
+				"or": [
+					"heritage:grimple-gremlin",
+					"heritage:haniver-gremlin"
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.3xkFb2qlAdgLmdSf": [
 		[
 			"feat:curse-maelstrom-dedication"
@@ -1947,6 +2057,11 @@
 	"Compendium.pf2e.feats-srd.Item.3y459uK2qfWtS9q4": [
 		[
 			"feat:everstand-stance"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.3z786H8IQzEqtSpq": [
+		[
+			"feature:trickster"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.3zcjIjJ7ujldN3zr": [
@@ -3403,6 +3518,17 @@
 			"feat:shared-stratagem"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.6fzu6RGxBfrLfFfh": [
+		[
+			{
+				"or": [
+					"heritage:dryad-nymph",
+					"heritage:lampad-nymph"
+				]
+			}
+		],
+		null
+	],
 	"Compendium.pf2e.feats-srd.Item.6iDd7CTzxkvMp6lB": [
 		[
 			"feat:qi-spells"
@@ -4118,6 +4244,16 @@
 			"feat:morph-risen"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.81QUajz7ztbVayKK": [
+		[
+			{
+				"gte": [
+					"skill:deception:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.81jVmGF9Uo9dp2dI": [
 		[
 			"feat:warrior-of-legend-dedication"
@@ -4748,6 +4884,13 @@
 			"feat:scrollmaster-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.9YyVanrpH0yqAti8": [
+		[
+			{
+				"not": "heritage:mitflit-gremlin"
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.9aea3IysGvjKY5tT": [
 		[
 			"feat:swarmkeeper-dedication"
@@ -4803,6 +4946,19 @@
 	"Compendium.pf2e.feats-srd.Item.9lyFxaoZjF1ZjVN9": [
 		[
 			"feat:zephyr-guard-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.9mMlAkb35NCCguBr": [
+		[
+			"feat:wild-hunter-dedication"
+		],
+		[
+			{
+				"gte": [
+					"skill:survival:rank",
+					4
+				]
+			}
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.9mpjAbkfQD59RIpn": [
@@ -5131,6 +5287,16 @@
 			"feat:ascended-celestial-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.AFEZ3PYAYCdyD1i9": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.AFREL0ZE4F832eQG": [
 		[
 			"feat:fabricate-truth"
@@ -5138,7 +5304,7 @@
 	],
 	"Compendium.pf2e.feats-srd.Item.AFXY5eM4IQuo5Ygj": [
 		[
-			"heritage:nyktera"
+			"heritage:nyktera-sprite"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.AGEr2Zby6Nc5g0bR": [
@@ -5306,6 +5472,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.AaRqVsuGfOCcSNau": [
+		[
+			"feat:wild-hunter-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.AbgHCPWOKULeXrJ2": [
@@ -5672,6 +5843,16 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.BMHi5yoY40PGMMF4": [
+		[
+			{
+				"gte": [
+					"feat-filter:spellcasting:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.BQ50m0Jb9qyoPchi": [
 		[
 			"feat:familiar-sage-dedication"
@@ -5895,6 +6076,11 @@
 	"Compendium.pf2e.feats-srd.Item.BmKfNH7eN7E1yQXh": [
 		[
 			"feat:in-lightning-life"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.BmWRjrnv7yWAvPr4": [
+		[
+			"heritage:grimple-gremlin"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.BnBGDllQDfbOTBhZ": [
@@ -6498,6 +6684,11 @@
 			"feat:iridian-choirmaster-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.CzrVOO5h3mAEffu4": [
+		[
+			"feat:stellar-dancer-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.D1o7GUraoFFzjaub": [
 		[
 			"feature:mastermind"
@@ -6521,6 +6712,16 @@
 					"feat:base-kinesis"
 				]
 			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.D5h52I3euW4Hrnzc": [
+		[
+			"feat:unicorn-rider-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.D6M1pNeG0RuycuP0": [
+		[
+			"feat:stellar-dancer-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.D6bncWAOvFYX7hCE": [
@@ -6995,6 +7196,11 @@
 	"Compendium.pf2e.feats-srd.Item.E3NsAdbp7kkOvfnr": [
 		[
 			"feat:game-hunter-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.E3WF6K7a2P02CWi0": [
+		[
+			"feat:unicorn-rider-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.E3kfs8Erq3iGSE78": [
@@ -7970,6 +8176,34 @@
 			"feat:black-powder-boost"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.GWuNyc0Ad22mqHsI": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
+		],
+		[
+			{
+				"or": [
+					{
+						"gte": [
+							"skill:nature:rank",
+							1
+						]
+					},
+					{
+						"gte": [
+							"skill:fey-lore:rank",
+							1
+						]
+					}
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.GXTB1hr7fvOw7PaU": [
 		[
 			"feat:inevitable-return"
@@ -8634,6 +8868,11 @@
 			"feat:timewracked-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.IBHgq2WVkkppkBeG": [
+		[
+			"feat:stellar-dancer-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.IDXCr8LjtIKs2ETJ": [
 		[
 			"feat:basic-death-dealing"
@@ -9249,6 +9488,16 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.JT3dC5yiLkDnUn4P": [
+		[
+			{
+				"gte": [
+					"skill:nature:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.JVrA68GeZBvlE9Nv": [
 		[
 			"feat:starstone-aspirant-dedication"
@@ -9584,6 +9833,11 @@
 	"Compendium.pf2e.feats-srd.Item.K9ixUl7PrNbBHGdA": [
 		[
 			"feat:dig-quickly"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.KCWLCQsxh8uaDXlR": [
+		[
+			"feat:stellar-dancer-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.KFM6XeDnQoYQsIM5": [
@@ -9989,6 +10243,19 @@
 			"feat:war-mage-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.L5CFLpFYR5DfaZFG": [
+		[
+			"heritage:hesperid-nymph"
+		],
+		[
+			{
+				"gte": [
+					"skill:nature:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.L5n4PvQYhpl2WM9e": [
 		[
 			{
@@ -10016,6 +10283,14 @@
 		],
 		[
 			"feat:esoteric-polymath"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.L6oD8jUz5bOXrf2B": [
+		[
+			"feat:catchy-tune"
+		],
+		[
+			"heritage:kirakor-sprite"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.L7hs5XOCbJmh0H0e": [
@@ -10260,6 +10535,11 @@
 	"Compendium.pf2e.feats-srd.Item.LeQ94pmBffhCKI7B": [
 		[
 			"feat:stonebound-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.LgPi9WuhnEScqBMb": [
+		[
+			"feat:otherworldly-beauty"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.LgpATqbuTIfB4o6G": [
@@ -11102,6 +11382,11 @@
 			"feat:plant-soul-siblings"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.NQCLNMrNL0pfVgth": [
+		[
+			"feat:stellar-dancer-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.NQtIhIowH1tVywZI": [
 		[
 			"feat:ghoul-dedication"
@@ -11878,6 +12163,11 @@
 			"feat:eternal-legend-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.PBpItpKrQzk75yzl": [
+		[
+			"heritage:murxie-sprite"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.PDFbfCrV2z0wfMz0": [
 		[
 			"witchs-armaments:hair"
@@ -12102,6 +12392,11 @@
 					1
 				]
 			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.PYJWANq9bomjaJnP": [
+		[
+			"feat:stellar-dancer-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.PZb9yNbDzqd0QiVk": [
@@ -12451,6 +12746,25 @@
 	"Compendium.pf2e.feats-srd.Item.QCUylerXd0VB9jU9": [
 		[
 			"feat:ulfen-guard-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.QCs1P1yEDITX0fld": [
+		[
+			{
+				"gte": [
+					"skill:diplomacy:rank",
+					1
+				]
+			}
+		],
+		[
+			{
+				"nor": [
+					"trait:aberration",
+					"trait:undead",
+					"trait:unholy"
+				]
+			}
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.QDjpZKOrWIV1G8XJ": [
@@ -12854,6 +13168,27 @@
 				"gte": [
 					"attribute:dex:mod",
 					2
+				]
+			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.R0MGKUsTNji0q8SH": [
+		[
+			"feat:wild-hunter-dedication"
+		],
+		[
+			{
+				"gte": [
+					"skill:survival:rank",
+					2
+				]
+			}
+		],
+		[
+			{
+				"gte": [
+					"skill:nature:rank",
+					3
 				]
 			}
 		]
@@ -13443,6 +13778,16 @@
 			"feat:martial-artist-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.S4emcZI9KsvCjSvF": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.S4rYzJqW3tbdXS1Z": [
 		[
 			"feat:political-acumen"
@@ -13871,6 +14216,24 @@
 				"or": [
 					"feat:embodiment-of-the-balance",
 					"class:cleric"
+				]
+			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.T4fzPM7BHasKlI6P": [
+		[
+			{
+				"gte": [
+					"skill:stealth:rank",
+					3
+				]
+			}
+		],
+		[
+			{
+				"or": [
+					"feat:scampering-sabotage",
+					"feat:scurry"
 				]
 			}
 		]
@@ -15223,6 +15586,11 @@
 		null,
 		null
 	],
+	"Compendium.pf2e.feats-srd.Item.VSMm3I5l2z0epn1v": [
+		[
+			"feat:unicorn-rider-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.VT94b8incDrn91ga": [
 		[
 			"feat:spirit-warrior-dedication"
@@ -15348,6 +15716,16 @@
 	"Compendium.pf2e.feats-srd.Item.VnpI3sPgwLlcCJy3": [
 		[
 			"feat:mortal-herald-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.VpW4GIIbWV3ZuUYK": [
+		[
+			{
+				"or": [
+					"heritage:grimple-gremlin",
+					"heritage:mitflit-gremlin"
+				]
+			}
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.VphmK5JRR35SyEhV": [
@@ -16255,6 +16633,16 @@
 			"feat:dualistic-synergy"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.Xr4JQO9vPvTcyR1X": [
+		[
+			{
+				"or": [
+					"heritage:fuath-gremlin",
+					"heritage:haniver-gremlin"
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.XrvIHz2bkgdpJ8rI": [
 		[
 			"feat:warshard-warrior-dedication"
@@ -16685,6 +17073,16 @@
 			"feat:iridian-choirmaster-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.Yx5qryW7e5v7Mky7": [
+		[
+			{
+				"gte": [
+					"skill:thievery:rank",
+					2
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.Yy9LXo2GaLT7eCOL": [
 		[
 			"feat:butterfly-blade-dedication"
@@ -16698,6 +17096,11 @@
 	"Compendium.pf2e.feats-srd.Item.Z4fZuktYgozKUxVV": [
 		[
 			"feat:dirty-trick"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.Z6SRAuZta7JlOKuy": [
+		[
+			"heritage:asterid-nymph"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.Z7M3ImHWqUyGu6cN": [
@@ -16777,6 +17180,16 @@
 				"gte": [
 					"skill:performance:rank",
 					1
+				]
+			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.ZKNQfZkJAKTrrbnp": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					2
 				]
 			}
 		]
@@ -16881,6 +17294,11 @@
 			"feat:thorough-research"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.Zgau1J17u6WOzNfV": [
+		[
+			"feature:trickster"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.ZghzLmYgeE19GqjP": [
 		[
 			"feat:lunge"
@@ -16923,6 +17341,19 @@
 	"Compendium.pf2e.feats-srd.Item.Ziky4XVV7syXVbUg": [
 		[
 			"feat:martial-artist-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.ZkGCcfXemzySER6I": [
+		[
+			{
+				"gte": [
+					"skill:thievery:rank",
+					3
+				]
+			}
+		],
+		[
+			"feat:dirty-trick"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.ZkGhDEpqe7fzJuSr": [
@@ -17995,6 +18426,16 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.c94YQKb2Tk44LTZV": [
+		[
+			{
+				"or": [
+					"heritage:firefly-sprite",
+					"feat:darklands-light"
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.c9fHUSI5lRdXu1Ic": [
 		[
 			{
@@ -18847,6 +19288,11 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.e8Nj3C1k5i4K3rHe": [
+		[
+			"feature:trickster"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.e9iVLfL7KIfUG3NV": [
 		[
 			{
@@ -19070,6 +19516,11 @@
 			"feature:bloodline-spells"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.eaa8PAXbgRI2NWGo": [
+		[
+			"feature:trickster"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.eaw645inkbHNylgC": [
 		[
 			"feat:avenger-dedication"
@@ -19257,6 +19708,11 @@
 			"feature:animal-order"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.f3Aub1qXKPE5nV7o": [
+		[
+			"heritage:dryad-nymph"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.f4k5ripShCn5orZB": [
 		[
 			{
@@ -19313,6 +19769,11 @@
 	"Compendium.pf2e.feats-srd.Item.f754txt1ZyhVWXHk": [
 		[
 			"feat:basic-hunters-trick"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.f7NdhiiLKBgwy7tj": [
+		[
+			"feat:mortal-shape"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.f8gIyes8j3A5GEzy": [
@@ -19447,6 +19908,11 @@
 	"Compendium.pf2e.feats-srd.Item.fMAUsLdBd5SDoHBz": [
 		[
 			"feat:greater-revelation"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.fMDwcReAkRpVPvHs": [
+		[
+			"feat:wild-hunter-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.fMIHi9AuwZF7DufT": [
@@ -20022,6 +20488,11 @@
 			"feat:witch-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.gelRfO5ZWGdHmf74": [
+		[
+			"feat:wild-hunter-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.gepQGtV8Ftr0JJ6O": [
 		[
 			"feat:sky-and-heaven-stance"
@@ -20136,6 +20607,11 @@
 	"Compendium.pf2e.feats-srd.Item.gtHTr77BkK4CckEH": [
 		[
 			"feat:beast-gunner-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.gtJNO66wsTD2KOjN": [
+		[
+			"feat:stellar-dancer-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.gv7PJVrnODu3qYB0": [
@@ -20325,6 +20801,11 @@
 					"feat:vigilante-dedication"
 				]
 			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.hQOCS0lDmbN65KAe": [
+		[
+			"feat:otherworldly-beauty"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.hRJV7byfPUHx1b9P": [
@@ -20747,6 +21228,19 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.iSoIgMUX9sDQpQuf": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					3
+				]
+			}
+		],
+		[
+			"feat:virtuosic-performer"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.iTdbkP07UFMOo1rI": [
 		[
 			"feature:justice"
@@ -20829,6 +21323,11 @@
 	"Compendium.pf2e.feats-srd.Item.ifiaewasPbc091BQ": [
 		[
 			"feat:zombie-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.iiIpMMHS2o9Ut6Hl": [
+		[
+			"feat:wild-hunter-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.indcWWwZ2Mg7j9eB": [
@@ -21201,6 +21700,11 @@
 					3
 				]
 			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.jWbrF2dW6tyJEolk": [
+		[
+			"heritage:mitflit-gremlin"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.jXi4pZiYVakeqEXF": [
@@ -21660,6 +22164,11 @@
 	"Compendium.pf2e.feats-srd.Item.kbpnrT2ey0O89kWx": [
 		[
 			"feat:captain-dedication"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.kc4xhoGa365cXCFF": [
+		[
+			"feat:wild-hunter-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.keCkeRzBANPgUG8M": [
@@ -22497,6 +23006,16 @@
 			}
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.mKbj1ayP2JXyFBYX": [
+		[
+			{
+				"gte": [
+					"skill:performance:rank",
+					1
+				]
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.mMboqxWsQmwUTQ6m": [
 		[
 			"feat:wildspell-dedication"
@@ -22699,6 +23218,11 @@
 	"Compendium.pf2e.feats-srd.Item.mgs7vxq6d3hQoswa": [
 		[
 			"feat:dueling-riposte"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.mhfD080t3EpF7iAv": [
+		[
+			"heritage:lampad-nymph"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.mkp6lhBbTASEmKwY": [
@@ -22941,6 +23465,11 @@
 			"feature:runelord"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.mzSKb12YVNN8U0NC": [
+		[
+			"self:size:tiny"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.mzpLIuRQ81DCYdKU": [
 		[
 			{
@@ -22985,6 +23514,11 @@
 		],
 		[
 			"feat:swift-sneak"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.n1YX7XqPojgPoIfg": [
+		[
+			"feat:wild-hunter-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.n1t6foOyrN48OVPK": [
@@ -23116,6 +23650,16 @@
 				"gte": [
 					"skill:occultism:rank",
 					2
+				]
+			}
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.nJN7s4uwRuttpp9Y": [
+		[
+			{
+				"or": [
+					"heritage:naiad-nymph",
+					"heritage:oceanid-nymph"
 				]
 			}
 		]
@@ -23964,6 +24508,11 @@
 			"feat:mummy-dedication"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.p4rNKaQJ8uCYRJZo": [
+		[
+			"feature:trickster"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.p5Bmj3d0uAGnrzIn": [
 		[
 			{
@@ -24060,6 +24609,14 @@
 	"Compendium.pf2e.feats-srd.Item.pIG5hWjZtzZJ3VOZ": [
 		[
 			"feat:basic-witchcraft"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.pIeysO75VQZnmp8z": [
+		[
+			"feat:stellar-dancer-dedication"
+		],
+		[
+			"feat:dance-of-the-guiding-lights"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.pKAjzKWH6ZH10wpb": [
@@ -25194,6 +25751,11 @@
 			"feat:basic-trickery"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.rdC6zJcKN1vyx3I5": [
+		[
+			"feat:stellar-dancer-dedication"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.renUpSO6MJXPSXow": [
 		[
 			{
@@ -25399,6 +25961,11 @@
 		],
 		null
 	],
+	"Compendium.pf2e.feats-srd.Item.sCTChiMkWZBU8fpi": [
+		[
+			"heritage:draxie-sprite"
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.sCkzwTBLyE8FdzWI": [
 		[
 			"feat:spell-trickster-dedication"
@@ -25559,6 +26126,11 @@
 	"Compendium.pf2e.feats-srd.Item.sfxLo9kz2WkCQiy4": [
 		[
 			"feat:harmonize"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.sgOAcJqsJNIwSKdb": [
+		[
+			"feat:unicorn-rider-dedication"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.shDyS87L0eiabyHw": [
@@ -25998,6 +26570,13 @@
 			"heritage:tsukumogami-poppet"
 		]
 	],
+	"Compendium.pf2e.feats-srd.Item.tY9OothqtV3vMQUe": [
+		[
+			{
+				"not": "heritage:mitflit-gremlin"
+			}
+		]
+	],
 	"Compendium.pf2e.feats-srd.Item.tZLixgaZKeWwPXKW": [
 		[
 			"feat:wild-mimic-dedication"
@@ -26158,6 +26737,11 @@
 	"Compendium.pf2e.feats-srd.Item.txgCXcNMDe9kO7N8": [
 		[
 			"heritage:chameleon-gnome"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.tz98BwstfiFDgPPe": [
+		[
+			"feat:gremlin-flight"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.u0DA0gkrZxXb0Hle": [
@@ -26490,6 +27074,11 @@
 	"Compendium.pf2e.feats-srd.Item.ueQoFDPHUe3dqmS1": [
 		[
 			"feat:shield-from-arrows"
+		]
+	],
+	"Compendium.pf2e.feats-srd.Item.ufnznbrEeg7lkShZ": [
+		[
+			"feat:pitiless-pursuit"
 		]
 	],
 	"Compendium.pf2e.feats-srd.Item.ug1uJSKxYmpJ1KNz": [

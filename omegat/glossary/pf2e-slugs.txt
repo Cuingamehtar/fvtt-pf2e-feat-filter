@@ -14,6 +14,7 @@ duskwalker heritage	"heritage:duskwalker"	Duskwalker
 dragonblood heritage	"heritage:dragonblood"	Dragonblood
 reflection heritage	"heritage:reflection"	Reflection
 ardande heritage	"heritage:ardande"	Ardande
+fadrim heritage	"heritage:fadrim"	Fadrim
 dromaar heritage	"heritage:dromaar"	Dromaar
 adaptive anadi heritage	"heritage:adaptive-anadi"	Adaptive Anadi
 spindly anadi heritage	"heritage:spindly-anadi"	Spindly Anadi
@@ -96,6 +97,13 @@ cavern elf heritage	"heritage:cavern-elf"	Cavern Elf
 seer elf heritage	"heritage:seer-elf"	Seer Elf
 desert elf heritage	"heritage:desert-elf"	Desert Elf
 woodland elf heritage	"heritage:woodland-elf"	Woodland Elf
+dreaming faun heritage	"heritage:dreaming-faun"	Dreaming Faun
+echoing faun heritage	"heritage:echoing-faun"	Echoing Faun
+prancing faun heritage	"heritage:prancing-faun"	Prancing Faun
+handcrafting faun heritage	"heritage:handcrafting-faun"	Handcrafting Faun
+gazing faun heritage	"heritage:gazing-faun"	Gazing Faun
+unbridled faun heritage	"heritage:unbridled-faun"	Unbridled Faun
+horned faun heritage	"heritage:horned-faun"	Horned Faun
 liminal fetchling heritage	"heritage:liminal-fetchling"	Liminal Fetchling
 resolute fetchling heritage	"heritage:resolute-fetchling"	Resolute Fetchling
 deep fetchling heritage	"heritage:deep-fetchling"	Deep Fetchling
@@ -132,6 +140,12 @@ frightful goloma heritage	"heritage:frightful-goloma"	Frightful Goloma
 insightful goloma heritage	"heritage:insightful-goloma"	Insightful Goloma
 vigilant goloma heritage	"heritage:vigilant-goloma"	Vigilant Goloma
 vicious goloma heritage	"heritage:vicious-goloma"	Vicious Goloma
+pugwampi gremlin heritage	"heritage:pugwampi-gremlin"	Pugwampi Gremlin
+jinkin gremlin heritage	"heritage:jinkin-gremlin"	Jinkin Gremlin
+haniver gremlin heritage	"heritage:haniver-gremlin"	Haniver Gremlin
+mitflit gremlin heritage	"heritage:mitflit-gremlin"	Mitflit Gremlin
+grimple gremlin heritage	"heritage:grimple-gremlin"	Grimple Gremlin
+fuath gremlin heritage	"heritage:fuath-gremlin"	Fuath Gremlin
 gutsy halfling heritage	"heritage:gutsy-halfling"	Gutsy Halfling
 jinxed halfling heritage	"heritage:jinxed-halfling"	Jinxed Halfling
 observant halfling heritage	"heritage:observant-halfling"	Observant Halfling
@@ -224,6 +238,12 @@ titan nagaji heritage	"heritage:titan-nagaji"	Titan Nagaji
 whipfang nagaji heritage	"heritage:whipfang-nagaji"	Whipfang Nagaji
 sacred nagaji heritage	"heritage:sacred-nagaji"	Sacred Nagaji
 hooded nagaji heritage	"heritage:hooded-nagaji"	Hooded Nagaji
+asterid nymph heritage	"heritage:asterid-nymph"	Asterid Nymph
+dryad nymph heritage	"heritage:dryad-nymph"	Dryad Nymph
+oceanid nymph heritage	"heritage:oceanid-nymph"	Oceanid Nymph
+naiad nymph heritage	"heritage:naiad-nymph"	Naiad Nymph
+lampad nymph heritage	"heritage:lampad-nymph"	Lampad Nymph
+hesperid nymph heritage	"heritage:hesperid-nymph"	Hesperid Nymph
 badlands orc heritage	"heritage:badlands-orc"	Badlands Orc
 hold-scarred orc heritage	"heritage:hold-scarred-orc"	Hold-Scarred Orc
 grave orc heritage	"heritage:grave-orc"	Grave Orc
@@ -268,16 +288,19 @@ fodder skeleton heritage	"heritage:fodder-skeleton"	Fodder Skeleton
 shifting skeleton heritage	"heritage:shifting-skeleton"	Shifting Skeleton
 compact skeleton heritage	"heritage:compact-skeleton"	Compact Skeleton
 monstrous skeleton heritage	"heritage:monstrous-skeleton"	Monstrous Skeleton
+veredram sprite heritage	"heritage:veredram-sprite"	Veredram Sprite
 kanchil heritage	"heritage:kanchil"	Kanchil
-pixie heritage	"heritage:pixie"	Pixie
-luminous sprite heritage	"heritage:luminous-sprite"	Luminous Sprite
+pixie sprite heritage	"heritage:pixie-sprite"	Pixie Sprite
+firefly sprite heritage	"heritage:firefly-sprite"	Firefly Sprite
+murxie sprite heritage	"heritage:murxie-sprite"	Murxie Sprite
 dijiang heritage	"heritage:dijiang"	Dijiang
-melixie heritage	"heritage:melixie"	Melixie
-grig heritage	"heritage:grig"	Grig
-nyktera heritage	"heritage:nyktera"	Nyktera
+melixie sprite heritage	"heritage:melixie-sprite"	Melixie Sprite
+kaztili sprite heritage	"heritage:kaztili-sprite"	Kaztili Sprite
+kirakor sprite heritage	"heritage:kirakor-sprite"	Kirakor Sprite
+nyktera sprite heritage	"heritage:nyktera-sprite"	Nyktera Sprite
 gandharva heritage	"heritage:gandharva"	Gandharva
 leungli heritage	"heritage:leungli"	Leungli
-draxie heritage	"heritage:draxie"	Draxie
+draxie sprite heritage	"heritage:draxie-sprite"	Draxie Sprite
 nightglider strix heritage	"heritage:nightglider-strix"	Nightglider Strix
 predator strix heritage	"heritage:predator-strix"	Predator Strix
 shoreline strix heritage	"heritage:shoreline-strix"	Shoreline Strix
@@ -386,6 +409,7 @@ sharp teeth	"feature:sharp-teeth"	Sharp Teeth
 emotionally unaware	"feature:emotionally-unaware"	Emotionally Unaware
 greater darkvision	"feature:greater-darkvision"	Greater Darkvision
 hydration	"feature:hydration"	Hydration
+bonded item	"feature:bonded-item"	Bonded Item
 keen eyes	"feature:keen-eyes"	Keen Eyes
 quick-tempered	"feature:quick-tempered"	Quick-Tempered
 arcane cascade	"feature:arcane-cascade"	Arcane Cascade
@@ -688,6 +712,7 @@ panache	"feature:panache"	Panache
 initiate benefit	"feature:initiate-benefit-bell"	Initiate Benefit (Bell)
 vanguard of roaring waters	"feature:vanguard-of-roaring-waters"	Vanguard of Roaring Waters
 arcane thesis	"feature:arcane-thesis"	Arcane Thesis
+trickster	"feature:trickster"	Trickster
 greater field discovery	"feature:greater-field-discovery"	Greater Field Discovery
 perpetual potency	"feature:perpetual-potency"	Perpetual Potency
 evasion	"feature:evasion"	Evasion
@@ -1271,6 +1296,7 @@ ghost wrangler	"feat:ghost-wrangler"	Ghost Wrangler
 crown of the saumen kar	"feat:crown-of-the-saumen-kar"	Crown of the Saumen Kar
 elemental summons	"feat:elemental-summons"	Elemental Summons
 wind pillow	"feat:wind-pillow"	Wind Pillow
+gremlin aviator	"feat:gremlin-aviator"	Gremlin Aviator
 perfect mutagen	"feat:perfect-mutagen"	Perfect Mutagen
 spirit's absolution	"feat:spirits-absolution"	Spirit's Absolution
 surprise strike	"feat:surprise-strike"	Surprise Strike
@@ -1306,6 +1332,7 @@ pack stalker	"feat:pack-stalker"	Pack Stalker
 bon mot	"feat:bon-mot"	Bon Mot
 expeditious advance	"feat:expeditious-advance"	Expeditious Advance
 tributary circulation	"feat:tributary-circulation"	Tributary Circulation
+misdirecting composition	"feat:misdirecting-composition"	Misdirecting Composition
 rebel's map	"feat:rebels-map"	Rebel's Map
 drag down	"feat:drag-down"	Drag Down
 resilient chassis	"feat:resilient-chassis"	Resilient Chassis
@@ -1324,6 +1351,7 @@ drain soul cage	"feat:drain-soul-cage"	Drain Soul Cage
 piston punch	"feat:piston-punch"	Piston Punch
 abscission shards	"feat:abscission-shards"	Abscission Shards
 snap shot	"feat:snap-shot"	Snap Shot
+neighborly graces	"feat:neighborly-graces"	Neighborly Graces
 army of one	"feat:army-of-one"	Army of One
 familiar foe	"feat:familiar-foe"	Familiar Foe
 ivy playhouse strike	"feat:ivy-playhouse-strike"	Ivy Playhouse Strike
@@ -1417,6 +1445,7 @@ undaunted	"feat:undaunted"	Undaunted
 flying flame	"feat:flying-flame"	Flying Flame
 two-weapon flurry	"feat:two-weapon-flurry"	Two-Weapon Flurry
 coral symbiotes	"feat:coral-symbiotes"	Coral Symbiotes
+faceless trickster	"feat:faceless-trickster"	Faceless Trickster
 ferocious charge	"feat:ferocious-charge"	Ferocious Charge
 animal rage	"feat:animal-rage"	Animal Rage
 basic shooting	"feat:basic-shooting"	Basic Shooting
@@ -1479,6 +1508,7 @@ additional servings	"feat:additional-servings"	Additional Servings
 hellbreaker's resolve	"feat:hellbreakers-resolve"	Hellbreaker's Resolve
 call from death's door	"feat:call-from-deaths-door"	Call From Death's Door
 orc lore	"feat:orc-lore"	Orc Lore
+unrivaled performer	"feat:unrivaled-performer"	Unrivaled Performer
 clue them all in	"feat:clue-them-all-in"	Clue Them All In
 powerful snares	"feat:powerful-snares"	Powerful Snares
 plane hop	"feat:plane-hop"	Plane Hop
@@ -1553,6 +1583,7 @@ ooze empathy	"feat:ooze-empathy"	Ooze Empathy
 decree of execution	"feat:decree-of-execution"	Decree of Execution
 vacate vision	"feat:vacate-vision"	Vacate Vision
 sinbladed spell	"feat:sinbladed-spell"	Sinbladed Spell
+queen's command	"feat:queens-command"	Queen's Command
 consume power	"feat:consume-power"	Consume Power
 syu tak-nwa's skillful tresses	"feat:syu-tak-nwas-skillful-tresses"	Syu Tak-nwa's Skillful Tresses
 fierce grasp	"feat:fierce-grasp"	Fierce Grasp
@@ -1561,6 +1592,7 @@ you can't keep us down	"feat:you-cant-keep-us-down"	You Can't Keep Us Down
 prayer-touched weapon	"feat:prayer-touched-weapon"	Prayer-Touched Weapon
 revivifying mutagen	"feat:revivifying-mutagen"	Revivifying Mutagen
 quick recognition	"feat:quick-recognition"	Quick Recognition
+luckless	"feat:luckless"	Luckless
 united front	"feat:united-front"	United Front
 ultimate skirmisher	"feat:ultimate-skirmisher"	Ultimate Skirmisher
 world-protector's hospitality	"feat:world-protectors-hospitality"	World-Protector's Hospitality
@@ -1569,6 +1601,7 @@ starstone aspirant dedication	"feat:starstone-aspirant-dedication"	Starstone Asp
 tangled forest stance	"feat:tangled-forest-stance"	Tangled Forest Stance
 runic mind smithing	"feat:runic-mind-smithing"	Runic Mind Smithing
 divine presence	"feat:divine-presence"	Divine Presence
+skins of the slain	"feat:skins-of-the-slain"	Skins of the Slain
 called	"feat:called"	Called
 soaring armor	"feat:soaring-armor"	Soaring Armor
 ivy district influencer	"feat:ivy-district-influencer"	Ivy District Influencer
@@ -1608,6 +1641,7 @@ protect the royal line	"feat:protect-the-royal-line"	Protect the Royal Line
 swift support	"feat:swift-support"	Swift Support
 just as planned	"feat:just-as-planned"	Just as Planned
 channel divine spark	"feat:channel-divine-spark"	Channel Divine Spark
+snare genius	"feat:snare-genius-gremlin"	Snare Genius (Gremlin)
 jealous grip	"feat:jealous-grip"	Jealous Grip
 wildborn adept	"feat:wildborn-adept"	Wildborn Adept
 guiding shot	"feat:guiding-shot"	Guiding Shot
@@ -1657,6 +1691,7 @@ fiend worshipper	"feat:fiend-worshipper"	Fiend Worshipper
 marine marauder dedication	"feat:marine-marauder-dedication"	Marine Marauder Dedication
 conscious spell specialization	"feat:conscious-spell-specialization"	Conscious Spell Specialization
 dragon's rage breath	"feat:dragons-rage-breath"	Dragon's Rage Breath
+wild hunter dedication	"feat:wild-hunter-dedication"	Wild Hunter Dedication
 call the first tools	"feat:call-the-first-tools"	Call the First Tools
 green empathy	"feat:green-empathy"	Green Empathy
 witch's broom	"feat:witchs-broom"	Witch's Broom
@@ -1665,9 +1700,11 @@ caustic nectar	"feat:caustic-nectar"	Caustic Nectar
 syu tak-nwa's hexed locks	"feat:syu-tak-nwas-hexed-locks"	Syu Tak-nwa's Hexed Locks
 dance of the tiger	"feat:dance-of-the-tiger"	Dance of the Tiger
 viking vindicator	"feat:viking-vindicator"	Viking Vindicator
+gremlin flight	"feat:gremlin-flight"	Gremlin Flight
 counter curse	"feat:counter-curse"	Counter Curse
 everstand strike	"feat:everstand-strike"	Everstand Strike
 wheedle and jig	"feat:wheedle-and-jig"	Wheedle and Jig
+bamboozling performance	"feat:bamboozling-performance"	Bamboozling Performance
 kaleidoscopic entreaty	"feat:kaleidoscopic-entreaty"	Kaleidoscopic Entreaty
 gnome weapon familiarity	"feat:gnome-weapon-familiarity"	Gnome Weapon Familiarity
 towering transformation	"feat:towering-transformation"	Towering Transformation
@@ -1791,6 +1828,7 @@ cantorian rejuvenation	"feat:cantorian-rejuvenation"	Cantorian Rejuvenation
 nantambu chime-ringer dedication	"feat:nantambu-chime-ringer-dedication"	Nantambu Chime-Ringer Dedication
 eidolon's retort	"feat:eidolons-retort"	Eidolon's Retort
 incredible construct companion	"feat:incredible-construct-companion"	Incredible Construct Companion
+nymph lore	"feat:nymph-lore"	Nymph Lore
 defiance unto death	"feat:defiance-unto-death"	Defiance Unto Death
 sacred weapon	"feat:sacred-weapon"	Sacred Weapon
 impossible gossip	"feat:impossible-gossip"	Impossible Gossip
@@ -1957,6 +1995,7 @@ born to the trees	"feat:born-to-the-trees"	Born to the Trees
 offensive subroutine	"feat:offensive-subroutine"	Offensive Subroutine
 take in the catch	"feat:take-in-the-catch"	Take in the Catch
 didactic strike	"feat:didactic-strike"	Didactic Strike
+one with the earth	"feat:one-with-the-earth"	One With the Earth
 water step	"feat:water-step"	Water Step
 warden's guidance	"feat:wardens-guidance"	Warden's Guidance
 align qi	"feat:align-qi"	Align Qi
@@ -1992,6 +2031,7 @@ fungal exhalation	"feat:fungal-exhalation"	Fungal Exhalation
 full automation	"feat:full-automation"	Full Automation
 pet	"feat:pet"	Pet
 what's that up your sleeve	"feat:whats-that-up-your-sleeve"	What's That up Your Sleeve
+soothing song	"feat:soothing-song"	Soothing Song
 bend space	"feat:bend-space"	Bend Space
 lightning rings' intervention	"feat:lightning-rings-intervention"	Lightning Rings' Intervention
 implement's assault	"feat:implements-assault"	Implement's Assault
@@ -2111,6 +2151,7 @@ tumbling theft	"feat:tumbling-theft"	Tumbling Theft
 fane's fourberie	"feat:fanes-fourberie"	Fane's Fourberie
 loaner spell	"feat:loaner-spell"	Loaner Spell
 warp likeness	"feat:warp-likeness"	Warp Likeness
+distracting pratfall	"feat:distracting-pratfall"	Distracting Pratfall
 heroic defiance	"feat:heroic-defiance"	Heroic Defiance
 stoney skin	"feat:stoney-skin"	Stoney Skin
 snowcaster	"feat:snowcaster"	Snowcaster
@@ -2158,6 +2199,7 @@ ornate tattoo	"feat:ornate-tattoo"	Ornate Tattoo
 shrink spell	"feat:shrink-spell"	Shrink Spell
 aldori riposte	"feat:aldori-riposte"	Aldori Riposte
 physical training	"feat:physical-training"	Physical Training
+answer the first world's call	"feat:answer-the-first-worlds-call"	Answer the First World's Call
 spellshield	"feat:spellshield"	Spellshield
 mark of the sage	"feat:mark-of-the-sage"	Mark of the Sage
 kashrishi revivification	"feat:kashrishi-revivification"	Kashrishi Revivification
@@ -2180,6 +2222,7 @@ consult the spirits	"feat:consult-the-spirits-rivethun-emissary"	Consult the Spi
 endure death's touch	"feat:endure-deaths-touch"	Endure Death's Touch
 sentinel dedication	"feat:sentinel-dedication"	Sentinel Dedication
 crowned in tempest's fury	"feat:crowned-in-tempests-fury"	Crowned in Tempest's Fury
+fey illusions	"feat:fey-illusions"	Fey Illusions
 rallying cry	"feat:rallying-cry"	Rallying Cry
 lotus above the wind	"feat:lotus-above-the-wind"	Lotus Above the Wind
 terrorize	"feat:terrorize"	Terrorize
@@ -2261,6 +2304,7 @@ dueling dance	"feat:dueling-dance-swashbuckler"	Dueling Dance (Swashbuckler)
 magic finder	"feat:magic-finder"	Magic Finder
 twin feint	"feat:twin-feint"	Twin Feint
 tectonic stomp	"feat:tectonic-stomp"	Tectonic Stomp
+tricky gremlin	"feat:tricky-gremlin"	Tricky Gremlin
 weaver's web	"feat:weavers-web"	Weaver's Web
 flexible studies	"feat:flexible-studies"	Flexible Studies
 dwarven lore	"feat:dwarven-lore"	Dwarven Lore
@@ -2281,6 +2325,7 @@ untrained improvisation	"feat:untrained-improvisation"	Untrained Improvisation
 watch your back	"feat:watch-your-back-golden-legionnaire"	Watch Your Back (Golden Legionnaire)
 resounding blow	"feat:resounding-blow"	Resounding Blow
 know the beat	"feat:know-the-beat"	Know the Beat
+dangerous game	"feat:dangerous-game"	Dangerous Game
 fit for the role	"feat:fit-for-the-role"	Fit for the Role
 anchor stance	"feat:anchor-stance"	Anchor Stance
 and will do so once more	"feat:and-will-do-so-once-more"	And Will Do So Once More
@@ -2341,6 +2386,7 @@ mutable familiar	"feat:mutable-familiar"	Mutable Familiar
 bestiary scholar	"feat:bestiary-scholar"	Bestiary Scholar
 mask of the 12th step	"feat:mask-of-the-12th-step"	Mask of the 12th Step
 celestial rebirth	"feat:celestial-rebirth"	Celestial Rebirth
+keep the party going	"feat:keep-the-party-going"	Keep the Party Going
 mass delusion	"feat:mass-delusion"	Mass Delusion
 speak with bats	"feat:speak-with-bats"	Speak with Bats
 stone guardian	"feat:stone-guardian"	Stone Guardian
@@ -2388,6 +2434,7 @@ deadly poison weapon	"feat:deadly-poison-weapon"	Deadly Poison Weapon
 core attunement	"feat:core-attunement"	Core Attunement
 juggle	"feat:juggle"	Juggle
 the shattered mountain weeps	"feat:the-shattered-mountain-weeps"	The Shattered Mountain Weeps
+wild glance	"feat:wild-glance"	Wild Glance
 sly striker	"feat:sly-striker"	Sly Striker
 primal aegis	"feat:primal-aegis"	Primal Aegis
 inspiring resilience	"feat:inspiring-resilience"	Inspiring Resilience
@@ -2438,6 +2485,7 @@ masterful companion	"feat:masterful-companion"	Masterful Companion
 fear no law, fear no one	"feat:fear-no-law-fear-no-one"	Fear No Law, Fear No One
 mischievous tail	"feat:mischievous-tail"	Mischievous Tail
 mobile magical combat	"feat:mobile-magical-combat"	Mobile Magical Combat
+token of inspiration	"feat:token-of-inspiration"	Token of Inspiration
 triple time	"feat:triple-time"	Triple Time
 twirl through	"feat:twirl-through"	Twirl Through
 legendary shot	"feat:legendary-shot"	Legendary Shot
@@ -2477,6 +2525,7 @@ far lobber	"feat:far-lobber"	Far Lobber
 agile grace	"feat:agile-grace"	Agile Grace
 death dive	"feat:death-dive"	Death Dive
 spark fist	"feat:spark-fist"	Spark Fist
+attune bond	"feat:attune-bond"	Attune Bond
 nocturnal tripkee	"feat:nocturnal-tripkee"	Nocturnal Tripkee
 familiar's resolve	"feat:familiars-resolve"	Familiar's Resolve
 rushing goat stance	"feat:rushing-goat-stance"	Rushing Goat Stance
@@ -2520,6 +2569,7 @@ wandering oasis	"feat:wandering-oasis"	Wandering Oasis
 sleek reposition	"feat:sleek-reposition"	Sleek Reposition
 risky reload	"feat:risky-reload"	Risky Reload
 stasian charge	"feat:stasian-charge"	Stasian Charge
+really itchy lice	"feat:really-itchy-lice"	Really Itchy Lice
 conductive sphere	"feat:conductive-sphere"	Conductive Sphere
 spine stabber	"feat:spine-stabber"	Spine Stabber
 consult celestial advisor	"feat:consult-celestial-advisor"	Consult Celestial Advisor
@@ -2650,6 +2700,7 @@ vicious critique	"feat:vicious-critique"	Vicious Critique
 axuma's awakening	"feat:axumas-awakening"	Axuma's Awakening
 amplifying touch	"feat:amplifying-touch"	Amplifying Touch
 lesson of the broken wing	"feat:lesson-of-the-broken-wing"	Lesson of the Broken Wing
+dance of the guiding lights	"feat:dance-of-the-guiding-lights"	Dance of the Guiding Lights
 clever gambit	"feat:clever-gambit"	Clever Gambit
 sonic strafe	"feat:sonic-strafe"	Sonic Strafe
 cheat death	"feat:cheat-death"	Cheat Death
@@ -2660,6 +2711,8 @@ no stranger to death	"feat:no-stranger-to-death"	No Stranger to Death
 extended kinesis	"feat:extended-kinesis"	Extended Kinesis
 see you in hell	"feat:see-you-in-hell"	See You in Hell
 faultspawn	"feat:faultspawn"	Faultspawn
+impressive unicorn	"feat:impressive-unicorn"	Impressive Unicorn
+dance of the eclipse	"feat:dance-of-the-eclipse"	Dance of the Eclipse
 strident command	"feat:strident-command"	Strident Command
 felicitous riposte	"feat:felicitous-riposte"	Felicitous Riposte
 public execution	"feat:public-execution"	Public Execution
@@ -2761,6 +2814,7 @@ precise hooks	"feat:precise-hooks"	Precise Hooks
 innocuous	"feat:innocuous"	Innocuous
 brandishing draw	"feat:brandishing-draw"	Brandishing Draw
 quick positioning	"feat:quick-positioning"	Quick Positioning
+words of the worthy	"feat:words-of-the-worthy"	Words of the Worthy
 death rattle	"feat:death-rattle"	Death Rattle
 bone swarm	"feat:bone-swarm"	Bone Swarm
 shattering strike	"feat:shattering-strike-monk"	Shattering Strike (Monk)
@@ -2841,6 +2895,7 @@ cautious delver	"feat:cautious-delver"	Cautious Delver
 whirling in the summer storm	"feat:whirling-in-the-summer-storm"	Whirling in the Summer Storm
 greater magical scholastics	"feat:greater-magical-scholastics"	Greater Magical Scholastics
 cycle spell	"feat:cycle-spell"	Cycle Spell
+faun lore	"feat:faun-lore"	Faun Lore
 divine reflexes	"feat:divine-reflexes"	Divine Reflexes
 stunning appearance	"feat:stunning-appearance"	Stunning Appearance
 basic necromancer spellcasting	"feat:basic-necromancer-spellcasting"	Basic Necromancer Spellcasting
@@ -2902,6 +2957,7 @@ basic defender	"feat:basic-defender"	Basic Defender
 creature of myth	"feat:creature-of-myth"	Creature of Myth
 avenger of lust	"feat:avenger-of-lust"	Avenger of Lust
 improvised pummel	"feat:improvised-pummel"	Improvised Pummel
+veil of the first world	"feat:veil-of-the-first-world"	Veil of the First World
 wings of air	"feat:wings-of-air"	Wings of Air
 eye of ozem	"feat:eye-of-ozem"	Eye of Ozem
 frightening indignation	"feat:frightening-indignation"	Frightening Indignation
@@ -2997,8 +3053,10 @@ fey disguise	"feat:fey-disguise"	Fey Disguise
 spirit of the beast	"feat:spirit-of-the-beast"	Spirit of the Beast
 spellshifter dedication	"feat:spellshifter-dedication"	Spellshifter Dedication
 hone claws	"feat:hone-claws"	Hone Claws
+outrun	"feat:outrun"	Outrun
 brilliant crafter	"feat:brilliant-crafter"	Brilliant Crafter
 reach for the stars	"feat:reach-for-the-stars"	Reach for the Stars
+stellar dancer dedication	"feat:stellar-dancer-dedication"	Stellar Dancer Dedication
 endless return	"feat:endless-return"	Endless Return
 lesson of bonded eyes	"feat:lesson-of-bonded-eyes"	Lesson of Bonded Eyes
 harmlessly cute	"feat:harmlessly-cute"	Harmlessly Cute
@@ -3014,6 +3072,7 @@ call worm spirit	"feat:call-worm-spirit"	Call Worm Spirit
 palm-leaf silhouette	"feat:palm-leaf-silhouette"	Palm-Leaf Silhouette
 form of the sea	"feat:form-of-the-sea"	Form of The Sea
 spew tentacles	"feat:spew-tentacles"	Spew Tentacles
+everflowing revelry	"feat:everflowing-revelry"	Everflowing Revelry
 necromantic physiology	"feat:necromantic-physiology"	Necromantic Physiology
 conrasu weapon expertise	"feat:conrasu-weapon-expertise"	Conrasu Weapon Expertise
 innate understanding	"feat:innate-understanding"	Innate Understanding
@@ -3153,6 +3212,7 @@ smithing weapons	"feat:smithing-weapons"	Smithing Weapons
 harmless doll	"feat:harmless-doll"	Harmless Doll
 now you see me	"feat:now-you-see-me"	Now You See Me
 magnetic pinions	"feat:magnetic-pinions"	Magnetic Pinions
+dance of the wanderers	"feat:dance-of-the-wanderers"	Dance of the Wanderers
 brightsoul	"feat:brightsoul"	Brightsoul
 advanced death dealing	"feat:advanced-death-dealing"	Advanced Death Dealing
 stella's stab and snag	"feat:stellas-stab-and-snag"	Stella's Stab and Snag
@@ -3194,6 +3254,7 @@ landscape form	"feat:landscape-form"	Landscape Form
 shorthanded	"feat:shorthanded"	Shorthanded
 burrowing form	"feat:burrowing-form"	Burrowing Form
 sever magic	"feat:sever-magic"	Sever Magic
+auf fadrim	"feat:auf-fadrim"	Auf Fadrim
 pluck from the sky	"feat:pluck-from-the-sky"	Pluck from the Sky
 keen recollection	"feat:keen-recollection"	Keen Recollection
 enjoy the show	"feat:enjoy-the-show"	Enjoy the Show
@@ -3240,6 +3301,7 @@ warding light	"feat:warding-light"	Warding Light
 fully flighted	"feat:fully-flighted"	Fully Flighted
 pennant of victory	"feat:pennant-of-victory"	Pennant of Victory
 wake and tremble	"feat:wake-and-tremble"	Wake and Tremble
+friend to all	"feat:friend-to-all"	Friend to All
 power hungry	"feat:power-hungry"	Power Hungry
 hell's armaments	"feat:hells-armaments"	Hell's Armaments
 retractable claws	"feat:retractable-claws"	Retractable Claws
@@ -3283,6 +3345,7 @@ shinstabber	"feat:shinstabber"	Shinstabber
 nanite surge	"feat:nanite-surge"	Nanite Surge
 unerring shot	"feat:unerring-shot"	Unerring Shot
 sleepwalker dedication	"feat:sleepwalker-dedication"	Sleepwalker Dedication
+first world resistance	"feat:first-world-resistance"	First World Resistance
 norgorber's secret	"feat:norgorbers-secret"	Norgorber's Secret
 elemental defense	"feat:elemental-defense"	Elemental Defense
 base kinesis	"feat:base-kinesis"	Base Kinesis
@@ -3348,6 +3411,7 @@ captivating intensity	"feat:captivating-intensity"	Captivating Intensity
 final shot	"feat:final-shot"	Final Shot
 sodbuster	"feat:sodbuster"	Sodbuster
 trance of celerity	"feat:trance-of-celerity"	Trance of Celerity
+figure of the celestial truth	"feat:figure-of-the-celestial-truth"	Figure of the Celestial Truth
 demolition charge	"feat:demolition-charge"	Demolition Charge
 vow of mortal defiance	"feat:vow-of-mortal-defiance"	Vow of Mortal Defiance
 nidalese horselord dedication	"feat:nidalese-horselord-dedication"	Nidalese Horselord Dedication
@@ -3389,6 +3453,7 @@ subjugation	"feat:subjugation"	Subjugation
 elemental familiar	"feat:elemental-familiar"	Elemental Familiar
 vicious vengeance	"feat:vicious-vengeance"	Vicious Vengeance
 steal death	"feat:steal-death"	Steal Death
+warrior fadrim	"feat:warrior-fadrim"	Warrior Fadrim
 mask of fear	"feat:mask-of-fear"	Mask of Fear
 incredible familiar	"feat:incredible-familiar-familiar-master"	Incredible Familiar (Familiar Master)
 clever improviser	"feat:clever-improviser"	Clever Improviser
@@ -3432,9 +3497,12 @@ beast gunner dedication	"feat:beast-gunner-dedication"	Beast Gunner Dedication
 advanced deduction	"feat:advanced-deduction"	Advanced Deduction
 summon nephilim kin	"feat:summon-nephilim-kin"	Summon Nephilim Kin
 banner's inspiration	"feat:banners-inspiration"	Banner's Inspiration
+fey flicker	"feat:fey-flicker"	Fey Flicker
 siege ritualist	"feat:siege-ritualist"	Siege Ritualist
+healing flame	"feat:healing-flame"	Healing Flame
 impossible polymath	"feat:impossible-polymath"	Impossible Polymath
 arcane fists	"feat:arcane-fists"	Arcane Fists
+cavorting accompaniment	"feat:cavorting-accompaniment"	Cavorting Accompaniment
 strix defender	"feat:strix-defender"	Strix Defender
 expand spiral	"feat:expand-spiral"	Expand Spiral
 persistent creation	"feat:persistent-creation"	Persistent Creation
@@ -3450,6 +3518,7 @@ reactive distraction	"feat:reactive-distraction"	Reactive Distraction
 criminal connections	"feat:criminal-connections"	Criminal Connections
 halcyon spellcasting adept	"feat:halcyon-spellcasting-adept"	Halcyon Spellcasting Adept
 rejoice in solstice storm	"feat:rejoice-in-solstice-storm"	Rejoice in Solstice Storm
+walk the gremlin road	"feat:walk-the-gremlin-road"	Walk the Gremlin Road
 redirect teleportation	"feat:redirect-teleportation"	Redirect Teleportation
 grand scroll esoterica	"feat:grand-scroll-esoterica"	Grand Scroll Esoterica
 reflexive stance	"feat:reflexive-stance"	Reflexive Stance
@@ -3460,6 +3529,7 @@ minuscule mentee	"feat:minuscule-mentee"	Minuscule Mentee
 effortless reach	"feat:effortless-reach"	Effortless Reach
 surging blood magic	"feat:surging-blood-magic"	Surging Blood Magic
 reclaim spell	"feat:reclaim-spell"	Reclaim Spell
+ultimate prank	"feat:ultimate-prank"	Ultimate Prank
 gnaw	"feat:gnaw"	Gnaw
 corpse tender's font	"feat:corpse-tenders-font"	Corpse Tender's Font
 recharging transference	"feat:recharging-transference"	Recharging Transference
@@ -3481,6 +3551,7 @@ armor assist	"feat:armor-assist"	Armor Assist
 ferocious shape	"feat:ferocious-shape"	Ferocious Shape
 living stone	"feat:living-stone"	Living Stone
 sage of scattered leaves	"feat:sage-of-scattered-leaves"	Sage of Scattered Leaves
+devastating beauty	"feat:devastating-beauty"	Devastating Beauty
 no hard feelings	"feat:no-hard-feelings"	No Hard Feelings
 freeze it!	"feat:freeze-it"	Freeze It!
 unlimited ghost flight	"feat:unlimited-ghost-flight"	Unlimited Ghost Flight
@@ -3515,6 +3586,7 @@ ears of the forest	"feat:ears-of-the-forest"	Ears of the Forest
 undead master dedication	"feat:undead-master-dedication"	Undead Master Dedication
 circle of spirits	"feat:circle-of-spirits"	Circle of Spirits
 secret eyes	"feat:secret-eyes"	Secret Eyes
+frenzied dance	"feat:frenzied-dance"	Frenzied Dance
 gravelands herbalist	"feat:gravelands-herbalist"	Gravelands Herbalist
 steal for the depths	"feat:steal-for-the-depths"	Steal for the Depths
 uncanny suction	"feat:uncanny-suction"	Uncanny Suction
@@ -3653,6 +3725,7 @@ forestall curse	"feat:forestall-curse"	Forestall Curse
 conrasu weapon understanding	"feat:conrasu-weapon-understanding"	Conrasu Weapon Understanding
 stone soul siblings	"feat:stone-soul-siblings"	Stone Soul Siblings
 transpose	"feat:transpose"	Transpose
+figure of dawn's respite	"feat:figure-of-dawns-respite"	Figure of Dawn's Respite
 replenishing consumption	"feat:replenishing-consumption"	Replenishing Consumption
 basic bard spellcasting	"feat:basic-bard-spellcasting"	Basic Bard Spellcasting
 cadre	"feat:cadre"	Cadre
@@ -3710,6 +3783,7 @@ consistent surge	"feat:consistent-surge"	Consistent Surge
 hefting shadow	"feat:hefting-shadow"	Hefting Shadow
 focused cat nap	"feat:focused-cat-nap"	Focused Cat Nap
 pantheon magic	"feat:pantheon-magic"	Pantheon Magic
+knowledge of the realm before	"feat:knowledge-of-the-realm-before"	Knowledge of the Realm Before
 cut them down, burn them out	"feat:cut-them-down-burn-them-out"	Cut them Down, Burn them Out
 dance underfoot	"feat:dance-underfoot"	Dance Underfoot
 vishkanya weapon arts	"feat:vishkanya-weapon-arts"	Vishkanya Weapon Arts
@@ -3817,6 +3891,7 @@ surki lore	"feat:surki-lore"	Surki Lore
 sanctify water	"feat:sanctify-water"	Sanctify Water
 shield paragon	"feat:shield-paragon"	Shield Paragon
 finish their story!	"feat:finish-their-story"	Finish Their Story!
+darklands light	"feat:darklands-light"	Darklands Light
 demon's hair	"feat:demons-hair"	Demon's Hair
 bodily disintegration	"feat:bodily-disintegration"	Bodily Disintegration
 gruesome strike	"feat:gruesome-strike"	Gruesome Strike
@@ -3859,6 +3934,7 @@ straveika	"feat:straveika"	Straveika
 rivethun adept	"feat:rivethun-adept"	Rivethun Adept
 hunter's fangs	"feat:hunters-fangs"	Hunter's Fangs
 blackjacket dedication	"feat:blackjacket-dedication"	Blackjacket Dedication
+dance of the galactic whirl	"feat:dance-of-the-galactic-whirl"	Dance of the Galactic Whirl
 the thousand lashes of the weeping willow	"feat:the-thousand-lashes-of-the-weeping-willow"	The Thousand Lashes of the Weeping Willow
 recoiling relocation	"feat:recoiling-relocation"	Recoiling Relocation
 transcribe moment	"feat:transcribe-moment"	Transcribe Moment
@@ -3885,6 +3961,7 @@ aldori's retort	"feat:aldoris-retort"	Aldori's Retort
 divine emissary	"feat:divine-emissary"	Divine Emissary
 constant levitation	"feat:constant-levitation"	Constant Levitation
 impeccable crafting	"feat:impeccable-crafting"	Impeccable Crafting
+dramatic magic	"feat:dramatic-magic"	Dramatic Magic
 deathly secrets	"feat:deathly-secrets"	Deathly Secrets
 night's warning	"feat:nights-warning"	Night's Warning
 fearsome familiar	"feat:fearsome-familiar"	Fearsome Familiar
@@ -3899,6 +3976,7 @@ trailblazing stride	"feat:trailblazing-stride"	Trailblazing Stride
 diverting vortex	"feat:diverting-vortex"	Diverting Vortex
 potent nectar	"feat:potent-nectar"	Potent Nectar
 aegis of the dissolution	"feat:aegis-of-the-dissolution"	Aegis of the Dissolution
+entrancing magic	"feat:entrancing-magic"	Entrancing Magic
 basic hedge mage spellcasting	"feat:basic-hedge-mage-spellcasting"	Basic Hedge Mage Spellcasting
 dig quickly	"feat:dig-quickly"	Dig Quickly
 treespeech	"feat:treespeech"	Treespeech
@@ -3937,6 +4015,7 @@ submit to shadow	"feat:submit-to-shadow"	Submit to Shadow
 pack movement	"feat:pack-movement"	Pack Movement
 bonded focus	"feat:bonded-focus"	Bonded Focus
 defender's grit	"feat:defenders-grit"	Defender's Grit
+unicorn rider dedication	"feat:unicorn-rider-dedication"	Unicorn Rider Dedication
 maker of miracles	"feat:maker-of-miracles"	Maker of Miracles
 lab rat	"feat:lab-rat"	Lab Rat
 steadying stone	"feat:steadying-stone"	Steadying Stone
@@ -4013,6 +4092,7 @@ reflect harm	"feat:reflect-harm"	Reflect Harm
 decisive swimmer	"feat:decisive-swimmer"	Decisive Swimmer
 vengeance strike	"feat:vengeance-strike"	Vengeance Strike
 ranger dedication	"feat:ranger-dedication"	Ranger Dedication
+pitiless pursuit	"feat:pitiless-pursuit"	Pitiless Pursuit
 clashing compound invocation	"feat:clashing-compound-invocation"	Clashing Compound Invocation
 necromantic bulwark	"feat:necromantic-bulwark"	Necromantic Bulwark
 scales of steel	"feat:scales-of-steel"	Scales of Steel
@@ -4025,6 +4105,7 @@ paragon companion	"feat:paragon-companion"	Paragon Companion
 you can't kill an idea	"feat:you-cant-kill-an-idea"	You Can't Kill an Idea
 settlement scholastics	"feat:settlement-scholastics"	Settlement Scholastics
 merciless rend	"feat:merciless-rend"	Merciless Rend
+step through the realm before	"feat:step-through-the-realm-before"	Step Through the Realm Before
 dread marshal stance	"feat:dread-marshal-stance"	Dread Marshal Stance
 prodigal rune-singer	"feat:prodigal-rune-singer"	Prodigal Rune-Singer
 immovable object	"feat:immovable-object"	Immovable Object
@@ -4057,6 +4138,7 @@ shattering blows	"feat:shattering-blows"	Shattering Blows
 wary disarmament	"feat:wary-disarmament"	Wary Disarmament
 shadow reservoir	"feat:shadow-reservoir"	Shadow Reservoir
 tough cookie	"feat:tough-cookie"	Tough Cookie
+scampering sabotage	"feat:scampering-sabotage"	Scampering Sabotage
 basic scroll cache	"feat:basic-scroll-cache"	Basic Scroll Cache
 enlightened presence	"feat:enlightened-presence"	Enlightened Presence
 kitsune spell mysteries	"feat:kitsune-spell-mysteries"	Kitsune Spell Mysteries
@@ -4129,6 +4211,7 @@ flashforge	"feat:flashforge"	Flashforge
 retain absorbed spell	"feat:retain-absorbed-spell"	Retain Absorbed Spell
 vigil's palisades	"feat:vigils-palisades"	Vigil's Palisades
 path of iron	"feat:path-of-iron"	Path of Iron
+comical recovery	"feat:comical-recovery"	Comical Recovery
 political virtuoso	"feat:political-virtuoso"	Political Virtuoso
 paired link	"feat:paired-link"	Paired Link
 grief's fury	"feat:griefs-fury"	Grief's Fury
@@ -4222,6 +4305,7 @@ magic hands	"feat:magic-hands"	Magic Hands
 rat form	"feat:rat-form"	Rat Form
 feast planner	"feat:feast-planner"	Feast Planner
 make do	"feat:make-do"	Make Do
+gremlin lore	"feat:gremlin-lore"	Gremlin Lore
 make 'em sweat	"feat:make-em-sweat"	Make 'Em Sweat
 summoner dedication	"feat:summoner-dedication"	Summoner Dedication
 grave focus	"feat:grave-focus"	Grave Focus
@@ -4236,6 +4320,7 @@ lasting armament	"feat:lasting-armament"	Lasting Armament
 one with earth	"feat:one-with-earth"	One with Earth
 rejuvenation token	"feat:rejuvenation-token"	Rejuvenation Token
 echoing channel	"feat:echoing-channel"	Echoing Channel
+gremlin scuttle	"feat:gremlin-scuttle"	Gremlin Scuttle
 tide-hardened	"feat:tide-hardened"	Tide-hardened
 jumping jenny display	"feat:jumping-jenny-display"	Jumping Jenny Display
 garuda magic	"feat:garuda-magic"	Garuda Magic
@@ -4271,6 +4356,7 @@ minor deific power	"feat:minor-deific-power"	Minor Deific Power
 cloud jump	"feat:cloud-jump"	Cloud Jump
 lead the way	"feat:lead-the-way"	Lead the Way
 slither	"feat:slither"	Slither
+don't stop dancing	"feat:dont-stop-dancing"	Don't Stop Dancing
 thousand-year grudge	"feat:thousand-year-grudge"	Thousand-Year Grudge
 chronocognizance	"feat:chronocognizance"	Chronocognizance
 majestic presence	"feat:majestic-presence"	Majestic Presence
@@ -4316,6 +4402,7 @@ starlit sentinel dedication	"feat:starlit-sentinel-dedication"	Starlit Sentinel 
 enlarge companion	"feat:enlarge-companion"	Enlarge Companion
 glorious banner	"feat:glorious-banner"	Glorious Banner
 divine weapon	"feat:divine-weapon"	Divine Weapon
+destroy resistance	"feat:destroy-resistance"	Destroy Resistance
 wish alchemy	"feat:wish-alchemy"	Wish Alchemy
 disciple of shade	"feat:disciple-of-shade"	Disciple of Shade
 necromancer dedication	"feat:necromancer-dedication"	Necromancer Dedication
@@ -4359,6 +4446,7 @@ flourish and ruin	"feat:flourish-and-ruin"	Flourish and Ruin
 boost modulation	"feat:boost-modulation"	Boost Modulation
 flexible transmogrification	"feat:flexible-transmogrification"	Flexible Transmogrification
 shatter space	"feat:shatter-space"	Shatter Space
+call sprite swarm	"feat:call-sprite-swarm"	Call Sprite Swarm
 nimble form	"feat:nimble-form"	Nimble Form
 natural mutagen	"feat:natural-mutagen"	Natural Mutagen
 steal time	"feat:steal-time"	Steal Time
@@ -4507,6 +4595,7 @@ ancestral weaponry	"feat:ancestral-weaponry"	Ancestral Weaponry
 legendary tattoo artist	"feat:legendary-tattoo-artist"	Legendary Tattoo Artist
 their master's call	"feat:their-masters-call"	Their Master's Call
 ceremony of protection	"feat:ceremony-of-protection"	Ceremony of Protection
+sublime equestrian	"feat:sublime-equestrian"	Sublime Equestrian
 tricksterbane oath	"feat:tricksterbane-oath"	Tricksterbane Oath
 hurl at the horizon	"feat:hurl-at-the-horizon"	Hurl at the Horizon
 loremaster's etude	"feat:loremasters-etude"	Loremaster's Etude
@@ -4549,6 +4638,7 @@ legendary guide	"feat:legendary-guide"	Legendary Guide
 a little bird told me...	"feat:a-little-bird-told-me"	A Little Bird Told Me...
 flash of omniscience	"feat:flash-of-omniscience"	Flash of Omniscience
 scaly hide	"feat:scaly-hide"	Scaly Hide
+climbing gremlin	"feat:climbing-gremlin"	Climbing Gremlin
 pervasive superstition	"feat:pervasive-superstition"	Pervasive Superstition
 scouring rage	"feat:scouring-rage"	Scouring Rage
 unshakable idealism	"feat:unshakable-idealism"	Unshakable Idealism
@@ -4665,6 +4755,7 @@ cultivator's keen eye	"feat:cultivators-keen-eye"	Cultivator's Keen Eye
 adapted cantrip	"feat:adapted-cantrip"	Adapted Cantrip
 primal dragonblood	"feat:primal-dragonblood"	Primal Dragonblood
 memory of mastery	"feat:memory-of-mastery"	Memory of Mastery
+break things!	"feat:break-things"	Break Things!
 awaken the obake	"feat:awaken-the-obake"	Awaken the Obake
 intimidating prowess	"feat:intimidating-prowess"	Intimidating Prowess
 dual energy heart	"feat:dual-energy-heart"	Dual Energy Heart
@@ -4691,6 +4782,7 @@ inventor	"feat:inventor"	Inventor
 spell gem	"feat:spell-gem"	Spell Gem
 divine breadth	"feat:divine-breadth"	Divine Breadth
 gang up	"feat:gang-up"	Gang Up
+arch-gremlin's command	"feat:arch-gremlins-command"	Arch-Gremlin's Command
 talon's mark	"feat:talons-mark"	Talon's Mark
 complete the hero's journey	"feat:complete-the-heros-journey"	Complete the Hero's Journey
 awakened jewel	"feat:awakened-jewel"	Awakened Jewel
@@ -4740,6 +4832,7 @@ steal vitality	"feat:steal-vitality"	Steal Vitality
 fulminating synergy	"feat:fulminating-synergy"	Fulminating Synergy
 remnants of the past	"feat:remnants-of-the-past"	Remnants of the Past
 scorching column	"feat:scorching-column"	Scorching Column
+sea gremlin	"feat:sea-gremlin"	Sea Gremlin
 indomitable shot	"feat:indomitable-shot"	Indomitable Shot
 raging intimidation	"feat:raging-intimidation"	Raging Intimidation
 pinpoint poisoner	"feat:pinpoint-poisoner"	Pinpoint Poisoner
@@ -4856,6 +4949,7 @@ occult breadth	"feat:occult-breadth"	Occult Breadth
 predictive purchase	"feat:predictive-purchase-rogue"	Predictive Purchase (Rogue)
 devoted guardian	"feat:devoted-guardian"	Devoted Guardian
 simultaneous strike	"feat:simultaneous-strike"	Simultaneous Strike
+speedy sabotage	"feat:speedy-sabotage"	Speedy Sabotage
 deadly butterfly	"feat:deadly-butterfly"	Deadly Butterfly
 build the first walls	"feat:build-the-first-walls"	Build the First Walls
 alter resistance	"feat:alter-resistance"	Alter Resistance
@@ -4864,6 +4958,7 @@ past life	"feat:past-life"	Past Life
 learn by watching	"feat:learn-by-watching"	Learn by Watching
 seize an advantage	"feat:seize-an-advantage"	Seize an Advantage
 cultural adaptability	"feat:cultural-adaptability"	Cultural Adaptability
+astral insight	"feat:astral-insight"	Astral Insight
 fleeing diversion	"feat:fleeing-diversion"	Fleeing Diversion
 domino effect	"feat:domino-effect"	Domino Effect
 greater armament	"feat:greater-armament"	Greater Armament
@@ -4886,6 +4981,7 @@ spiritual expansion spell	"feat:spiritual-expansion-spell"	Spiritual Expansion S
 leading dance	"feat:leading-dance"	Leading Dance
 eternal legend dedication	"feat:eternal-legend-dedication"	Eternal Legend Dedication
 rotten slurry	"feat:rotten-slurry"	Rotten Slurry
+spit-take	"feat:spit-take"	Spit-Take
 mountain stance	"feat:mountain-stance"	Mountain Stance
 bodysnatcher	"feat:bodysnatcher"	Bodysnatcher
 desperate resuscitation	"feat:desperate-resuscitation"	Desperate Resuscitation
@@ -4920,6 +5016,7 @@ jalmeri heavenseeker dedication	"feat:jalmeri-heavenseeker-dedication"	Jalmeri H
 pack takedown	"feat:pack-takedown"	Pack Takedown
 legendary codebreaker	"feat:legendary-codebreaker"	Legendary Codebreaker
 just the facts	"feat:just-the-facts"	Just the Facts
+double take	"feat:double-take"	Double Take
 lunging stance	"feat:lunging-stance"	Lunging Stance
 magaambyan attendant dedication	"feat:magaambyan-attendant-dedication"	Magaambyan Attendant Dedication
 apprentice sea witch	"feat:apprentice-sea-witch"	Apprentice Sea Witch
@@ -4927,6 +5024,7 @@ predatory claws	"feat:predatory-claws"	Predatory Claws
 lightning qi	"feat:lightning-qi"	Lightning Qi
 final rest	"feat:final-rest"	Final Rest
 powder punch stance	"feat:powder-punch-stance"	Powder Punch Stance
+fey prankster	"feat:fey-prankster"	Fey Prankster
 master oracle spellcasting	"feat:master-oracle-spellcasting"	Master Oracle Spellcasting
 rampaging form	"feat:rampaging-form"	Rampaging Form
 runic impression	"feat:runic-impression"	Runic Impression
@@ -4960,6 +5058,7 @@ community-minded	"feat:community-minded"	Community-Minded
 fearful symmetry	"feat:fearful-symmetry"	Fearful Symmetry
 nothing but fluff	"feat:nothing-but-fluff"	Nothing but Fluff
 cheaters always prosper	"feat:cheaters-always-prosper"	Cheaters Always Prosper
+sprite lore	"feat:sprite-lore"	Sprite Lore
 illimitable finisher	"feat:illimitable-finisher"	Illimitable Finisher
 ever-vigilant senses	"feat:ever-vigilant-senses"	Ever-Vigilant Senses
 tactical excellence	"feat:tactical-excellence"	Tactical Excellence
@@ -5014,6 +5113,7 @@ kraken's call	"feat:krakens-call"	Kraken's Call
 waterweave tripkee	"feat:waterweave-tripkee"	Waterweave Tripkee
 wronged monk's wrath	"feat:wronged-monks-wrath"	Wronged Monk's Wrath
 water conjuration	"feat:water-conjuration"	Water Conjuration
+call the mob!	"feat:call-the-mob"	Call the Mob!
 nudge the scales	"feat:nudge-the-scales"	Nudge the Scales
 contagious spell	"feat:contagious-spell"	Contagious Spell
 mature dragon companion	"feat:mature-dragon-companion"	Mature Dragon Companion
@@ -5062,6 +5162,7 @@ the bigger they are	"feat:the-bigger-they-are"	The Bigger They Are
 hardy traveler	"feat:hardy-traveler"	Hardy Traveler
 dash of herbs	"feat:dash-of-herbs"	Dash of Herbs
 magical adept	"feat:magical-adept"	Magical Adept
+trickster fadrim	"feat:trickster-fadrim"	Trickster Fadrim
 ferry through waves	"feat:ferry-through-waves"	Ferry Through Waves
 anchoring aura	"feat:anchoring-aura"	Anchoring Aura
 reimagine	"feat:reimagine"	Reimagine
@@ -5176,11 +5277,13 @@ chorus companion	"feat:chorus-companion"	Chorus Companion
 efficient alchemy	"feat:efficient-alchemy-alchemist"	Efficient Alchemy (Alchemist)
 ricochet shot	"feat:ricochet-shot"	Ricochet Shot
 continual recovery	"feat:continual-recovery"	Continual Recovery
+luminous flash	"feat:luminous-flash"	Luminous Flash
 feather step	"feat:feather-step"	Feather Step
 skill mastery	"feat:skill-mastery"	Skill Mastery
 furious bully	"feat:furious-bully"	Furious Bully
 just the tool	"feat:just-the-tool"	Just the Tool
 bolera's interrogation	"feat:boleras-interrogation"	Bolera's Interrogation
+song of abundance	"feat:song-of-abundance"	Song of Abundance
 big mouth	"feat:big-mouth"	Big Mouth
 healing sanctuary	"feat:healing-sanctuary"	Healing Sanctuary
 scattered fire	"feat:scattered-fire"	Scattered Fire
@@ -5221,6 +5324,7 @@ gnome polyglot	"feat:gnome-polyglot"	Gnome Polyglot
 lorefinder	"feat:lorefinder"	Lorefinder
 the moon weaver's art	"feat:the-moon-weavers-art"	The Moon Weaver's Art
 oil fire	"feat:oil-fire"	Oil Fire
+mortal shape	"feat:mortal-shape"	Mortal Shape
 architect of flame	"feat:architect-of-flame"	Architect of Flame
 animal empathy	"feat:animal-empathy"	Animal Empathy
 guardian lion roar	"feat:guardian-lion-roar"	Guardian Lion Roar
@@ -5261,6 +5365,7 @@ clean take	"feat:clean-take"	Clean Take
 instrument of death	"feat:instrument-of-death"	Instrument of Death
 tactical acumen	"feat:tactical-acumen"	Tactical Acumen
 disruptive stare	"feat:disruptive-stare"	Disruptive Stare
+primal guidance	"feat:primal-guidance"	Primal Guidance
 smoothing stomp	"feat:smoothing-stomp"	Smoothing Stomp
 unshaken in iron	"feat:unshaken-in-iron"	Unshaken in Iron
 mythic magic	"feat:mythic-magic"	Mythic Magic
@@ -5370,6 +5475,7 @@ fabricated connections	"feat:fabricated-connections"	Fabricated Connections
 deflecting jewel	"feat:deflecting-jewel"	Deflecting Jewel
 deadly grace	"feat:deadly-grace"	Deadly Grace
 sash of the wind	"feat:sash-of-the-wind"	Sash of the Wind
+just a flesh wound	"feat:just-a-flesh-wound"	Just a Flesh Wound
 unbreakable resolve	"feat:unbreakable-resolve"	Unbreakable Resolve
 relentless stalker	"feat:relentless-stalker"	Relentless Stalker
 commander dedication	"feat:commander-dedication"	Commander Dedication
@@ -5425,6 +5531,7 @@ rekindled light	"feat:rekindled-light"	Rekindled Light
 null field	"feat:null-field"	Null Field
 advanced bloodline	"feat:advanced-bloodline"	Advanced Bloodline
 shiny button eyes	"feat:shiny-button-eyes"	Shiny Button Eyes
+theatrical throwdown	"feat:theatrical-throwdown"	Theatrical Throwdown
 zealous inevitability	"feat:zealous-inevitability"	Zealous Inevitability
 round ears	"feat:round-ears"	Round Ears
 reverberate	"feat:reverberate"	Reverberate
@@ -5479,6 +5586,7 @@ reverse engineering	"feat:reverse-engineering"	Reverse Engineering
 shadow hunter	"feat:shadow-hunter"	Shadow Hunter
 cursebreaker	"feat:cursebreaker"	Cursebreaker
 animal companion	"feat:animal-companion"	Animal Companion
+sickening pollen	"feat:sickening-pollen"	Sickening Pollen
 grand medic's mask	"feat:grand-medics-mask"	Grand Medic's Mask
 reactive resilience	"feat:reactive-resilience"	Reactive Resilience
 influence nature	"feat:influence-nature"	Influence Nature
@@ -5488,6 +5596,7 @@ shadow spells	"feat:shadow-spells"	Shadow Spells
 virga may	"feat:virga-may"	Virga May
 alchemical power	"feat:alchemical-power"	Alchemical Power
 advanced hunter's trick	"feat:advanced-hunters-trick"	Advanced Hunter's Trick
+accomplished shapechanger	"feat:accomplished-shapechanger"	Accomplished Shapechanger
 swiping trace	"feat:swiping-trace"	Swiping Trace
 seat of power	"feat:seat-of-power"	Seat of Power
 protective claws	"feat:protective-claws"	Protective Claws
@@ -5514,6 +5623,7 @@ bone magic	"feat:bone-magic"	Bone Magic
 wave spiral	"feat:wave-spiral"	Wave Spiral
 implausible infiltration	"feat:implausible-infiltration"	Implausible Infiltration
 paradoxical mystery	"feat:paradoxical-mystery"	Paradoxical Mystery
+living weapon	"feat:living-weapon-wild-hunter"	Living Weapon (Wild Hunter)
 draconic fury	"feat:draconic-fury"	Draconic Fury
 apparition's reflection	"feat:apparitions-reflection"	Apparition's Reflection
 guarded movement	"feat:guarded-movement"	Guarded Movement
@@ -5552,6 +5662,7 @@ infinite expanse of bluest heaven	"feat:infinite-expanse-of-bluest-heaven"	Infin
 shore gift	"feat:shore-gift"	Shore Gift
 extradimensional stash	"feat:extradimensional-stash"	Extradimensional Stash
 surface tension	"feat:surface-tension"	Surface Tension
+nature's bounty	"feat:natures-bounty"	Nature's Bounty
 cloak of poison	"feat:cloak-of-poison"	Cloak of Poison
 staggering fire	"feat:staggering-fire"	Staggering Fire
 virulent strike	"feat:virulent-strike"	Virulent Strike
@@ -5613,6 +5724,7 @@ mesmerizing gaze	"feat:mesmerizing-gaze"	Mesmerizing Gaze
 perfected evaluations	"feat:perfected-evaluations"	Perfected Evaluations
 asura magic	"feat:asura-magic"	Asura Magic
 flickering stories	"feat:flickering-stories"	Flickering Stories
+fickle form	"feat:fickle-form"	Fickle Form
 mutant physique	"feat:mutant-physique"	Mutant Physique
 thaumaturge dedication	"feat:thaumaturge-dedication"	Thaumaturge Dedication
 resolute defender	"feat:resolute-defender"	Resolute Defender
@@ -5639,6 +5751,7 @@ basic cleric spellcasting	"feat:basic-cleric-spellcasting"	Basic Cleric Spellcas
 vermillion threads	"feat:vermillion-threads"	Vermillion Threads
 pushing attack	"feat:pushing-attack"	Pushing Attack
 basic witchcraft	"feat:basic-witchcraft"	Basic Witchcraft
+monarch's majesty	"feat:monarchs-majesty"	Monarch's Majesty
 skyseeker	"feat:skyseeker"	Skyseeker
 numb to death	"feat:numb-to-death"	Numb to Death
 apocalyptic visions	"feat:apocalyptic-visions"	Apocalyptic Visions
@@ -5662,6 +5775,7 @@ fey tracker	"feat:fey-tracker"	Fey Tracker
 shrouded magic	"feat:shrouded-magic"	Shrouded Magic
 brutish shove	"feat:brutish-shove"	Brutish Shove
 basic beast gunner spellcasting	"feat:basic-beast-gunner-spellcasting"	Basic Beast Gunner Spellcasting
+figure of the north star	"feat:figure-of-the-north-star"	Figure of the North Star
 athamaru weapon familiarity	"feat:athamaru-weapon-familiarity"	Athamaru Weapon Familiarity
 impaling thrust	"feat:impaling-thrust"	Impaling Thrust
 shielded tome	"feat:shielded-tome"	Shielded Tome
@@ -5672,6 +5786,7 @@ pitborn	"feat:pitborn"	Pitborn
 spinebreaker	"feat:spinebreaker"	Spinebreaker
 secondary adaptation	"feat:secondary-adaptation"	Secondary Adaptation
 expanded splash	"feat:expanded-splash"	Expanded Splash
+otherworldly beauty	"feat:otherworldly-beauty"	Otherworldly Beauty
 underground network	"feat:underground-network"	Underground Network
 certain stratagem	"feat:certain-stratagem"	Certain Stratagem
 instrument of zeal	"feat:instrument-of-zeal"	Instrument of Zeal
@@ -5716,6 +5831,7 @@ wandering thoughts	"feat:wandering-thoughts"	Wandering Thoughts
 paragon's guard	"feat:paragons-guard"	Paragon's Guard
 pesh skin	"feat:pesh-skin"	Pesh Skin
 it was me all along!	"feat:it-was-me-all-along"	It Was Me All Along!
+focus beauty	"feat:focus-beauty"	Focus Beauty
 greater spell runes	"feat:greater-spell-runes"	Greater Spell Runes
 growth spell	"feat:growth-spell"	Growth Spell
 generational rune-singer	"feat:generational-rune-singer"	Generational Rune-Singer
@@ -5811,6 +5927,7 @@ along the deep river	"feat:along-the-deep-river"	Along the Deep River
 by your name	"feat:by-your-name"	By Your Name
 divine rebuttal	"feat:divine-rebuttal"	Divine Rebuttal
 elemental familiar	"feat:elemental-familiar-kineticist"	Elemental Familiar (Kineticist)
+natural empathy	"feat:natural-empathy"	Natural Empathy
 spinning release	"feat:spinning-release"	Spinning Release
 bullying staff	"feat:bullying-staff"	Bullying Staff
 song of the soul	"feat:song-of-the-soul"	Song of the Soul
@@ -5823,6 +5940,7 @@ remorseless lash	"feat:remorseless-lash"	Remorseless Lash
 energy ablation	"feat:energy-ablation"	Energy Ablation
 skillful climber	"feat:skillful-climber"	Skillful Climber
 tumbling lumber	"feat:tumbling-lumber"	Tumbling Lumber
+adaptable performer	"feat:adaptable-performer"	Adaptable Performer
 initiate warden	"feat:initiate-warden"	Initiate Warden
 nimble reprisal	"feat:nimble-reprisal"	Nimble Reprisal
 incredible luck	"feat:incredible-luck-halfling"	Incredible Luck (Halfling)
@@ -5846,6 +5964,7 @@ aerial flash	"feat:aerial-flash"	Aerial Flash
 ankle biter	"feat:ankle-biter"	Ankle Biter
 adopted ancestry	"feat:adopted-ancestry"	Adopted Ancestry
 grudge strike	"feat:grudge-strike"	Grudge Strike
+herald the hunt	"feat:herald-the-hunt"	Herald the Hunt
 torrent in the blood	"feat:torrent-in-the-blood"	Torrent in the Blood
 amp focus	"feat:amp-focus"	Amp Focus
 swift swimmer	"feat:swift-swimmer"	Swift Swimmer
@@ -5937,6 +6056,7 @@ combine elixirs	"feat:combine-elixirs"	Combine Elixirs
 fey life	"feat:fey-life"	Fey Life
 golden league xun dedication	"feat:golden-league-xun-dedication"	Golden League Xun Dedication
 infiltration automaton	"feat:infiltration-automaton"	Infiltration Automaton
+bug friends	"feat:bug-friends"	Bug Friends
 true dragon's flight	"feat:true-dragons-flight"	True Dragon's Flight
 armament paragon	"feat:armament-paragon"	Armament Paragon
 efficient rituals	"feat:efficient-rituals"	Efficient Rituals
@@ -5948,6 +6068,7 @@ one-inch punch	"feat:one-inch-punch"	One-Inch Punch
 glyph familiar	"feat:glyph-familiar"	Glyph Familiar
 reflexive grip	"feat:reflexive-grip"	Reflexive Grip
 instinctive obfuscation	"feat:instinctive-obfuscation"	Instinctive Obfuscation
+gremlin hide	"feat:gremlin-hide"	Gremlin Hide
 made for combat	"feat:made-for-combat"	Made for Combat
 share eidolon magic	"feat:share-eidolon-magic"	Share Eidolon Magic
 tender ministrations	"feat:tender-ministrations"	Tender Ministrations
@@ -6000,6 +6121,7 @@ winglet flight	"feat:winglet-flight"	Winglet Flight
 conrasu lore	"feat:conrasu-lore"	Conrasu Lore
 borrow memories	"feat:borrow-memories"	Borrow Memories
 nimble elf	"feat:nimble-elf"	Nimble Elf
+extend self into the world	"feat:extend-self-into-the-world"	Extend Self Into the World
 shadow of the wilds	"feat:shadow-of-the-wilds"	Shadow of the Wilds
 liberated mind	"feat:liberated-mind"	Liberated Mind
 advanced weaponry	"feat:advanced-weaponry"	Advanced Weaponry
@@ -6044,6 +6166,7 @@ greater mercy	"feat:greater-mercy"	Greater Mercy
 master hedge mage spellcasting	"feat:master-hedge-mage-spellcasting"	Master Hedge Mage Spellcasting
 monster crafting	"feat:monster-crafting"	Monster Crafting
 peerless captain	"feat:peerless-captain"	Peerless Captain
+otherworldly prowl	"feat:otherworldly-prowl"	Otherworldly Prowl
 spear dancer	"feat:spear-dancer"	Spear Dancer
 fuse stance	"feat:fuse-stance"	Fuse Stance
 live off borrowed time	"feat:live-off-borrowed-time"	Live Off Borrowed Time
@@ -6055,6 +6178,7 @@ anchoring arrow	"feat:anchoring-arrow"	Anchoring Arrow
 earthsense	"feat:earthsense"	Earthsense
 vaulting gallop	"feat:vaulting-gallop"	Vaulting Gallop
 basic captivator spellcasting	"feat:basic-captivator-spellcasting"	Basic Captivator Spellcasting
+overwhelming magic	"feat:overwhelming-magic"	Overwhelming Magic
 eternal hero	"feat:eternal-hero"	Eternal Hero
 protective bond	"feat:protective-bond"	Protective Bond
 reflective ripple stance	"feat:reflective-ripple-stance"	Reflective Ripple Stance
@@ -6247,6 +6371,7 @@ true shapeshifter	"feat:true-shapeshifter"	True Shapeshifter
 ravel of thorns	"feat:ravel-of-thorns"	Ravel of Thorns
 draconic resistance	"feat:draconic-resistance"	Draconic Resistance
 elemental overlap	"feat:elemental-overlap"	Elemental Overlap
+invigorating melody	"feat:invigorating-melody"	Invigorating Melody
 mega bomb	"feat:mega-bomb"	Mega Bomb
 invigorating surge	"feat:invigorating-surge"	Invigorating Surge
 rebirth in living stone	"feat:rebirth-in-living-stone"	Rebirth in Living Stone
@@ -6281,6 +6406,7 @@ slip with the breeze	"feat:slip-with-the-breeze"	Slip with the Breeze
 cutting rebuke	"feat:cutting-rebuke"	Cutting Rebuke
 glory on high	"feat:glory-on-high"	Glory on High
 improved dueling riposte	"feat:improved-dueling-riposte"	Improved Dueling Riposte
+stone blows	"feat:stone-blows"	Stone Blows
 mutant innervation	"feat:mutant-innervation"	Mutant Innervation
 mimic protections	"feat:mimic-protections"	Mimic Protections
 ghost hunter dedication	"feat:ghost-hunter-dedication"	Ghost Hunter Dedication
@@ -6311,11 +6437,14 @@ gnome obsession	"feat:gnome-obsession"	Gnome Obsession
 uzunjati storytelling	"feat:uzunjati-storytelling"	Uzunjati Storytelling
 sea swarmer	"feat:sea-swarmer"	Sea Swarmer
 runelord dedication	"feat:runelord-dedication"	Runelord Dedication
+scurry!	"feat:scurry-gremlin"	Scurry! (Gremlin)
 force fang	"feat:force-fang"	Force Fang
 demanding challenge	"feat:demanding-challenge"	Demanding Challenge
 legendary linguist	"feat:legendary-linguist"	Legendary Linguist
 overwhelming harm	"feat:overwhelming-harm"	Overwhelming Harm
 legendary sneak	"feat:legendary-sneak"	Legendary Sneak
+foeseeker stance	"feat:foeseeker-stance"	Foeseeker Stance
+nymph magic	"feat:nymph-magic"	Nymph Magic
 collapse wall	"feat:collapse-wall"	Collapse Wall
 mountain stronghold	"feat:mountain-stronghold"	Mountain Stronghold
 extraplanar supplication	"feat:extraplanar-supplication"	Extraplanar Supplication
@@ -6349,6 +6478,7 @@ reflexive courage	"feat:reflexive-courage"	Reflexive Courage
 djinni magic	"feat:djinni-magic"	Djinni Magic
 titan's stature	"feat:titans-stature"	Titan's Stature
 automatic writing	"feat:automatic-writing"	Automatic Writing
+swift waters	"feat:swift-waters"	Swift Waters
 symphony of blood	"feat:symphony-of-blood"	Symphony of Blood
 hoarder's craw	"feat:hoarders-craw"	Hoarder's Craw
 contagious rage	"feat:contagious-rage"	Contagious Rage
@@ -6439,6 +6569,7 @@ perfected thrall	"feat:perfected-thrall"	Perfected Thrall
 cold iron stomach	"feat:cold-iron-stomach"	Cold Iron Stomach
 font of knowledge	"feat:font-of-knowledge"	Font of Knowledge
 dimensional disappearance	"feat:dimensional-disappearance"	Dimensional Disappearance
+bonded companion	"feat:bonded-companion"	Bonded Companion
 wayfinder resonance infiltrator	"feat:wayfinder-resonance-infiltrator"	Wayfinder Resonance Infiltrator
 trap finder	"feat:trap-finder"	Trap Finder
 warden's step	"feat:wardens-step"	Warden's Step
@@ -6537,6 +6668,7 @@ hex focus	"feat:hex-focus"	Hex Focus
 apex companion	"feat:apex-companion"	Apex Companion
 growing eel friend	"feat:growing-eel-friend"	Growing Eel Friend
 semblance of life	"feat:semblance-of-life"	Semblance of Life
+infectious joke	"feat:infectious-joke"	Infectious Joke
 read psychometric resonance	"feat:read-psychometric-resonance"	Read Psychometric Resonance
 shackleborn	"feat:shackleborn"	Shackleborn
 holy bloom	"feat:holy-bloom"	Holy Bloom
@@ -6548,8 +6680,10 @@ crown of bone	"feat:crown-of-bone"	Crown of Bone
 elaborate flourish	"feat:elaborate-flourish"	Elaborate Flourish
 veil may	"feat:veil-may"	Veil May
 spectral advance	"feat:spectral-advance"	Spectral Advance
+prompt pratfall	"feat:prompt-pratfall"	Prompt Pratfall
 vindictive thoughts	"feat:vindictive-thoughts"	Vindictive Thoughts
 mental balm	"feat:mental-balm"	Mental Balm
+dance against fear	"feat:dance-against-fear"	Dance Against Fear
 strafing breath	"feat:strafing-breath"	Strafing Breath
 purge sins	"feat:purge-sins"	Purge Sins
 a hush falls over the world	"feat:a-hush-falls-over-the-world"	A Hush Falls Over the World
@@ -6562,6 +6696,7 @@ aldori duelist dedication	"feat:aldori-duelist-dedication"	Aldori Duelist Dedica
 advanced witchcraft	"feat:advanced-witchcraft"	Advanced Witchcraft
 air cushion	"feat:air-cushion"	Air Cushion
 that's odd	"feat:thats-odd"	That's Odd
+figure of the burning star	"feat:figure-of-the-burning-star"	Figure of the Burning Star
 twin stars	"feat:twin-stars"	Twin Stars
 for the fallen!	"feat:for-the-fallen"	For the Fallen!
 haft striker stance	"feat:haft-striker-stance"	Haft Striker Stance
@@ -6711,6 +6846,7 @@ hellknight dedication	"feat:hellknight-dedication"	Hellknight Dedication
 doublespeak	"feat:doublespeak"	Doublespeak
 ricochet master	"feat:ricochet-master"	Ricochet Master
 friendform	"feat:friendform"	Friendform
+first world armaments	"feat:first-world-armaments"	First World Armaments
 stormsoul	"feat:stormsoul"	Stormsoul
 domain acumen	"feat:domain-acumen"	Domain Acumen
 reclaimant plea	"feat:reclaimant-plea"	Reclaimant Plea
@@ -6790,6 +6926,7 @@ advanced trickery	"feat:advanced-trickery"	Advanced Trickery
 beast of burden	"feat:beast-of-burden"	Beast of Burden
 howling aspect	"feat:howling-aspect"	Howling Aspect
 rain of embers stance	"feat:rain-of-embers-stance"	Rain of Embers Stance
+figure of the lunar embrace	"feat:figure-of-the-lunar-embrace"	Figure of the Lunar Embrace
 ferocious will	"feat:ferocious-will"	Ferocious Will
 monk dedication	"feat:monk-dedication"	Monk Dedication
 macabre virtuoso	"feat:macabre-virtuoso"	Macabre Virtuoso
@@ -6835,6 +6972,7 @@ crossbow crack shot	"feat:crossbow-crack-shot"	Crossbow Crack Shot
 bastion dedication	"feat:bastion-dedication"	Bastion Dedication
 expert summoner spellcasting	"feat:expert-summoner-spellcasting"	Expert Summoner Spellcasting
 meld into eidolon	"feat:meld-into-eidolon"	Meld into Eidolon
+draxie dust	"feat:draxie-dust"	Draxie Dust
 flesh tsunami	"feat:flesh-tsunami"	Flesh Tsunami
 smoldering explosion	"feat:smoldering-explosion"	Smoldering Explosion
 basic flair	"feat:basic-flair"	Basic Flair
@@ -6882,6 +7020,7 @@ armored regiment training	"feat:armored-regiment-training"	Armored Regiment Trai
 scroll thaumaturgy	"feat:scroll-thaumaturgy"	Scroll Thaumaturgy
 defend mount	"feat:defend-mount"	Defend Mount
 symphony of the muse	"feat:symphony-of-the-muse"	Symphony of the Muse
+unicorn magic	"feat:unicorn-magic"	Unicorn Magic
 deflect projectile	"feat:deflect-projectile"	Deflect Projectile
 favored terrain	"feat:favored-terrain"	Favored Terrain
 grave's voice	"feat:graves-voice"	Grave's Voice
@@ -6979,6 +7118,7 @@ bespell strikes	"feat:bespell-strikes"	Bespell Strikes
 overwhelming energy	"feat:overwhelming-energy"	Overwhelming Energy
 sudden terror	"feat:sudden-terror"	Sudden Terror
 unstable concoction	"feat:unstable-concoction"	Unstable Concoction
+gremlin cantrips	"feat:gremlin-cantrips"	Gremlin Cantrips
 environmental adaptability	"feat:environmental-adaptability"	Environmental Adaptability
 gray corsair training	"feat:gray-corsair-training"	Gray Corsair Training
 asp stance	"feat:asp-stance"	Asp Stance
@@ -7023,6 +7163,7 @@ butterfly blade dedication	"feat:butterfly-blade-dedication"	Butterfly Blade Ded
 inner breath	"feat:inner-breath"	Inner Breath
 centaur lore	"feat:centaur-lore"	Centaur Lore
 portents of the haruspex	"feat:portents-of-the-haruspex"	Portents of the Haruspex
+beating wings	"feat:beating-wings"	Beating Wings
 very, very sneaky	"feat:very-very-sneaky"	Very, Very Sneaky
 verduran ambush	"feat:verduran-ambush"	Verduran Ambush
 rattle the earth	"feat:rattle-the-earth"	Rattle the Earth
@@ -7090,6 +7231,7 @@ efficient controls	"feat:efficient-controls"	Efficient Controls
 impaling bone	"feat:impaling-bone"	Impaling Bone
 spell acceleration	"feat:spell-acceleration"	Spell Acceleration
 shield from spells	"feat:shield-from-spells"	Shield from Spells
+pursuing doom	"feat:pursuing-doom"	Pursuing Doom
 hit and run	"feat:hit-and-run"	Hit and Run
 solar detonation	"feat:solar-detonation"	Solar Detonation
 acclimatization	"feat:acclimatization"	Acclimatization
@@ -7157,6 +7299,7 @@ fermenting liquors	"feat:fermenting-liquors"	Fermenting Liquors
 shared sight	"feat:shared-sight"	Shared Sight
 rupture stomp	"feat:rupture-stomp"	Rupture Stomp
 harbinger's protection	"feat:harbingers-protection"	Harbinger's Protection
+nature's ambassador	"feat:natures-ambassador"	Nature's Ambassador
 eyes that see eternity	"feat:eyes-that-see-eternity"	Eyes That See Eternity
 volatile grease	"feat:volatile-grease"	Volatile Grease
 safe house	"feat:safe-house"	Safe House
@@ -7312,6 +7455,7 @@ emergency regeneration	"feat:emergency-regeneration"	Emergency Regeneration
 morphic manipulation	"feat:morphic-manipulation"	Morphic Manipulation
 interpose	"feat:interpose"	Interpose
 sepulchral sublimation	"feat:sepulchral-sublimation"	Sepulchral Sublimation
+playful magic	"feat:playful-magic"	Playful Magic
 cosmic cocktail	"feat:cosmic-cocktail"	Cosmic Cocktail
 devrin's dazzling diversion	"feat:devrins-dazzling-diversion"	Devrin's Dazzling Diversion
 wailing dead	"feat:wailing-dead"	Wailing Dead
@@ -7539,6 +7683,7 @@ watchful halfling	"feat:watchful-halfling"	Watchful Halfling
 additional companion	"feat:additional-companion"	Additional Companion
 you failed to account for... this!	"feat:you-failed-to-account-for-this"	You Failed to Account For... This!
 implausible purchase	"feat:implausible-purchase-rogue"	Implausible Purchase (Rogue)
+fey snare	"feat:fey-snare"	Fey Snare
 ascended celestial dedication	"feat:ascended-celestial-dedication"	Ascended Celestial Dedication
 flying tackle	"feat:flying-tackle"	Flying Tackle
 bone burst	"feat:bone-burst"	Bone Burst
