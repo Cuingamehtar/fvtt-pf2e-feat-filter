@@ -2,7 +2,7 @@ import { registerHighlightPrerequisites } from "./feat-sheet";
 import { hookBrowser } from "./monitor";
 import { preprocessPredicate } from "./predicates";
 import { getExtendedRollOptions } from "./roll-options";
-import type {
+import {
     ActorPF2e,
     CharacterPF2e,
     CharacterSheetPF2e,
@@ -29,11 +29,13 @@ export type ModuleConfig = {
 export type ActorTracker = {
     id: string | null;
     rollOptions: string[] | null;
+    maxedFeats: Set<ItemUUID> | null;
 };
 
 const currentActor: ActorTracker = {
     id: null,
     rollOptions: null,
+    maxedFeats: null,
 };
 
 type ModuleFlags = {
@@ -185,9 +187,10 @@ function assignCharacter(character?: CharacterPF2e) {
                 );
         })();
     if (!actor || !actor.isOfType?.("character")) {
-        // console.debug("PF2e Feat Filter | Filter reset");
+        DEV: console.debug("PF2e Feat Filter | Filter reset");
         currentActor.id = null;
         currentActor.rollOptions = null;
+        currentActor.maxedFeats = null;
         Hooks.callAll("pf2e-feat-filter.characterAssigned", currentActor);
         refreshList();
         return;
@@ -198,9 +201,10 @@ function assignCharacter(character?: CharacterPF2e) {
         currentActor.rollOptions?.every((o, i) => o === newRollOptions[i])
     )
         return;
-    // console.debug(`PF2e Feat Filter | Filter for: ${actor.name}`);
+    DEV: console.debug(`PF2e Feat Filter | Filter for: ${actor.name}`);
     currentActor.id = actor.id;
     currentActor.rollOptions = newRollOptions;
+    currentActor.maxedFeats = maxedFeats(actor);
     Hooks.callAll("pf2e-feat-filter.characterAssigned", currentActor);
     refreshList();
 }
@@ -259,16 +263,16 @@ Hooks.on("ready", async () => {
             this:
                 | CharacterSheetPF2e<CharacterPF2e>
                 | foundry.appv1.api.Application,
-            wrapped,
+            wrapped: () => void,
         ) {
             wrapped();
             if (
-                this.constructor.name !== "CharacterSheetPF2e" ||
-                !("document" in this) ||
-                this.document.type !== "character"
+                this.constructor.name == "CharacterSheetPF2e" &&
+                "document" in this &&
+                this.document.isOfType("character") &&
+                this.document.isOwner
             )
-                return;
-            debouncedAssign(this.document);
+                debouncedAssign(this.document);
         },
         "MIXED",
     );
@@ -461,3 +465,24 @@ Hooks.on("renderPickAThingPrompt", (<T extends string | number | object>(
         mut.observe(window, { childList: true, subtree: true });
     }
 }) as UnknownHookCallback);
+
+function maxedFeats(actor: CharacterPF2e): Set<ItemUUID> {
+    const feats = actor.itemTypes.feat;
+    const maxed = new Set<ItemUUID>();
+    const skipped = new Set<ItemUUID>();
+    for (const feat of feats) {
+        const maxTakable = feat.system.maxTakable as number | null;
+        if (maxTakable == null) continue;
+        const uuid = feat._stats.compendiumSource;
+        if (!uuid || maxed.has(uuid) || skipped.has(uuid)) continue;
+        if (
+            feats.filter((f) => f._stats.compendiumSource === uuid).length >=
+            maxTakable
+        ) {
+            maxed.add(uuid);
+        } else {
+            skipped.add(uuid);
+        }
+    }
+    return maxed;
+}

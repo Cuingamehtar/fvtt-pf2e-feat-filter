@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.7.2] - 2026-12-31
+
+- Can no longer get filtration for actors you don't own when opening their character sheet.
+- Higlight or hide feats that were taken maximum allowed number of times.
+
 ## [0.7.1] - 2026-11-05
 
 - Update data for PF2e 8.7.0/SF2e 1.7.0
